@@ -1,0 +1,665 @@
+{
+  "responses": [
+    {
+      "panel": "P2",
+      "definition": {
+        "reference_donor": "D330",
+        "edited_donor": "D191",
+        "reference_acceptor": "A709",
+        "edited_acceptor": "A711",
+        "source": "Gaussian TDDFT log Excited State lines",
+        "identity": "lowest root and root index only; not a tracked electronic state"
+      },
+      "files": {
+        "y00": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_tddft.log",
+          "n_ci_arrows": 27211,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y10": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_tddft.log",
+          "n_ci_arrows": 29207,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y01": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_tddft.log",
+          "n_ci_arrows": 22780,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y11": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_tddft.log",
+          "n_ci_arrows": 26329,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        }
+      },
+      "states": [
+        {
+          "state": 1,
+          "missing": [],
+          "y00": 2.521,
+          "y10": 2.4513,
+          "y01": 2.5211,
+          "y11": 2.8985,
+          "donor_edit_on_reference_acceptor": -0.0697000000000001,
+          "donor_edit_on_edited_acceptor": 0.37739999999999974,
+          "acceptor_edit_on_reference_donor": 0.00010000000000021103,
+          "acceptor_edit_on_edited_donor": 0.44720000000000004,
+          "interaction": 0.44709999999999983,
+          "donor_responses_opposite_sign": true,
+          "acceptor_responses_opposite_sign": false
+        },
+        {
+          "state": 2,
+          "missing": [],
+          "y00": 4.1452,
+          "y10": 3.9085,
+          "y01": 3.8449,
+          "y11": 4.0481,
+          "donor_edit_on_reference_acceptor": -0.2366999999999999,
+          "donor_edit_on_edited_acceptor": 0.20319999999999983,
+          "acceptor_edit_on_reference_donor": -0.3003,
+          "acceptor_edit_on_edited_donor": 0.13959999999999972,
+          "interaction": 0.43989999999999974,
+          "donor_responses_opposite_sign": true,
+          "acceptor_responses_opposite_sign": true
+        },
+        {
+          "state": 3,
+          "missing": [],
+          "y00": 4.1851,
+          "y10": 4.1804,
+          "y01": 4.0936,
+          "y11": 4.181,
+          "donor_edit_on_reference_acceptor": -0.004700000000000593,
+          "donor_edit_on_edited_acceptor": 0.0873999999999997,
+          "acceptor_edit_on_reference_donor": -0.09149999999999991,
+          "acceptor_edit_on_edited_donor": 0.000600000000000378,
+          "interaction": 0.09210000000000029,
+          "donor_responses_opposite_sign": true,
+          "acceptor_responses_opposite_sign": true
+        },
+        {
+          "state": 4,
+          "missing": [],
+          "y00": 4.2558,
+          "y10": 4.197,
+          "y01": 4.2992,
+          "y11": 4.3201,
+          "donor_edit_on_reference_acceptor": -0.05879999999999974,
+          "donor_edit_on_edited_acceptor": 0.02090000000000014,
+          "acceptor_edit_on_reference_donor": 0.043400000000000105,
+          "acceptor_edit_on_edited_donor": 0.12309999999999999,
+          "interaction": 0.07969999999999988,
+          "donor_responses_opposite_sign": true,
+          "acceptor_responses_opposite_sign": false
+        },
+        {
+          "state": 5,
+          "missing": [],
+          "y00": 4.5825,
+          "y10": 4.5574,
+          "y01": 4.5443,
+          "y11": 4.5607,
+          "donor_edit_on_reference_acceptor": -0.025099999999999234,
+          "donor_edit_on_edited_acceptor": 0.01639999999999997,
+          "acceptor_edit_on_reference_donor": -0.03819999999999979,
+          "acceptor_edit_on_edited_donor": 0.0032999999999994145,
+          "interaction": 0.041499999999999204,
+          "donor_responses_opposite_sign": true,
+          "acceptor_responses_opposite_sign": true
+        }
+      ]
+    },
+    {
+      "panel": "P3",
+      "definition": {
+        "reference_donor": "D348",
+        "edited_donor": "D218",
+        "reference_acceptor": "A709",
+        "edited_acceptor": "A711",
+        "source": "Gaussian TDDFT log Excited State lines",
+        "identity": "lowest root and root index only; not a tracked electronic state"
+      },
+      "files": {
+        "y00": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_tddft.log",
+          "n_ci_arrows": 25174,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y10": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_tddft.log",
+          "n_ci_arrows": 26540,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y01": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_tddft.log",
+          "n_ci_arrows": 23983,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y11": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_tddft.log",
+          "n_ci_arrows": 29466,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        }
+      },
+      "states": [
+        {
+          "state": 1,
+          "missing": [],
+          "y00": 2.8139,
+          "y10": 2.6818,
+          "y01": 2.7976,
+          "y11": 2.654,
+          "donor_edit_on_reference_acceptor": -0.13209999999999988,
+          "donor_edit_on_edited_acceptor": -0.14360000000000017,
+          "acceptor_edit_on_reference_donor": -0.01629999999999976,
+          "acceptor_edit_on_edited_donor": -0.027800000000000047,
+          "interaction": -0.011500000000000288,
+          "donor_responses_opposite_sign": false,
+          "acceptor_responses_opposite_sign": false
+        },
+        {
+          "state": 2,
+          "missing": [],
+          "y00": 4.0595,
+          "y10": 4.025,
+          "y01": 3.737,
+          "y11": 3.7075,
+          "donor_edit_on_reference_acceptor": -0.03449999999999953,
+          "donor_edit_on_edited_acceptor": -0.02950000000000008,
+          "acceptor_edit_on_reference_donor": -0.3224999999999998,
+          "acceptor_edit_on_edited_donor": -0.31750000000000034,
+          "interaction": 0.004999999999999005,
+          "donor_responses_opposite_sign": false,
+          "acceptor_responses_opposite_sign": false
+        },
+        {
+          "state": 3,
+          "missing": [],
+          "y00": 4.2004,
+          "y10": 4.1533,
+          "y01": 4.1325,
+          "y11": 4.1274,
+          "donor_edit_on_reference_acceptor": -0.047100000000000364,
+          "donor_edit_on_edited_acceptor": -0.0051000000000005485,
+          "acceptor_edit_on_reference_donor": -0.06789999999999985,
+          "acceptor_edit_on_edited_donor": -0.025900000000000034,
+          "interaction": 0.041999999999999815,
+          "donor_responses_opposite_sign": false,
+          "acceptor_responses_opposite_sign": false
+        },
+        {
+          "state": 4,
+          "missing": [],
+          "y00": 4.2478,
+          "y10": 4.2036,
+          "y01": 4.29,
+          "y11": 4.1774,
+          "donor_edit_on_reference_acceptor": -0.04420000000000002,
+          "donor_edit_on_edited_acceptor": -0.11260000000000048,
+          "acceptor_edit_on_reference_donor": 0.04220000000000024,
+          "acceptor_edit_on_edited_donor": -0.026200000000000223,
+          "interaction": -0.06840000000000046,
+          "donor_responses_opposite_sign": false,
+          "acceptor_responses_opposite_sign": true
+        },
+        {
+          "state": 5,
+          "missing": [],
+          "y00": 4.6104,
+          "y10": 4.5988,
+          "y01": 4.5441,
+          "y11": 4.5286,
+          "donor_edit_on_reference_acceptor": -0.011600000000000499,
+          "donor_edit_on_edited_acceptor": -0.015500000000000291,
+          "acceptor_edit_on_reference_donor": -0.06630000000000003,
+          "acceptor_edit_on_edited_donor": -0.07019999999999982,
+          "interaction": -0.0038999999999997925,
+          "donor_responses_opposite_sign": false,
+          "acceptor_responses_opposite_sign": false
+        }
+      ]
+    },
+    {
+      "panel": "P1",
+      "definition": {
+        "reference_donor": "D213",
+        "edited_donor": "D285",
+        "reference_acceptor": "A709",
+        "edited_acceptor": "A711",
+        "source": "Gaussian TDDFT log Excited State lines",
+        "identity": "lowest root and root index only; not a tracked electronic state"
+      },
+      "files": {
+        "y00": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_tddft.log",
+          "n_ci_arrows": 30120,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y10": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_tddft.log",
+          "n_ci_arrows": 29557,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        },
+        "y01": null,
+        "y11": {
+          "log": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_tddft.log",
+          "n_ci_arrows": 35484,
+          "dft_fchk": true,
+          "tddft_chk": true,
+          "excited_fchk": false
+        }
+      },
+      "states": [
+        {
+          "state": 1,
+          "missing": [
+            "y01"
+          ],
+          "y00": 3.0276,
+          "y10": 2.9592,
+          "y01": null,
+          "y11": 3.1024
+        },
+        {
+          "state": 2,
+          "missing": [
+            "y01"
+          ],
+          "y00": 4.3833,
+          "y10": 4.3574,
+          "y01": null,
+          "y11": 4.1561
+        },
+        {
+          "state": 3,
+          "missing": [
+            "y01"
+          ],
+          "y00": 4.6586,
+          "y10": 4.4716,
+          "y01": null,
+          "y11": 4.4656
+        },
+        {
+          "state": 4,
+          "missing": [
+            "y01"
+          ],
+          "y00": 4.7325,
+          "y10": 4.6589,
+          "y01": null,
+          "y11": 4.6641
+        },
+        {
+          "state": 5,
+          "missing": [
+            "y01"
+          ],
+          "y00": 4.8121,
+          "y10": 4.7434,
+          "y01": null,
+          "y11": 4.7622
+        }
+      ]
+    }
+  ],
+  "chemical_edits": {
+    "D330_D191": {
+      "classification": "same_site_terminal_substitution",
+      "same_site": true,
+      "same_stripped_core": true,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1ccc2c(c1)Oc1cc[cH:2]cc1[NH:1]2",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1ccc2c(c1)Oc1cc[cH:2]cc1[NH:1]2",
+        "removed_atoms": 2
+      }
+    },
+    "D348_D218": {
+      "classification": "same_site_terminal_substitution",
+      "same_site": true,
+      "same_stripped_core": true,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1ccc2c(c1)Sc1c[cH:2]ccc1[NH:1]2",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1ccc2c(c1)Sc1c[cH:2]ccc1[NH:1]2",
+        "removed_atoms": 2
+      }
+    },
+    "D213_D285": {
+      "classification": "same_site_terminal_substitution",
+      "same_site": true,
+      "same_stripped_core": true,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1ccc([NH:1]c2ccc[cH:2]c2)cc1",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1ccc([NH:1]c2ccc[cH:2]c2)cc1",
+        "removed_atoms": 2
+      }
+    },
+    "A709_A711": {
+      "classification": "same_site_terminal_substitution",
+      "same_site": true,
+      "same_stripped_core": true,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1c[cH:2][cH:1]c2nsnc12",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1c[cH:2][cH:1]c2nsnc12",
+        "removed_atoms": 2
+      }
+    },
+    "D188_D262": {
+      "classification": "substituent_on_different_site_or_different_core",
+      "same_site": false,
+      "same_stripped_core": false,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1ccc2c(c1)c1cc[cH:2]cc1[nH:1]2",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1ccc2c(c1)c1c(ccc[cH:2]1)[nH:1]2",
+        "removed_atoms": 2
+      }
+    }
+  },
+  "target_mapping": [
+    {
+      "molecule": "D213_A711",
+      "source": "/data/horse/ws/yali862c-v31_handoff_audit_20261025/v31_both_new_records/D213_A711.json",
+      "status": "SYMMETRY_EQUIVALENT",
+      "reason": "one_fragment_partition",
+      "n_matches_observed": 2,
+      "n_partitions": 1,
+      "capped": false,
+      "assembly_bond_present": true
+    },
+    {
+      "molecule": "D213_A709",
+      "source": "/data/horse/ws/yali862c-v31_handoff_audit_20261025/v31_both_new_records/D213_A709.json",
+      "status": "SYMMETRY_EQUIVALENT",
+      "reason": "one_fragment_partition",
+      "n_matches_observed": 2,
+      "n_partitions": 1,
+      "capped": false,
+      "assembly_bond_present": true
+    }
+  ],
+  "screen": {
+    "n_ids": 76992,
+    "seconds": 62.579,
+    "graph_status": {
+      "SYMMETRY_EQUIVALENT": 58588,
+      "UNIQUE_MAPPING": 18403,
+      "CROSS_FRAGMENT_AMBIGUITY": 1
+    },
+    "legacy_labeler": {
+      "LEGACY_AGREES": 76831,
+      "LEGACY_MAPPING_MISMATCH": 161
+    },
+    "legacy_mismatch_examples": [
+      "D173_A599",
+      "D173_A748",
+      "D181_A733",
+      "D183_A710",
+      "D183_A711",
+      "D193_A748",
+      "D194_A730",
+      "D195_A709",
+      "D202_A653",
+      "D202_A748",
+      "D211_A599",
+      "D211_A748",
+      "D214_A730",
+      "D219_A733",
+      "D220_A730",
+      "D220_A747",
+      "D221_A710",
+      "D231_A748",
+      "D232_A730",
+      "D240_A653",
+      "D240_A748",
+      "D250_A730",
+      "D255_A733",
+      "D256_A730",
+      "D267_A748",
+      "D276_A653",
+      "D276_A748",
+      "D290_A733",
+      "D301_A748",
+      "D309_A653"
+    ],
+    "legacy_mismatch_by_donor": {
+      "D374": 4,
+      "D396": 4,
+      "D399": 4,
+      "D428": 4,
+      "D501": 3,
+      "D507": 3,
+      "D510": 3,
+      "D511": 3,
+      "D512": 3,
+      "D173": 2,
+      "D183": 2,
+      "D202": 2,
+      "D211": 2,
+      "D220": 2,
+      "D240": 2,
+      "D276": 2,
+      "D309": 2,
+      "D373": 2,
+      "D375": 2,
+      "D379": 2,
+      "D381": 2,
+      "D387": 2,
+      "D389": 2,
+      "D390": 2,
+      "D404": 2,
+      "D410": 2,
+      "D412": 2,
+      "D413": 2,
+      "D414": 2,
+      "D417": 2,
+      "D418": 2,
+      "D420": 2,
+      "D426": 2,
+      "D429": 2,
+      "D435": 2,
+      "D438": 2,
+      "D443": 2,
+      "D449": 2,
+      "D451": 2,
+      "D452": 2,
+      "D453": 2,
+      "D456": 2,
+      "D457": 2,
+      "D459": 2,
+      "D465": 2,
+      "D467": 2,
+      "D473": 2,
+      "D478": 2,
+      "D479": 2,
+      "D480": 2,
+      "D483": 2,
+      "D487": 2,
+      "D488": 2,
+      "D499": 2,
+      "D505": 2,
+      "D181": 1,
+      "D193": 1,
+      "D194": 1,
+      "D195": 1,
+      "D214": 1,
+      "D219": 1,
+      "D221": 1,
+      "D231": 1,
+      "D232": 1,
+      "D250": 1,
+      "D255": 1,
+      "D256": 1,
+      "D267": 1,
+      "D290": 1,
+      "D301": 1,
+      "D311": 1,
+      "D312": 1,
+      "D323": 1,
+      "D340": 1,
+      "D355": 1,
+      "D371": 1,
+      "D372": 1,
+      "D376": 1,
+      "D378": 1,
+      "D391": 1,
+      "D392": 1,
+      "D398": 1,
+      "D400": 1,
+      "D411": 1,
+      "D415": 1,
+      "D430": 1,
+      "D431": 1,
+      "D437": 1,
+      "D439": 1,
+      "D450": 1,
+      "D454": 1,
+      "D490": 1,
+      "D513": 1
+    },
+    "cross_fragment_ambiguity": [
+      {
+        "molecule": "D183_A711",
+        "reason": "automorphism_changes_donor_acceptor_partition",
+        "n_partitions": 2,
+        "n_matches_observed": 4
+      }
+    ],
+    "errors": [],
+    "definition": {
+      "graph_status": "Automorphisms of the assembled heavy-atom graph, capped at 8 matches.",
+      "legacy_labeler": "First GetSubstructMatch after deleting [A], compared with the port partition on the assembled atom order."
+    }
+  },
+  "d188_d262": {
+    "edit": {
+      "classification": "substituent_on_different_site_or_different_core",
+      "same_site": false,
+      "same_stripped_core": false,
+      "left": {
+        "n_substituents": 1,
+        "kinds": [
+          "F"
+        ],
+        "kind": "F",
+        "same_site_key": "c1ccc2c(c1)c1cc[cH:2]cc1[nH:1]2",
+        "removed_atoms": 1
+      },
+      "right": {
+        "n_substituents": 1,
+        "kinds": [
+          "OMe"
+        ],
+        "kind": "OMe",
+        "same_site_key": "c1ccc2c(c1)c1c(ccc[cH:2]1)[nH:1]2",
+        "removed_atoms": 2
+      }
+    },
+    "quartet_logs": {
+      "D188_A709": true,
+      "D262_A709": true,
+      "D188_A711": true,
+      "D262_A711": true
+    },
+    "site_note": {
+      "D188_smiles": "c(F)1ccc2c(c1)N[A]c1ccccc12",
+      "D262_smiles": "c1cc(OC)c2c(c1)N[A]c1ccccc12",
+      "D188_core": "c1ccc2c(c1)c1cc[cH:2]cc1[nH:1]2",
+      "D262_core": "c1ccc2c(c1)c1c(ccc[cH:2]1)[nH:1]2",
+      "why": "Both parents carry one terminal substituent, F on D188 and methoxy on D262, but stripping that substituent does not leave the same mapped core. The attachment carbon is not the same site relative to the carbazole nitrogen port."
+    }
+  },
+  "nto_recovery": {
+    "tested_molecule": "D330_A709",
+    "log_contains_five_excited_states_and_ci_coefficients": true,
+    "dft_fchk_contains_ground_state_orbitals": true,
+    "excited_state_fchk_present": false,
+    "s2_to_s5_nto_files_present": false,
+    "conclusion": "S2-S5 NTO, transition-density, and fragment-CT labels were not recovered. The TDDFT log has CI coefficients and the DFT fchk has orbitals, but the excited-state fchk required by the existing Multiwfn extractor is absent. No formchk or Gaussian job was run."
+  }
+}
