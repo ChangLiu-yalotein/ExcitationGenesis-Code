@@ -1,0 +1,77 @@
+[
+  {
+    "edit": "single_F_to_OMe_candidate",
+    "parent": "Cc1ccc2c(c1)C1(c3ccccc3-c3ccccc31)c1cc(C)ccc1[*:1]N2",
+    "site_distance_to_attachment": [
+      3
+    ],
+    "donor_f": "D317",
+    "donor_ome": "D172",
+    "acceptors": [
+      "A709",
+      "A711"
+    ],
+    "complete_in_full_xy": true,
+    "same_site_by_distance": true
+  },
+  {
+    "edit": "single_F_to_OMe_candidate",
+    "parent": "c1ccc2c(c1)N[*:1]c1ccccc1-2",
+    "site_distance_to_attachment": [
+      4
+    ],
+    "donor_f": "D188",
+    "donor_ome": "D262",
+    "acceptors": [
+      "A709",
+      "A711"
+    ],
+    "complete_in_full_xy": true,
+    "same_site_by_distance": true
+  },
+  {
+    "edit": "single_F_to_OMe_candidate",
+    "parent": "CCCCCCCCn1c(=O)c2c[*:1]sc(-c3cc4c(-c5ccc(CC(CC)CCCC)s5)c5sccc5c(-c5ccc(CC(CC)CCCC)s5)c4s3)c-2c1=O",
+    "site_distance_to_attachment": [
+      9
+    ],
+    "donor_f": "D371",
+    "donor_ome": "D255",
+    "acceptors": [
+      "A709",
+      "A711"
+    ],
+    "complete_in_full_xy": true,
+    "same_site_by_distance": true
+  },
+  {
+    "edit": "single_F_to_OMe_candidate",
+    "parent": "CCCCC(CC)COc1cccc(-c2nc3c(nc2-c2cccc(OCC(CC)CCCC)c2)=C(c2cccs2)C=C[*:1]C=3)c1",
+    "site_distance_to_attachment": [
+      6
+    ],
+    "donor_f": "D260",
+    "donor_ome": "D326",
+    "acceptors": [
+      "A709",
+      "A711"
+    ],
+    "complete_in_full_xy": true,
+    "same_site_by_distance": true
+  },
+  {
+    "edit": "single_F_to_OMe_candidate",
+    "parent": "CC1(C)c2cc(Br)ccc2N[*:1]c2ccc(Br)cc21",
+    "site_distance_to_attachment": [
+      3
+    ],
+    "donor_f": "D266",
+    "donor_ome": "D331",
+    "acceptors": [
+      "A709",
+      "A711"
+    ],
+    "complete_in_full_xy": true,
+    "same_site_by_distance": true
+  }
+]

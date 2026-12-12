@@ -1,0 +1,14 @@
+{
+  "molecules": 76992,
+  "unparsed": 0,
+  "unique_donors": 309,
+  "unique_acceptors": 354,
+  "donor_edit_pairs_same_acceptor": 9431028,
+  "acceptor_edit_pairs_same_donor": 10759943,
+  "complete_2x2_cycles": 1141069850,
+  "note": "Counts are ID-graph counts from full_xy_pass_ids. They are not yet chemical-edit classes and are not proof that every cycle shares one protocol.",
+  "donor_degree_min": 2,
+  "donor_degree_max": 347,
+  "acceptor_degree_min": 2,
+  "acceptor_degree_max": 300
+}

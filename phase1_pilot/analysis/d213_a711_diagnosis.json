@@ -1,0 +1,147 @@
+{
+  "source_smiles": "COc1ccc2nsnc2c1N(c1ccccc1)c1cccc(F)c1",
+  "library_donor": "c1c(F)cc(N[A]c2ccccc2)cc1",
+  "library_acceptor": "COc1ccc2nsnc2c1[A]",
+  "mol_block_atoms": 39,
+  "composition": {
+    "C": 19,
+    "O": 1,
+    "N": 3,
+    "S": 1,
+    "F": 1,
+    "H": 14
+  },
+  "unknown_with_explicit_h": [
+    {
+      "index": 12,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 13,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 14,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 15,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 16,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 17,
+      "symbol": "C",
+      "degree": 3,
+      "origin": "unknown"
+    },
+    {
+      "index": 25,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 26,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 27,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 28,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 29,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 30,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 31,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 32,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 33,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 34,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 35,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 36,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 37,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    },
+    {
+      "index": 38,
+      "symbol": "H",
+      "degree": 1,
+      "origin": "unknown"
+    }
+  ],
+  "unknown_count_with_explicit_h": 20,
+  "unknown_heavy_indices": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "heavy_atom_count": 25,
+  "conclusion": "Unknown atoms remain after removing explicit hydrogens; this is not only a hydrogen-label issue."
+}

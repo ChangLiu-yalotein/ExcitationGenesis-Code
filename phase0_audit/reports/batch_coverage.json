@@ -1,0 +1,65 @@
+{
+  "source": "rest18387/four_batch_census.json dated 2026-11-24, plus local ID-list sizes. Not a new full filesystem recount.",
+  "index_sizes": {
+    "full_xy_pass": 76992,
+    "h7316": 7274,
+    "f1753": 1066,
+    "q1160": 1160,
+    "rest18387": 18387,
+    "pm6_success_18647_file": 18647
+  },
+  "batches": {
+    "H7316": {
+      "target": 7274,
+      "pm6_normal_termination": 7261,
+      "dft_success": 7274,
+      "tddft_normal_termination": 7273,
+      "feature_manifest_passed": 7248,
+      "six_cubes_qa_passed": 7265,
+      "pm6_remaining": 13,
+      "dft_remaining": 0,
+      "tddft_remaining": 1,
+      "feature_remaining": 26,
+      "cube_local_remaining": 9
+    },
+    "f1753": {
+      "target": 1066,
+      "pm6_normal_termination": 1066,
+      "dft_success": 1066,
+      "tddft_normal_termination": 1066,
+      "feature_manifest_passed": 1062,
+      "six_cubes_qa_passed": 1062,
+      "pm6_remaining": 0,
+      "dft_remaining": 0,
+      "tddft_remaining": 0,
+      "feature_remaining": 4,
+      "cube_local_remaining": 4
+    },
+    "Q1160": {
+      "target": 1160,
+      "pm6_normal_termination": 1160,
+      "dft_success": 1160,
+      "tddft_normal_termination": 1160,
+      "feature_manifest_passed": 1101,
+      "six_cubes_qa_passed": 1155,
+      "pm6_remaining": 0,
+      "dft_remaining": 0,
+      "tddft_remaining": 0,
+      "feature_remaining": 59,
+      "cube_local_remaining": 5
+    },
+    "REST18387": {
+      "target": 18387,
+      "pm6_normal_termination": 9242,
+      "dft_success": 9152,
+      "tddft_normal_termination": 8510,
+      "feature_manifest_passed": 10,
+      "six_cubes_qa_passed": 211,
+      "pm6_remaining": 9145,
+      "dft_remaining": 9235,
+      "tddft_remaining": 9877,
+      "feature_remaining": 18377,
+      "cube_local_remaining": 18176
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "home_project": "/home/h3/yali862c/ExcitationGenesis",
+  "ws_project": "/data/horse/ws/yali862c-yali862c_density_phase1_20261108/ExcitationGenesis",
+  "full_xy_ids": "/home/h3/yali862c/ExcitationNexus_Jobs/molecules/FeatureEngineering/v4/full_xy_pass_ids.txt",
+  "workspace_pointers": "/home/h3/yali862c/ExcitationNexus_Jobs/molecules/3d_gen_results/all_molecules_calculation/dft/batch_v31_both_new/.workspaces",
+  "components": "/data/horse/ws/yali862c-v31_handoff_audit_20261025/ExcitationNexus_V3_1_FINAL_SERVER_HANDOFF_2026-10-23/01_FROZEN_DATA/components",
+  "source_records": "/data/horse/ws/yali862c-v31_handoff_audit_20261025/v31_both_new_records",
+  "k234": "/data/horse/ws/yali862c-yali862c_density_phase1_20261108/FeatureEngineering/production_k234_v1",
+  "four_batch_census": "/home/h3/yali862c/ExcitationNexus_Jobs/molecules/FeatureEngineering/rest18387/four_batch_census.json",
+  "origin_mapping": "/home/h3/yali862c/ExcitationNexus_Jobs/molecules/3d_gen_results/all_molecules_calculation/pm6/pm6_origin_mapping.py"
+}

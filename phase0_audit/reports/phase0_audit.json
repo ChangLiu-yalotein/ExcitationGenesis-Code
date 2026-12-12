@@ -1,0 +1,1659 @@
+{
+  "pilot": [
+    {
+      "molecule_id": "D330_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_pm6.chk",
+          "bytes": 6332416
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_pm6.log",
+          "bytes": 1863583
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_pm6.gjf",
+          "bytes": 1676
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/dft/D330_A709_dft.chk",
+          "bytes": 13316096
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/dft/D330_A709_dft.log",
+          "bytes": 1949496
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/dft/D330_A709_dft.gjf",
+          "bytes": 1674
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_dft.fchk",
+          "bytes": 6983965
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_tddft.chk",
+          "bytes": 43503616
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_tddft.log",
+          "bytes": 2761304
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_excitation.json",
+          "bytes": 2281
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_properties.json",
+          "bytes": 819
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_trans_dip.out",
+          "bytes": 11649
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_sidecar.json",
+          "bytes": 1035
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Oc1c([H])c([H])c(F)c([H])c1N2c1c(F)c([H])c([H])c2nsnc12",
+        "num_atoms": 34,
+        "donor_smiles": "c1ccc2c(c1)N[A]c1cc(F)ccc1O2",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.521,
+            "oscillator_strength": 0.014
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.1452,
+            "oscillator_strength": 0.039
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.1851,
+            "oscillator_strength": 0.0769
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.2558,
+            "oscillator_strength": 0.0258
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5825,
+            "oscillator_strength": 0.1685
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.252,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D191_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_pm6.chk",
+          "bytes": 6955008
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_pm6.log",
+          "bytes": 2091232
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_pm6.gjf",
+          "bytes": 1849
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/dft/D191_A709_dft.chk",
+          "bytes": 14757888
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/dft/D191_A709_dft.log",
+          "bytes": 1967741
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/dft/D191_A709_dft.gjf",
+          "bytes": 1846
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_dft.fchk",
+          "bytes": 7738666
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_tddft.chk",
+          "bytes": 48209920
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_tddft.log",
+          "bytes": 3005761
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_excitation.json",
+          "bytes": 2287
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_properties.json",
+          "bytes": 820
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_trans_dip.out",
+          "bytes": 11650
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_sidecar.json",
+          "bytes": 1103
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Oc1c([H])c([H])c(OC([H])([H])[H])c([H])c1N2c1c(F)c([H])c([H])c2nsnc12",
+        "num_atoms": 38,
+        "donor_smiles": "c(OC)1ccc2c(c1)N[A]c1ccccc1O2",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.4513,
+            "oscillator_strength": 0.0143
+          },
+          {
+            "state": 2,
+            "energy_ev": 3.9085,
+            "oscillator_strength": 0.0027
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.1804,
+            "oscillator_strength": 0.0665
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.197,
+            "oscillator_strength": 0.0611
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5574,
+            "oscillator_strength": 0.1844
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.159,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D330_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_pm6.chk",
+          "bytes": 6955008
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_pm6.log",
+          "bytes": 2428089
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_pm6.gjf",
+          "bytes": 1841
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/dft/D330_A711_dft.chk",
+          "bytes": 14757888
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/dft/D330_A711_dft.log",
+          "bytes": 1056140
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/dft/D330_A711_dft.gjf",
+          "bytes": 1845
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_dft.fchk",
+          "bytes": 7675325
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_tddft.chk",
+          "bytes": 48209920
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_tddft.log",
+          "bytes": 2626594
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_excitation.json",
+          "bytes": 2295
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_properties.json",
+          "bytes": 820
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_trans_dip.out",
+          "bytes": 11651
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_sidecar.json",
+          "bytes": 1111
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Oc1c([H])c([H])c(F)c([H])c1N2c1c(OC([H])([H])[H])c([H])c([H])c2nsnc12",
+        "num_atoms": 38,
+        "donor_smiles": "c1ccc2c(c1)N[A]c1cc(F)ccc1O2",
+        "acceptor_smiles": "COc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.5211,
+            "oscillator_strength": 0.001
+          },
+          {
+            "state": 2,
+            "energy_ev": 3.8449,
+            "oscillator_strength": 0.1333
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.0936,
+            "oscillator_strength": 0.0398
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.2992,
+            "oscillator_strength": 0.0004
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5443,
+            "oscillator_strength": 0.182
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.184,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D191_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_pm6.chk",
+          "bytes": 7589888
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_pm6.log",
+          "bytes": 2253941
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_pm6.gjf",
+          "bytes": 2012
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/dft/D191_A711_dft.chk",
+          "bytes": 16277504
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/dft/D191_A711_dft.log",
+          "bytes": 880841
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/dft/D191_A711_dft.gjf",
+          "bytes": 2016
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_dft.fchk",
+          "bytes": 8455086
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_tddft.chk",
+          "bytes": 53157888
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_tddft.log",
+          "bytes": 2956822
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_excitation.json",
+          "bytes": 2290
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_properties.json",
+          "bytes": 823
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_trans_dip.out",
+          "bytes": 11648
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_sidecar.json",
+          "bytes": 1183
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Oc1c([H])c([H])c(OC([H])([H])[H])c([H])c1N2c1c(OC([H])([H])[H])c([H])c([H])c2nsnc12",
+        "num_atoms": 42,
+        "donor_smiles": "c(OC)1ccc2c(c1)N[A]c1ccccc1O2",
+        "acceptor_smiles": "COc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.8985,
+            "oscillator_strength": 0.0001
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.0481,
+            "oscillator_strength": 0.1244
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.181,
+            "oscillator_strength": 0.0254
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.3201,
+            "oscillator_strength": 0.0007
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5607,
+            "oscillator_strength": 0.1926
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.001,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D348_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_pm6.chk",
+          "bytes": 6414336
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_pm6.log",
+          "bytes": 1741163
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_pm6.gjf",
+          "bytes": 1672
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/dft/D348_A709_dft.chk",
+          "bytes": 13549568
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/dft/D348_A709_dft.log",
+          "bytes": 748192
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/dft/D348_A709_dft.gjf",
+          "bytes": 1678
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_dft.fchk",
+          "bytes": 7026949
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_tddft.chk",
+          "bytes": 44093440
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_tddft.log",
+          "bytes": 2653066
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_excitation.json",
+          "bytes": 2288
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_properties.json",
+          "bytes": 820
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/tddft/D348_A709_trans_dip.out",
+          "bytes": 11646
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_sidecar.json",
+          "bytes": 1033
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Sc1c([H])c(F)c([H])c([H])c1N2c1c(F)c([H])c([H])c2nsnc12",
+        "num_atoms": 34,
+        "donor_smiles": "c1ccc2c(c1)N[A]c1ccc(F)cc1S2",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.8139,
+            "oscillator_strength": 0.0001
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.0595,
+            "oscillator_strength": 0.1197
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.2004,
+            "oscillator_strength": 0.0033
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.2478,
+            "oscillator_strength": 0.0005
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.6104,
+            "oscillator_strength": 0.1768
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.124,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D218_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_pm6.chk",
+          "bytes": 7045120
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_pm6.log",
+          "bytes": 1936609
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_pm6.gjf",
+          "bytes": 1847
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/dft/D218_A709_dft.chk",
+          "bytes": 15003648
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/dft/D218_A709_dft.log",
+          "bytes": 862789
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/dft/D218_A709_dft.gjf",
+          "bytes": 1851
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_dft.fchk",
+          "bytes": 7796974
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_tddft.chk",
+          "bytes": 48828416
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_tddft.log",
+          "bytes": 2853817
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_excitation.json",
+          "bytes": 2296
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_properties.json",
+          "bytes": 821
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/tddft/D218_A709_trans_dip.out",
+          "bytes": 11651
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_sidecar.json",
+          "bytes": 1101
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Sc1c([H])c(OC([H])([H])[H])c([H])c([H])c1N2c1c(F)c([H])c([H])c2nsnc12",
+        "num_atoms": 38,
+        "donor_smiles": "c1c(OC)cc2c(c1)N[A]c1ccccc1S2",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.6818,
+            "oscillator_strength": 0.0009
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.025,
+            "oscillator_strength": 0.1194
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.1533,
+            "oscillator_strength": 0.0037
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.2036,
+            "oscillator_strength": 0.0014
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5988,
+            "oscillator_strength": 0.106
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.097,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D348_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_pm6.chk",
+          "bytes": 7045120
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_pm6.log",
+          "bytes": 1819076
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_pm6.gjf",
+          "bytes": 1843
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/dft/D348_A711_dft.chk",
+          "bytes": 15003648
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/dft/D348_A711_dft.log",
+          "bytes": 813710
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/dft/D348_A711_dft.gjf",
+          "bytes": 1851
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_dft.fchk",
+          "bytes": 7793250
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_tddft.chk",
+          "bytes": 48828416
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_tddft.log",
+          "bytes": 2712357
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_excitation.json",
+          "bytes": 2297
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_properties.json",
+          "bytes": 824
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/tddft/D348_A711_trans_dip.out",
+          "bytes": 11651
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_sidecar.json",
+          "bytes": 1111
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Sc1c([H])c(F)c([H])c([H])c1N2c1c(OC([H])([H])[H])c([H])c([H])c2nsnc12",
+        "num_atoms": 38,
+        "donor_smiles": "c1ccc2c(c1)N[A]c1ccc(F)cc1S2",
+        "acceptor_smiles": "COc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.7976,
+            "oscillator_strength": 0.0002
+          },
+          {
+            "state": 2,
+            "energy_ev": 3.737,
+            "oscillator_strength": 0.1326
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.1325,
+            "oscillator_strength": 0.0004
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.29,
+            "oscillator_strength": 0.002
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5441,
+            "oscillator_strength": 0.2037
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.177,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D218_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_pm6.chk",
+          "bytes": 7684096
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_pm6.log",
+          "bytes": 2126168
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_pm6.gjf",
+          "bytes": 2015
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/dft/D218_A711_dft.chk",
+          "bytes": 16535552
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/dft/D218_A711_dft.log",
+          "bytes": 887138
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/dft/D218_A711_dft.gjf",
+          "bytes": 2015
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_dft.fchk",
+          "bytes": 8598442
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_tddft.chk",
+          "bytes": 53809152
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_tddft.log",
+          "bytes": 3156727
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_excitation.json",
+          "bytes": 2284
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_properties.json",
+          "bytes": 818
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/tddft/D218_A711_trans_dip.out",
+          "bytes": 11648
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_sidecar.json",
+          "bytes": 1181
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c2c(c1[H])Sc1c([H])c(OC([H])([H])[H])c([H])c([H])c1N2c1c(OC([H])([H])[H])c([H])c([H])c2nsnc12",
+        "num_atoms": 42,
+        "donor_smiles": "c1c(OC)cc2c(c1)N[A]c1ccccc1S2",
+        "acceptor_smiles": "COc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.654,
+            "oscillator_strength": 0.0006
+          },
+          {
+            "state": 2,
+            "energy_ev": 3.7075,
+            "oscillator_strength": 0.1305
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.1274,
+            "oscillator_strength": 0.0018
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.1774,
+            "oscillator_strength": 0.0028
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.5286,
+            "oscillator_strength": 0.1757
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 4.138,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D213_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/pm6/D213_A709_pm6.chk",
+          "bytes": 6365184
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/pm6/D213_A709_pm6.log",
+          "bytes": 1827963
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/pm6/D213_A709_pm6.gjf",
+          "bytes": 1714
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/dft/D213_A709_dft.chk",
+          "bytes": 12685312
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/dft/D213_A709_dft.log",
+          "bytes": 697374
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/dft/D213_A709_dft.gjf",
+          "bytes": 1712
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_dft.fchk",
+          "bytes": 6530408
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_tddft.chk",
+          "bytes": 41185280
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_tddft.log",
+          "bytes": 2882457
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_excitation.json",
+          "bytes": 2288
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_properties.json",
+          "bytes": 823
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/tddft/D213_A709_trans_dip.out",
+          "bytes": 11647
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_447/D213_A709/pm6/D213_A709_sidecar.json",
+          "bytes": 1049
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c(N(c2c([H])c([H])c([H])c(F)c2[H])c2c(F)c([H])c([H])c3nsnc23)c([H])c1[H]",
+        "num_atoms": 35,
+        "donor_smiles": "c1c(F)cc(N[A]c2ccccc2)cc1",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 3.0276,
+            "oscillator_strength": 0.1186
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.3833,
+            "oscillator_strength": 0.0505
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.6586,
+            "oscillator_strength": 0.1286
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.7325,
+            "oscillator_strength": 0.0049
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.8121,
+            "oscillator_strength": 0.234
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 3.153,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D285_A709",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/pm6/D285_A709_pm6.chk",
+          "bytes": 6987776
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/pm6/D285_A709_pm6.log",
+          "bytes": 1746635
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/pm6/D285_A709_pm6.gjf",
+          "bytes": 1890
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/dft/D285_A709_dft.chk",
+          "bytes": 14094336
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/dft/D285_A709_dft.log",
+          "bytes": 765031
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/dft/D285_A709_dft.gjf",
+          "bytes": 1884
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_dft.fchk",
+          "bytes": 7269541
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_tddft.chk",
+          "bytes": 45768704
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_tddft.log",
+          "bytes": 2957022
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_excitation.json",
+          "bytes": 2295
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_properties.json",
+          "bytes": 820
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/tddft/D285_A709_trans_dip.out",
+          "bytes": 11651
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1294/D285_A709/pm6/D285_A709_sidecar.json",
+          "bytes": 1117
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c(N(c2c([H])c([H])c([H])c(OC([H])([H])[H])c2[H])c2c(F)c([H])c([H])c3nsnc23)c([H])c1[H]",
+        "num_atoms": 39,
+        "donor_smiles": "c1ccc(N[A]c2cc(OC)ccc2)cc1",
+        "acceptor_smiles": "Fc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 2.9592,
+            "oscillator_strength": 0.123
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.3574,
+            "oscillator_strength": 0.0381
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.4716,
+            "oscillator_strength": 0.014
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.6589,
+            "oscillator_strength": 0.1092
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.7434,
+            "oscillator_strength": 0.0022
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 3.354,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    },
+    {
+      "molecule_id": "D213_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_1233/D213_A711",
+      "in_indexes": {
+        "full_xy_pass": false,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "UNVERIFIED",
+      "dft_route": "",
+      "tddft_route": "",
+      "assets": {
+        "pm6_chk": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "pm6_log": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "pm6_gjf": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "dft_chk": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "dft_log": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "dft_gjf": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "dft_fchk": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "tddft_chk": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "tddft_log": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "tddft_gjf": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "excitation_json": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "properties_json": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "trans_dip": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        },
+        "sidecar": {
+          "status": "MISSING",
+          "path": "",
+          "bytes": 0
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": null,
+        "num_atoms": null,
+        "donor_smiles": null,
+        "acceptor_smiles": null
+      },
+      "excitation": {
+        "n_states": 0
+      },
+      "k234_dir_exists": false,
+      "k234_passed": false,
+      "k234_channels_present": {}
+    },
+    {
+      "molecule_id": "D285_A711",
+      "workspace": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711",
+      "in_indexes": {
+        "full_xy_pass": true,
+        "h7316": false,
+        "f1753": false,
+        "q1160": false,
+        "rest18387": false,
+        "pm6_success_18647_file": false
+      },
+      "protocol": "MATCHES_V31_B3LYP_OPT_CAMB3LYP_TD5",
+      "dft_route": "#p B3LYP/6-31G(d) Opt SCF=Converge=8 NoSymm MaxDisk=80GB",
+      "tddft_route": "#p CAM-B3LYP/ChkBasis TD(NStates=5,Root=1) Geom=AllCheck Guess=TCheck IOp(6/8=3) IOp(9/40=4) NoSymm",
+      "assets": {
+        "pm6_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/pm6/D285_A711_pm6.chk",
+          "bytes": 7618560
+        },
+        "pm6_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/pm6/D285_A711_pm6.log",
+          "bytes": 2532720
+        },
+        "pm6_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/pm6/D285_A711_pm6.gjf",
+          "bytes": 2055
+        },
+        "dft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/dft/D285_A711_dft.chk",
+          "bytes": 15581184
+        },
+        "dft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/dft/D285_A711_dft.log",
+          "bytes": 1723617
+        },
+        "dft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/dft/D285_A711_dft.gjf",
+          "bytes": 2049
+        },
+        "dft_fchk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_dft.fchk",
+          "bytes": 8114937
+        },
+        "tddft_chk": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_tddft.chk",
+          "bytes": 50593792
+        },
+        "tddft_log": {
+          "status": "VERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_tddft.log",
+          "bytes": 3441676
+        },
+        "tddft_gjf": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_tddft.gjf",
+          "bytes": 184
+        },
+        "excitation_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_excitation.json",
+          "bytes": 2297
+        },
+        "properties_json": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_properties.json",
+          "bytes": 820
+        },
+        "trans_dip": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/tddft/D285_A711_trans_dip.out",
+          "bytes": 11648
+        },
+        "sidecar": {
+          "status": "PRESENT_UNVERIFIED",
+          "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2517/D285_A711/pm6/D285_A711_sidecar.json",
+          "bytes": 1197
+        }
+      },
+      "sidecar": {
+        "canonical_smiles": "[H]c1c([H])c([H])c(N(c2c([H])c([H])c([H])c(OC([H])([H])[H])c2[H])c2c(OC([H])([H])[H])c([H])c([H])c3nsnc23)c([H])c1[H]",
+        "num_atoms": 43,
+        "donor_smiles": "c1ccc(N[A]c2cc(OC)ccc2)cc1",
+        "acceptor_smiles": "COc1ccc2nsnc2c1[A]"
+      },
+      "excitation": {
+        "method": "CAM-B3LYP/6-31G(d)",
+        "nstates_requested": 5,
+        "n_states": 5,
+        "states": [
+          {
+            "state": 1,
+            "energy_ev": 3.1024,
+            "oscillator_strength": 0.0557
+          },
+          {
+            "state": 2,
+            "energy_ev": 4.1561,
+            "oscillator_strength": 0.0773
+          },
+          {
+            "state": 3,
+            "energy_ev": 4.4656,
+            "oscillator_strength": 0.0934
+          },
+          {
+            "state": 4,
+            "energy_ev": 4.6641,
+            "oscillator_strength": 0.0749
+          },
+          {
+            "state": 5,
+            "energy_ev": 4.7622,
+            "oscillator_strength": 0.2551
+          }
+        ],
+        "analyzed_state": 1,
+        "D_index_angstrom": 3.132,
+        "normal_termination": true
+      },
+      "k234_dir_exists": true,
+      "k234_passed": true,
+      "k234_channels_present": {
+        "homo": true,
+        "lumo": true,
+        "esp": true,
+        "density": true
+      }
+    }
+  ],
+  "panels": [
+    {
+      "panel": "P2",
+      "members": [
+        "D330_A709",
+        "D191_A709",
+        "D330_A711",
+        "D191_A711"
+      ],
+      "all_four_have_s1_s5_json": true,
+      "missing_excitation_json": []
+    },
+    {
+      "panel": "P3",
+      "members": [
+        "D348_A709",
+        "D218_A709",
+        "D348_A711",
+        "D218_A711"
+      ],
+      "all_four_have_s1_s5_json": true,
+      "missing_excitation_json": []
+    },
+    {
+      "panel": "P1",
+      "members": [
+        "D213_A709",
+        "D285_A709",
+        "D213_A711",
+        "D285_A711"
+      ],
+      "all_four_have_s1_s5_json": false,
+      "missing_excitation_json": [
+        "D213_A711"
+      ]
+    }
+  ],
+  "full_xy_graph": {
+    "molecules": 76992,
+    "unparsed": 0,
+    "unique_donors": 309,
+    "unique_acceptors": 354,
+    "donor_edit_pairs_same_acceptor": 9431028,
+    "acceptor_edit_pairs_same_donor": 10759943,
+    "complete_2x2_cycles": 1141069850,
+    "note": "Counts are ID-graph counts from full_xy_pass_ids. They are not yet chemical-edit classes and are not proof that every cycle shares one protocol.",
+    "donor_degree_min": 2,
+    "donor_degree_max": 347,
+    "acceptor_degree_min": 2,
+    "acceptor_degree_max": 300
+  },
+  "k234_directory_count": 76994,
+  "four_batch_census_source": "/home/h3/yali862c/ExcitationNexus_Jobs/molecules/FeatureEngineering/rest18387/four_batch_census.json",
+  "four_batch_census_finished": "2026-11-24 08:47:31 +0100",
+  "four_batch_targets": {
+    "H7316": 7274,
+    "f1753": 1066,
+    "Q1160": 1160,
+    "REST18387": 18387
+  }
+}
