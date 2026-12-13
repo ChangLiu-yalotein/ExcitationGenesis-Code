@@ -1,0 +1,433 @@
+{
+  "schema": "eg-input-binding-audit-v067",
+  "records": [
+    {
+      "molecule_id": "D330_A709",
+      "panel": "P2",
+      "cell": "00",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_pm6.gjf",
+        "bytes": 1676,
+        "sha256": "cdd6c0d136a1b195af1e880bed88749ed673334f34db60fe893763c07cb41e93",
+        "mtime_ns": 1792950106000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/pm6/D330_A709_sidecar.json",
+        "bytes": 1035,
+        "sha256": "3e57212da362da889fd71afc61e5f61d54cb03be353ffb34274ad6e55a4fd728",
+        "mtime_ns": 1792950106000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        21,
+        22,
+        23,
+        24,
+        19,
+        20,
+        8,
+        6,
+        7,
+        2,
+        3,
+        4,
+        5,
+        25,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        9
+      ],
+      "torsion_indices_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D191_A709",
+      "panel": "P2",
+      "cell": "10",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_pm6.gjf",
+        "bytes": 1849,
+        "sha256": "013147f67cfb8c0a5f8b7afe67424b327cc35378b62daeed7e335e85c589ccec",
+        "mtime_ns": 1792950909000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/pm6/D191_A709_sidecar.json",
+        "bytes": 1103,
+        "sha256": "95b6ef5033050fa7872fa076d0738b5dea423196715ad67772c2f0b4152cbe48",
+        "mtime_ns": 1792950909000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        22,
+        23,
+        24,
+        25,
+        20,
+        21,
+        9,
+        7,
+        8,
+        3,
+        4,
+        5,
+        6,
+        26,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        10
+      ],
+      "torsion_indices_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D330_A711",
+      "panel": "P2",
+      "cell": "01",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_pm6.gjf",
+        "bytes": 1841,
+        "sha256": "538f7c45d83a97883016b5373f7c3b8e2f595f1522e648a8f7ce1cc58e78cf95",
+        "mtime_ns": 1792951028000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/pm6/D330_A711_sidecar.json",
+        "bytes": 1111,
+        "sha256": "8e04c9693fff6f7b86094ae9bb1d881e5e7db71a279c87032613cbc149f04fa0",
+        "mtime_ns": 1792951028000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        15,
+        16,
+        17,
+        18,
+        13,
+        14,
+        12,
+        26,
+        25,
+        23,
+        22,
+        21,
+        20,
+        19,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "torsion_indices_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D191_A711",
+      "panel": "P2",
+      "cell": "11",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_pm6.gjf",
+        "bytes": 2012,
+        "sha256": "fdbab08ee349505962254660dfd8da19fd71df64605826e28ca45447f830f70c",
+        "mtime_ns": 1792952510000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/pm6/D191_A711_sidecar.json",
+        "bytes": 1183,
+        "sha256": "bc45b3aaab89fb500b2f758f0e421f3cc3a1444df61bef2be408682068ffb20d",
+        "mtime_ns": 1792952510000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        23,
+        24,
+        25,
+        26,
+        21,
+        22,
+        9,
+        7,
+        8,
+        3,
+        4,
+        5,
+        6,
+        27,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        10
+      ],
+      "torsion_indices_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D348_A709",
+      "panel": "P3",
+      "cell": "00",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_pm6.gjf",
+        "bytes": 1672,
+        "sha256": "8139ef8bc18cad3a0250e35f8374d3e6c31a8c89b851785efc157a33047be6fb",
+        "mtime_ns": 1792950107000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_355/D348_A709/pm6/D348_A709_sidecar.json",
+        "bytes": 1033,
+        "sha256": "b91c62f2158b5fb969dc2fc89be890e8c2c3c9b8f8b5e20c6a96086150294cfb",
+        "mtime_ns": 1792950107000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        12,
+        11,
+        10,
+        9,
+        14,
+        13,
+        15,
+        5,
+        4,
+        3,
+        2,
+        7,
+        6,
+        8,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        16
+      ],
+      "torsion_indices_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D218_A709",
+      "panel": "P3",
+      "cell": "10",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_pm6.gjf",
+        "bytes": 1847,
+        "sha256": "709ce1c9988b464fc06240f4442b5cde94b8d2b7db45bb36f1135c08192bd787",
+        "mtime_ns": 1792950910000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1013/D218_A709/pm6/D218_A709_sidecar.json",
+        "bytes": 1101,
+        "sha256": "54c57fce769487e82d689ad933dfa8f5981a0e71ad493579359c7b369d7b75b1",
+        "mtime_ns": 1792950910000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        13,
+        12,
+        11,
+        10,
+        15,
+        14,
+        16,
+        6,
+        5,
+        4,
+        3,
+        8,
+        7,
+        9,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        17
+      ],
+      "torsion_indices_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D348_A711",
+      "panel": "P3",
+      "cell": "01",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_pm6.gjf",
+        "bytes": 1843,
+        "sha256": "0d09b70a9a76fc0f98ec2669fe4525e675cd0c825d158b1b9f9a7d0ae3e14066",
+        "mtime_ns": 1792951029000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_1100/D348_A711/pm6/D348_A711_sidecar.json",
+        "bytes": 1111,
+        "sha256": "faa2f66ae1c69f2bc8b23946a4db9bbdd666d010a71bb2d73389b099147f1bbd",
+        "mtime_ns": 1792951029000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        15,
+        16,
+        17,
+        18,
+        13,
+        14,
+        12,
+        26,
+        25,
+        24,
+        22,
+        21,
+        20,
+        19,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "torsion_indices_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "legacy_agrees": true
+    },
+    {
+      "molecule_id": "D218_A711",
+      "panel": "P3",
+      "cell": "11",
+      "training_eligible": false,
+      "status": "INPUT_CORE_BINDING_MATCH",
+      "input": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_pm6.gjf",
+        "bytes": 2015,
+        "sha256": "fc895e6c23db94592f2676540396051b3f738f0a94bcbed39060ef0d22de9b6c",
+        "mtime_ns": 1792952551000000000
+      },
+      "sidecar": {
+        "path": "/data/horse/ws/yali862c-v31bothnew_40150915_2075/D218_A711/pm6/D218_A711_sidecar.json",
+        "bytes": 1181,
+        "sha256": "f02d274ce847050ccb32254fe350642dd6e0e51d810b9b3afe006672ec0904f8",
+        "mtime_ns": 1792952551000000000
+      },
+      "heavy_isomorphisms": 1,
+      "core_mapping_count": 1,
+      "reference_core_indices_1based": [
+        13,
+        12,
+        11,
+        10,
+        15,
+        14,
+        16,
+        6,
+        5,
+        4,
+        3,
+        8,
+        7,
+        9,
+        18,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        17
+      ],
+      "torsion_indices_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "legacy_agrees": true
+    }
+  ],
+  "counts": {
+    "INPUT_CORE_BINDING_MATCH": 8
+  },
+  "note": "Input graph and common core only. Does not certify optimized output, checkpoint, or electronic properties."
+}

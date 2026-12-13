@@ -1,0 +1,15 @@
+{
+  "training_eligible": false,
+  "torsion10_angle_audit": "9/9 ANGLE_HELD, max periodic deviation 0.000779 deg",
+  "torsion10_not_rerun": [
+    "43519977 tasks 1-3 and 5-10"
+  ],
+  "torsion10_failed_not_resubmitted": "43519977_4 D191_A711 0 deg clash atoms 8 and 34",
+  "jobs": {
+    "torsion_extra_pm6": "43520425",
+    "torsion_dft": "43520426",
+    "torsion_tddft_aftercorr": "43520427",
+    "fixed_core_prepare": "43520428",
+    "fixed_core_pm6_afterok": "43520429"
+  }
+}

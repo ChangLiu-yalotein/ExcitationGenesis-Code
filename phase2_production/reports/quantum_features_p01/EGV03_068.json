@@ -1,0 +1,114 @@
+{
+  "molecule_id": "EGV03_068",
+  "training_eligible": false,
+  "n_basis": 597,
+  "n_alpha": 156,
+  "homo_eV": -5.200449605206732,
+  "lumo_eV": -2.127009693576935,
+  "gap_eV": 3.0734399116297966,
+  "orbital_source": "B3LYP/6-31G(d) DFT fchk; these are not CAM-B3LYP orbitals",
+  "dft_dipole_au": [
+    2.13201136,
+    -0.0879090583,
+    -0.251092407
+  ],
+  "transition_dipoles_au": [
+    {
+      "state": 1,
+      "au": [
+        0.0222,
+        0.0456,
+        0.0018
+      ],
+      "oscillator_strength": 0.0002
+    },
+    {
+      "state": 2,
+      "au": [
+        -3.8483,
+        0.0614,
+        0.3279
+      ],
+      "oscillator_strength": 1.3716
+    },
+    {
+      "state": 3,
+      "au": [
+        0.0102,
+        0.6558,
+        0.0366
+      ],
+      "oscillator_strength": 0.0433
+    },
+    {
+      "state": 4,
+      "au": [
+        -0.0291,
+        1.1788,
+        0.0462
+      ],
+      "oscillator_strength": 0.1553
+    },
+    {
+      "state": 5,
+      "au": [
+        -0.3927,
+        -0.1374,
+        -0.1147
+      ],
+      "oscillator_strength": 0.0212
+    }
+  ],
+  "states": [
+    {
+      "state": 1,
+      "energy_eV": 3.611,
+      "wavelength_nm": 343.35,
+      "oscillator_strength": 0.0002,
+      "printed_excitation_pairs": 2736,
+      "occupied_virtual_space": 68796,
+      "printed_xy_status": "PRINTED_AMPLITUDES_INCOMPLETE"
+    },
+    {
+      "state": 2,
+      "energy_eV": 3.7523,
+      "wavelength_nm": 330.43,
+      "oscillator_strength": 1.3716,
+      "printed_excitation_pairs": 10309,
+      "occupied_virtual_space": 68796,
+      "printed_xy_status": "PRINTED_AMPLITUDES_INCOMPLETE"
+    },
+    {
+      "state": 3,
+      "energy_eV": 4.0973,
+      "wavelength_nm": 302.6,
+      "oscillator_strength": 0.0433,
+      "printed_excitation_pairs": 9350,
+      "occupied_virtual_space": 68796,
+      "printed_xy_status": "PRINTED_AMPLITUDES_INCOMPLETE"
+    },
+    {
+      "state": 4,
+      "energy_eV": 4.5519,
+      "wavelength_nm": 272.38,
+      "oscillator_strength": 0.1553,
+      "printed_excitation_pairs": 8650,
+      "occupied_virtual_space": 68796,
+      "printed_xy_status": "PRINTED_AMPLITUDES_INCOMPLETE"
+    },
+    {
+      "state": 5,
+      "energy_eV": 4.6559,
+      "wavelength_nm": 266.3,
+      "oscillator_strength": 0.0212,
+      "printed_excitation_pairs": 9814,
+      "occupied_virtual_space": 68796,
+      "printed_xy_status": "PRINTED_AMPLITUDES_INCOMPLETE"
+    }
+  ],
+  "full_xy": "NOT_CERTIFIED",
+  "nto": "NOT_COMPUTED",
+  "fragment_ct": "NOT_COMPUTED",
+  "historical_hole_electron_labels": "ISOLATED",
+  "excited_state_density_count": 1785030
+}

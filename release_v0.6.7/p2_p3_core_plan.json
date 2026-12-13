@@ -1,0 +1,611 @@
+{
+  "schema": "eg-panel-core-plan-v066",
+  "rdkit_version": "2025.09.4",
+  "panels": {
+    "P2": {
+      "D_alignment": {
+        "core_maps_F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "map_F_to_OMe": {
+          "1": 12,
+          "2": 13,
+          "3": 14,
+          "4": 15,
+          "5": 10,
+          "6": 11,
+          "7": 9,
+          "8": 7,
+          "9": 8,
+          "10": 1,
+          "12": 4,
+          "13": 5,
+          "14": 6,
+          "15": 16
+        },
+        "all_port_site_preserving_maps": [
+          {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "12": 4,
+            "13": 5,
+            "14": 6,
+            "15": 16
+          }
+        ],
+        "mapping_count": 1,
+        "F_site_map": 10,
+        "OMe_site_map": 1,
+        "F_removed_maps": [
+          11
+        ],
+        "OMe_removed_maps": [
+          2,
+          3
+        ],
+        "F_port_map": 7,
+        "OMe_port_map": 9,
+        "F_neighbor_map": 8,
+        "F_neighbor_choices_at_min_distance": [
+          8
+        ],
+        "OMe_neighbor_map": 7,
+        "OMe_neighbor_alternatives": [
+          7
+        ],
+        "torsion_mapping_status": "UNIQUE_WITHIN_CORE"
+      },
+      "A_alignment": {
+        "core_maps_F": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "map_F_to_OMe": {
+          "2": 3,
+          "3": 4,
+          "4": 5,
+          "5": 6,
+          "6": 7,
+          "7": 8,
+          "8": 9,
+          "9": 10,
+          "10": 11
+        },
+        "all_port_site_preserving_maps": [
+          {
+            "2": 3,
+            "3": 4,
+            "4": 5,
+            "5": 6,
+            "6": 7,
+            "7": 8,
+            "8": 9,
+            "9": 10,
+            "10": 11
+          }
+        ],
+        "mapping_count": 1,
+        "F_site_map": 2,
+        "OMe_site_map": 3,
+        "F_removed_maps": [
+          1
+        ],
+        "OMe_removed_maps": [
+          2,
+          1
+        ],
+        "F_port_map": 10,
+        "OMe_port_map": 11,
+        "F_neighbor_map": 2,
+        "F_neighbor_choices_at_min_distance": [
+          2
+        ],
+        "OMe_neighbor_map": 3,
+        "OMe_neighbor_alternatives": [
+          3
+        ],
+        "torsion_mapping_status": "UNIQUE_WITHIN_CORE"
+      },
+      "cells": {
+        "00": {
+          "molecule_id": "D330_A709",
+          "mapped_smiles": "[cH:1]1[cH:2][cH:3][c:4]2[c:5]([cH:6]1)[N:7]([c:10010]1[c:10002]([F:10001])[cH:10003][cH:10004][c:10005]3[n:10006][s:10007][n:10008][c:10009]31)[c:8]1[cH:9][c:10]([F:11])[cH:12][cH:13][c:14]1[O:15]2",
+          "canonical_smiles": "Fc1ccc2c(c1)N(c1c(F)ccc3nsnc13)c1ccccc1O2",
+          "graph_sha256": "781744c1b227ebb6b8b4ba17344963b5c03948861eaa459148170e905382aa93",
+          "reference_to_cell_core_maps": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5,
+            "6": 6,
+            "7": 7,
+            "8": 8,
+            "9": 9,
+            "10": 10,
+            "12": 12,
+            "13": 13,
+            "14": 14,
+            "15": 15,
+            "10002": 10002,
+            "10003": 10003,
+            "10004": 10004,
+            "10005": 10005,
+            "10006": 10006,
+            "10007": 10007,
+            "10008": 10008,
+            "10009": 10009,
+            "10010": 10010
+          },
+          "torsion_maps_D_to_A": [
+            8,
+            7,
+            10010,
+            10002
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 25,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "10": {
+          "molecule_id": "D191_A709",
+          "mapped_smiles": "[c:1]1([O:2][CH3:3])[cH:4][cH:5][c:6]2[c:7]([cH:8]1)[N:9]([c:10010]1[c:10002]([F:10001])[cH:10003][cH:10004][c:10005]3[n:10006][s:10007][n:10008][c:10009]31)[c:10]1[cH:11][cH:12][cH:13][cH:14][c:15]1[O:16]2",
+          "canonical_smiles": "COc1ccc2c(c1)N(c1c(F)ccc3nsnc13)c1ccccc1O2",
+          "graph_sha256": "df91999777fd5e59068d27910f4bb92f71be0070a3c4ab2ce7b206dae26e320c",
+          "reference_to_cell_core_maps": {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "12": 4,
+            "13": 5,
+            "14": 6,
+            "15": 16,
+            "10002": 10002,
+            "10003": 10003,
+            "10004": 10004,
+            "10005": 10005,
+            "10006": 10006,
+            "10007": 10007,
+            "10008": 10008,
+            "10009": 10009,
+            "10010": 10010
+          },
+          "torsion_maps_D_to_A": [
+            7,
+            9,
+            10010,
+            10002
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 26,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "01": {
+          "molecule_id": "D330_A711",
+          "mapped_smiles": "[cH:1]1[cH:2][cH:3][c:4]2[c:5]([cH:6]1)[N:7]([c:10011]1[c:10003]([O:10002][CH3:10001])[cH:10004][cH:10005][c:10006]3[n:10007][s:10008][n:10009][c:10010]31)[c:8]1[cH:9][c:10]([F:11])[cH:12][cH:13][c:14]1[O:15]2",
+          "canonical_smiles": "COc1ccc2nsnc2c1N1c2ccccc2Oc2ccc(F)cc21",
+          "graph_sha256": "ea9f0ee78bd0c52261a829ee588b11a0d42ffeee89022e8a26708ba78eafb82e",
+          "reference_to_cell_core_maps": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5,
+            "6": 6,
+            "7": 7,
+            "8": 8,
+            "9": 9,
+            "10": 10,
+            "12": 12,
+            "13": 13,
+            "14": 14,
+            "15": 15,
+            "10002": 10003,
+            "10003": 10004,
+            "10004": 10005,
+            "10005": 10006,
+            "10006": 10007,
+            "10007": 10008,
+            "10008": 10009,
+            "10009": 10010,
+            "10010": 10011
+          },
+          "torsion_maps_D_to_A": [
+            8,
+            7,
+            10011,
+            10003
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 26,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "11": {
+          "molecule_id": "D191_A711",
+          "mapped_smiles": "[c:1]1([O:2][CH3:3])[cH:4][cH:5][c:6]2[c:7]([cH:8]1)[N:9]([c:10011]1[c:10003]([O:10002][CH3:10001])[cH:10004][cH:10005][c:10006]3[n:10007][s:10008][n:10009][c:10010]31)[c:10]1[cH:11][cH:12][cH:13][cH:14][c:15]1[O:16]2",
+          "canonical_smiles": "COc1ccc2c(c1)N(c1c(OC)ccc3nsnc13)c1ccccc1O2",
+          "graph_sha256": "4a56442e5a900c46a43f5ba5d99d3b65be0af66a66207e582b3054b5567ee37e",
+          "reference_to_cell_core_maps": {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "12": 4,
+            "13": 5,
+            "14": 6,
+            "15": 16,
+            "10002": 10003,
+            "10003": 10004,
+            "10004": 10005,
+            "10005": 10006,
+            "10006": 10007,
+            "10007": 10008,
+            "10008": 10009,
+            "10009": 10010,
+            "10010": 10011
+          },
+          "torsion_maps_D_to_A": [
+            7,
+            9,
+            10011,
+            10003
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 27,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        }
+      },
+      "graph_core_status": "PORT_AND_EDIT_SITE_PRESERVING_COMMON_CORE",
+      "fixed_geometry_status": "NOT_PREPARED",
+      "training_eligible": false
+    },
+    "P3": {
+      "D_alignment": {
+        "core_maps_F": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13,
+          14,
+          15
+        ],
+        "map_F_to_OMe": {
+          "1": 12,
+          "2": 13,
+          "3": 14,
+          "4": 15,
+          "5": 10,
+          "6": 11,
+          "7": 9,
+          "8": 7,
+          "9": 8,
+          "10": 1,
+          "11": 2,
+          "13": 5,
+          "14": 6,
+          "15": 16
+        },
+        "all_port_site_preserving_maps": [
+          {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "11": 2,
+            "13": 5,
+            "14": 6,
+            "15": 16
+          }
+        ],
+        "mapping_count": 1,
+        "F_site_map": 11,
+        "OMe_site_map": 2,
+        "F_removed_maps": [
+          12
+        ],
+        "OMe_removed_maps": [
+          3,
+          4
+        ],
+        "F_port_map": 7,
+        "OMe_port_map": 9,
+        "F_neighbor_map": 8,
+        "F_neighbor_choices_at_min_distance": [
+          8
+        ],
+        "OMe_neighbor_map": 7,
+        "OMe_neighbor_alternatives": [
+          7
+        ],
+        "torsion_mapping_status": "UNIQUE_WITHIN_CORE"
+      },
+      "A_alignment": {
+        "core_maps_F": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "map_F_to_OMe": {
+          "2": 3,
+          "3": 4,
+          "4": 5,
+          "5": 6,
+          "6": 7,
+          "7": 8,
+          "8": 9,
+          "9": 10,
+          "10": 11
+        },
+        "all_port_site_preserving_maps": [
+          {
+            "2": 3,
+            "3": 4,
+            "4": 5,
+            "5": 6,
+            "6": 7,
+            "7": 8,
+            "8": 9,
+            "9": 10,
+            "10": 11
+          }
+        ],
+        "mapping_count": 1,
+        "F_site_map": 2,
+        "OMe_site_map": 3,
+        "F_removed_maps": [
+          1
+        ],
+        "OMe_removed_maps": [
+          2,
+          1
+        ],
+        "F_port_map": 10,
+        "OMe_port_map": 11,
+        "F_neighbor_map": 2,
+        "F_neighbor_choices_at_min_distance": [
+          2
+        ],
+        "OMe_neighbor_map": 3,
+        "OMe_neighbor_alternatives": [
+          3
+        ],
+        "torsion_mapping_status": "UNIQUE_WITHIN_CORE"
+      },
+      "cells": {
+        "00": {
+          "molecule_id": "D348_A709",
+          "mapped_smiles": "[cH:1]1[cH:2][cH:3][c:4]2[c:5]([cH:6]1)[N:7]([c:10010]1[c:10002]([F:10001])[cH:10003][cH:10004][c:10005]3[n:10006][s:10007][n:10008][c:10009]31)[c:8]1[cH:9][cH:10][c:11]([F:12])[cH:13][c:14]1[S:15]2",
+          "canonical_smiles": "Fc1ccc2c(c1)Sc1ccccc1N2c1c(F)ccc2nsnc12",
+          "graph_sha256": "782a868c9d8c0772f389cb108e9b5b35110ab95c763812ec456bb4f174d93e2a",
+          "reference_to_cell_core_maps": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5,
+            "6": 6,
+            "7": 7,
+            "8": 8,
+            "9": 9,
+            "10": 10,
+            "11": 11,
+            "13": 13,
+            "14": 14,
+            "15": 15,
+            "10002": 10002,
+            "10003": 10003,
+            "10004": 10004,
+            "10005": 10005,
+            "10006": 10006,
+            "10007": 10007,
+            "10008": 10008,
+            "10009": 10009,
+            "10010": 10010
+          },
+          "torsion_maps_D_to_A": [
+            8,
+            7,
+            10010,
+            10002
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 25,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "10": {
+          "molecule_id": "D218_A709",
+          "mapped_smiles": "[cH:1]1[c:2]([O:3][CH3:4])[cH:5][c:6]2[c:7]([cH:8]1)[N:9]([c:10010]1[c:10002]([F:10001])[cH:10003][cH:10004][c:10005]3[n:10006][s:10007][n:10008][c:10009]31)[c:10]1[cH:11][cH:12][cH:13][cH:14][c:15]1[S:16]2",
+          "canonical_smiles": "COc1ccc2c(c1)Sc1ccccc1N2c1c(F)ccc2nsnc12",
+          "graph_sha256": "0b2f223e2d63c7bbd951dda3d027e95f6c243a7a69003b0a5b6755f781f84f54",
+          "reference_to_cell_core_maps": {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "11": 2,
+            "13": 5,
+            "14": 6,
+            "15": 16,
+            "10002": 10002,
+            "10003": 10003,
+            "10004": 10004,
+            "10005": 10005,
+            "10006": 10006,
+            "10007": 10007,
+            "10008": 10008,
+            "10009": 10009,
+            "10010": 10010
+          },
+          "torsion_maps_D_to_A": [
+            7,
+            9,
+            10010,
+            10002
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 26,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "01": {
+          "molecule_id": "D348_A711",
+          "mapped_smiles": "[cH:1]1[cH:2][cH:3][c:4]2[c:5]([cH:6]1)[N:7]([c:10011]1[c:10003]([O:10002][CH3:10001])[cH:10004][cH:10005][c:10006]3[n:10007][s:10008][n:10009][c:10010]31)[c:8]1[cH:9][cH:10][c:11]([F:12])[cH:13][c:14]1[S:15]2",
+          "canonical_smiles": "COc1ccc2nsnc2c1N1c2ccccc2Sc2cc(F)ccc21",
+          "graph_sha256": "112f274c3c21b2c873e7977f65144be9e5ac27927e962fd4674e7f2d5ffef7e3",
+          "reference_to_cell_core_maps": {
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5,
+            "6": 6,
+            "7": 7,
+            "8": 8,
+            "9": 9,
+            "10": 10,
+            "11": 11,
+            "13": 13,
+            "14": 14,
+            "15": 15,
+            "10002": 10003,
+            "10003": 10004,
+            "10004": 10005,
+            "10005": 10006,
+            "10006": 10007,
+            "10007": 10008,
+            "10008": 10009,
+            "10009": 10010,
+            "10010": 10011
+          },
+          "torsion_maps_D_to_A": [
+            8,
+            7,
+            10011,
+            10003
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 26,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        },
+        "11": {
+          "molecule_id": "D218_A711",
+          "mapped_smiles": "[cH:1]1[c:2]([O:3][CH3:4])[cH:5][c:6]2[c:7]([cH:8]1)[N:9]([c:10011]1[c:10003]([O:10002][CH3:10001])[cH:10004][cH:10005][c:10006]3[n:10007][s:10008][n:10009][c:10010]31)[c:10]1[cH:11][cH:12][cH:13][cH:14][c:15]1[S:16]2",
+          "canonical_smiles": "COc1ccc2c(c1)Sc1ccccc1N2c1c(OC)ccc2nsnc12",
+          "graph_sha256": "433cc2c11cbeff3c142e700e6816f6c163b1f47bce72281f22dae681695ee8b7",
+          "reference_to_cell_core_maps": {
+            "1": 12,
+            "2": 13,
+            "3": 14,
+            "4": 15,
+            "5": 10,
+            "6": 11,
+            "7": 9,
+            "8": 7,
+            "9": 8,
+            "10": 1,
+            "11": 2,
+            "13": 5,
+            "14": 6,
+            "15": 16,
+            "10002": 10003,
+            "10003": 10004,
+            "10004": 10005,
+            "10005": 10006,
+            "10006": 10007,
+            "10007": 10008,
+            "10008": 10009,
+            "10009": 10010,
+            "10010": 10011
+          },
+          "torsion_maps_D_to_A": [
+            7,
+            9,
+            10011,
+            10003
+          ],
+          "core_heavy_atom_count": 23,
+          "full_heavy_atom_count": 27,
+          "gaussian_indices": null,
+          "geometry_binding": "UNVERIFIED"
+        }
+      },
+      "graph_core_status": "PORT_AND_EDIT_SITE_PRESERVING_COMMON_CORE",
+      "fixed_geometry_status": "NOT_PREPARED",
+      "training_eligible": false
+    }
+  },
+  "note": "Graph-only common core for F/OMe quartets. The chosen map is a deterministic representative, not a resolved historical atom identity. All symmetry alternatives preserved. Do not use map numbers as Gaussian indices. Verify reference geometry, strain, and actual angle before job submission."
+}

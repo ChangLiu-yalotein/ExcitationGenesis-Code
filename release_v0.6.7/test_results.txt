@@ -1,0 +1,79 @@
+{"00": "DEMO_ONLY", "10": "DEMO_ONLY", "01": "DEMO_ONLY", "11": "DEMO_ONLY"}
+all_four_prepared True
+{"00": "DEMO_ONLY", "10": "DEMO_ONLY", "01": "DEMO_ONLY", "11": "DEMO_ONLY"}
+all_four_prepared True
+{
+  "demo_cells_passed": 8,
+  "negative_elements_rejected": 8,
+  "data": {
+    "P2": {
+      "00": {
+        "molecule_id": "D330_A709",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "10": {
+        "molecule_id": "D191_A709",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "01": {
+        "molecule_id": "D330_A711",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "11": {
+        "molecule_id": "D191_A711",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      }
+    },
+    "P3": {
+      "00": {
+        "molecule_id": "D348_A709",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "10": {
+        "molecule_id": "D218_A709",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "01": {
+        "molecule_id": "D348_A711",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      },
+      "11": {
+        "molecule_id": "D218_A711",
+        "fixed_max_component_A": 0.0,
+        "forcefield": "MMFF94s",
+        "clashes": 0,
+        "distorted_bonds": 0,
+        "unique_core": 1
+      }
+    }
+  },
+  "scope": "RDKit forcefield demo only, not Gaussian or production validation"
+}

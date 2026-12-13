@@ -1,0 +1,285 @@
+{
+  "schema": "eg-mechanism-audit-v1",
+  "records": [
+    {
+      "name": "D330_A709_a000_t1",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A709_a000_t1/D330_A709_a000_t1.gjf",
+        "bytes": 1935,
+        "sha256": "8f7f793f2b502c206e0d36b098c64197ac7ac1b41f8496e3bd3f105bd32c2312",
+        "mtime_ns": 1797177884000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A709_a000_t1/D330_A709_a000_t1.log",
+        "bytes": 2047426,
+        "sha256": "f34092ca001a9cb3351d58d2b5200b62b810fa9eee0013b79262ff4b469f6321",
+        "mtime_ns": 1797178040000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 2.33603168530431e-07,
+      "final_angle_deg": 0.00010565190243108541,
+      "periodic_deviation_deg": 0.00010541829925614365,
+      "legacy_target_deg": -1.0481845087823904e-14,
+      "legacy_to_standard_deg": 2.3360317413789744e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D191_A709_a000_t2",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D191_A709_a000_t2/D191_A709_a000_t2.gjf",
+        "bytes": 2140,
+        "sha256": "77bd43ff93a8ee8f00e723c2648e780b2f48007a7ec3747b5d4f94f257929d92",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D191_A709_a000_t2/D191_A709_a000_t2.log",
+        "bytes": 3350847,
+        "sha256": "2d638ae30771b23e9ac90d497c9bad85961b5f2dba06e6ce4198aa1133a7d6bf",
+        "mtime_ns": 1797178055000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "input_angle_deg": -4.29059550021484e-08,
+      "final_angle_deg": 0.0007789629069623225,
+      "periodic_deviation_deg": 0.0007790058129160116,
+      "legacy_target_deg": 2.6355529908279062e-15,
+      "legacy_to_standard_deg": -4.290595256861707e-08,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D330_A711_a000_t3",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A711_a000_t3/D330_A711_a000_t3.gjf",
+        "bytes": 2141,
+        "sha256": "be424792d56c3bd201b7a6414b8401c54dbae4b79ad9220ba6fe03042d9aef80",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A711_a000_t3/D330_A711_a000_t3.log",
+        "bytes": 3955635,
+        "sha256": "4f1321a9553d2b48139b3d90a2db508bf2569aad54b5f49f12a7adce9b8afdf0",
+        "mtime_ns": 1797178062000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "input_angle_deg": 1.976560090688844e-07,
+      "final_angle_deg": 0.0006238714429444997,
+      "periodic_deviation_deg": 0.0006236737869471654,
+      "legacy_target_deg": 6.260165882595319e-15,
+      "legacy_to_standard_deg": 1.976559929062205e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D330_A709_a090_t5",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A709_a090_t5/D330_A709_a090_t5.gjf",
+        "bytes": 1936,
+        "sha256": "940d52c96f7c909709e41678b6b88adeda312363d04c01ab3a6de2a32dc5521e",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D330_A709_a090_t5/D330_A709_a090_t5.log",
+        "bytes": 683958,
+        "sha256": "5211263b6d7238f1d0c89c5791708efcd433b03351280dbb31e3c6db7e8707bc",
+        "mtime_ns": 1797177991000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 89.9999998952527,
+      "final_angle_deg": 90.00004821098851,
+      "periodic_deviation_deg": 4.8315735796222725e-05,
+      "legacy_target_deg": 90.00000000000001,
+      "legacy_to_standard_deg": -1.047473006110522e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D191_A709_a090_t6",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D191_A709_a090_t6/D191_A709_a090_t6.gjf",
+        "bytes": 2141,
+        "sha256": "d206d50146c8a68255069e0f70edb0318dad73b9842d4fd59856da0321eb49f0",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D191_A709_a090_t6/D191_A709_a090_t6.log",
+        "bytes": 735575,
+        "sha256": "ced8338e41415f36cf776bc6749e6dd05c37002cb2cac664523812aba5481eca",
+        "mtime_ns": 1797177991000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "input_angle_deg": 89.99999982136266,
+      "final_angle_deg": 90.00000247212378,
+      "periodic_deviation_deg": 2.6507611323722813e-06,
+      "legacy_target_deg": 90.00000000000001,
+      "legacy_to_standard_deg": -1.7863735024548077e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D348_A709_a090_t7",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D348_A709_a090_t7/D348_A709_a090_t7.gjf",
+        "bytes": 1938,
+        "sha256": "44b0378d3b569e28cd9215c916e443d37f5c67bfa0f733844689b7b5b952fdbd",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D348_A709_a090_t7/D348_A709_a090_t7.log",
+        "bytes": 598667,
+        "sha256": "10274e8222397329beee683e9b2edb265babe374c6b92a4454c4d703b1be96c4",
+        "mtime_ns": 1797177964000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "input_angle_deg": 89.99999991483816,
+      "final_angle_deg": 90.00005865094506,
+      "periodic_deviation_deg": 5.8736106893775286e-05,
+      "legacy_target_deg": 90.0,
+      "legacy_to_standard_deg": -8.516184379914193e-08,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D218_A709_a090_t8",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D218_A709_a090_t8/D218_A709_a090_t8.gjf",
+        "bytes": 2142,
+        "sha256": "d2bbf0b0bdb5ebbe404587204eba0776e6dfb500de226906934d47f134f63364",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D218_A709_a090_t8/D218_A709_a090_t8.log",
+        "bytes": 711158,
+        "sha256": "f8d924cdce59a37a7abe7806a7bff9e4a2fabaeca40b7e2f8c8c093f02e0e1ff",
+        "mtime_ns": 1797177964000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "input_angle_deg": 89.9999999570379,
+      "final_angle_deg": 90.00005457121743,
+      "periodic_deviation_deg": 5.461417953256387e-05,
+      "legacy_target_deg": 89.99999999999999,
+      "legacy_to_standard_deg": -4.2962085444742115e-08,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D348_A711_a090_t9",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D348_A711_a090_t9/D348_A711_a090_t9.gjf",
+        "bytes": 2142,
+        "sha256": "ded1367068d0fc68e6924eefdbe77e949d6f535055f465aea00197553592e01c",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D348_A711_a090_t9/D348_A711_a090_t9.log",
+        "bytes": 599007,
+        "sha256": "6e2bac55215ffa2720ef822daff9ee0b53ab34d031c721455100d0d46e246c09",
+        "mtime_ns": 1797177964000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "input_angle_deg": 89.99999986295599,
+      "final_angle_deg": 89.99995932849909,
+      "periodic_deviation_deg": 4.053445690033186e-05,
+      "legacy_target_deg": 90.0,
+      "legacy_to_standard_deg": -1.3704402590519749e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D218_A711_a090_t10",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D218_A711_a090_t10/D218_A711_a090_t10.gjf",
+        "bytes": 2347,
+        "sha256": "c42a2a4a4d9975d26f2901d8999447b0ee1848b5e7303868f2bff7adf1cf53da",
+        "mtime_ns": 1797177883000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion10_audit_view_v067/D218_A711_a090_t10/D218_A711_a090_t10.log",
+        "bytes": 2184916,
+        "sha256": "bec51636d0cce89e4e175a0a0f9083bb95a754114c3cffc9eac77ce8827f30a3",
+        "mtime_ns": 1797177994000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "input_angle_deg": 90.0000001597221,
+      "final_angle_deg": 90.0000576882975,
+      "periodic_deviation_deg": 5.75285753825483e-05,
+      "legacy_target_deg": 89.99999999999997,
+      "legacy_to_standard_deg": 1.597221341853583e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    }
+  ],
+  "note": "Only audit finished files after scheduler confirms tasks stopped. Angles/shape do not certify chemical atom identities or the electronic protocol."
+}
