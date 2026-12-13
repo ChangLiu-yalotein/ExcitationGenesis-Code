@@ -1,0 +1,8 @@
+{
+  "parents": ["A261", "A262"],
+  "copy_sanitizes": true,
+  "stored_error": "'Mol' object has no attribute 'pSmi'",
+  "methods": ["brics", "recap"],
+  "brics_rerun": false,
+  "interpretation": "A copied molecule from these two parents passes RDKit SanitizeMol. The pSmi exception is inside BRICS/RECAP, which already recorded four errors and did not store those fragments. It is not evidence that the parent structures were dropped from the registry. The decomposers were not rerun in Phase 2.2."
+}

@@ -1,0 +1,21 @@
+{
+  "n_rows": 76992,
+  "n_unique_molecules": 76992,
+  "n_duplicate_molecules": 0,
+  "duplicate_examples": [],
+  "molecules_with_root": {
+    "1": 76992,
+    "2": 76992,
+    "3": 76992,
+    "4": 76992,
+    "5": 76992
+  },
+  "molecules_by_distinct_root_count": {
+    "5": 76992
+  },
+  "nonpositive_or_missing_energies": 0,
+  "protocols": {
+    "CAM-B3LYP": 384960
+  },
+  "identity": "Root index from the TDDFT log. Not a tracked electronic state. Wavelength is derived from energy and is not a second observable."
+}

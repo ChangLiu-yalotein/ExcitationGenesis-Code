@@ -1,0 +1,258 @@
+{
+  "passed": false,
+  "definition": "Hole-electron descriptors from the CAM-B3LYP TDDFT fchk and the matching log. Grid quality 2. Not NTO weights.",
+  "molecules": [
+    {
+      "molecule": "D330_A709",
+      "passed": false,
+      "historical_s1": {
+        "D_index_angstrom": 4.252,
+        "coulomb_ev": 3.154507,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_excitation.json"
+      },
+      "s1_abs_d_error": null,
+      "s1_abs_coulomb_error_ev": null,
+      "states": [
+        {
+          "state": 1,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 2,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 3,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 4,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 5,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        }
+      ]
+    },
+    {
+      "molecule": "D191_A709",
+      "passed": false,
+      "historical_s1": {
+        "D_index_angstrom": 4.159,
+        "coulomb_ev": 3.346778,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_excitation.json"
+      },
+      "s1_abs_d_error": null,
+      "s1_abs_coulomb_error_ev": null,
+      "states": [
+        {
+          "state": 1,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 2,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 3,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 4,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 5,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        }
+      ]
+    },
+    {
+      "molecule": "D330_A711",
+      "passed": false,
+      "historical_s1": {
+        "D_index_angstrom": 4.184,
+        "coulomb_ev": 3.15431,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_excitation.json"
+      },
+      "s1_abs_d_error": null,
+      "s1_abs_coulomb_error_ev": null,
+      "states": [
+        {
+          "state": 1,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 2,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 3,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 4,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 5,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        }
+      ]
+    },
+    {
+      "molecule": "D191_A711",
+      "passed": false,
+      "historical_s1": {
+        "D_index_angstrom": 4.001,
+        "coulomb_ev": 3.307521,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_excitation.json"
+      },
+      "s1_abs_d_error": null,
+      "s1_abs_coulomb_error_ev": null,
+      "states": [
+        {
+          "state": 1,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 2,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 3,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 4,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        },
+        {
+          "state": 5,
+          "D_index_angstrom": null,
+          "H_index_angstrom": null,
+          "t_index_angstrom": null,
+          "Sr_index": null,
+          "Sm_index": null,
+          "coulomb_ev": null,
+          "text_has_result": false
+        }
+      ]
+    }
+  ]
+}

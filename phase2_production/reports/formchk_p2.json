@@ -1,0 +1,65 @@
+{
+  "molecules": [
+    {
+      "molecule": "D330_A709",
+      "status": "FORMCHK_OK",
+      "chk": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_tddft.chk",
+      "log_mentions_cam": true,
+      "formchk_returncode": 0,
+      "formchk_stderr": "",
+      "fchk_method": "CAM-B3LYP",
+      "fchk_bytes": 46594094,
+      "multiwfn": {
+        "status": "MULTIWFN_FAILED",
+        "returncode": 24,
+        "tail": "sosurface of Cele and Chole functions simultaneously\n 9 Show isosurface of transition magnetic dipole moment density\n 10 Output cube file of hole distribution to current folder\n 11 Output cube file of electron distribution to current folder\n 12 Output cube file of overlap of hole-electron to current folder\n 13 Output cube file of transition density to current folder\n 14 Output cube file of transition dipole moment density to current folder\n 15 Output cube file of charge density difference to current folder\n 16 Output cube file of Cele and Chole functions to current folder\n 17 Output cube file of transition magnetic dipole moment density\n 18 Calculate hole-electron Coulomb attractive energy (exciton binding energy)\n\nforrtl: severe (24): end-of-file during read, unit -4, file /proc/1223994/fd/0\nImage              PC                Routine            Line        Source             \nMultiwfn_noGUI     0000000001E48BA9  Unknown               Unknown  Unknown\nMultiwfn_noGUI     00000000009DEE44  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000977878  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000847D69  Unknown               Unknown  Unknown\nMultiwfn_noGUI     000000000040691D  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A610  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A6C0  __libc_start_main     Unknown  Unknown\nMultiwfn_noGUI     000000000040683E  Unknown               Unknown  Unknown\n"
+      }
+    },
+    {
+      "molecule": "D191_A709",
+      "status": "FORMCHK_OK",
+      "chk": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_tddft.chk",
+      "log_mentions_cam": true,
+      "formchk_returncode": 0,
+      "formchk_stderr": "",
+      "fchk_method": "CAM-B3LYP",
+      "fchk_bytes": 51647854,
+      "multiwfn": {
+        "status": "MULTIWFN_FAILED",
+        "returncode": 24,
+        "tail": "sosurface of Cele and Chole functions simultaneously\n 9 Show isosurface of transition magnetic dipole moment density\n 10 Output cube file of hole distribution to current folder\n 11 Output cube file of electron distribution to current folder\n 12 Output cube file of overlap of hole-electron to current folder\n 13 Output cube file of transition density to current folder\n 14 Output cube file of transition dipole moment density to current folder\n 15 Output cube file of charge density difference to current folder\n 16 Output cube file of Cele and Chole functions to current folder\n 17 Output cube file of transition magnetic dipole moment density\n 18 Calculate hole-electron Coulomb attractive energy (exciton binding energy)\n\nforrtl: severe (24): end-of-file during read, unit -4, file /proc/1224051/fd/0\nImage              PC                Routine            Line        Source             \nMultiwfn_noGUI     0000000001E48BA9  Unknown               Unknown  Unknown\nMultiwfn_noGUI     00000000009DEE44  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000977878  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000847D69  Unknown               Unknown  Unknown\nMultiwfn_noGUI     000000000040691D  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A610  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A6C0  __libc_start_main     Unknown  Unknown\nMultiwfn_noGUI     000000000040683E  Unknown               Unknown  Unknown\n"
+      }
+    },
+    {
+      "molecule": "D330_A711",
+      "status": "FORMCHK_OK",
+      "chk": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_tddft.chk",
+      "log_mentions_cam": true,
+      "formchk_returncode": 0,
+      "formchk_stderr": "",
+      "fchk_method": "CAM-B3LYP",
+      "fchk_bytes": 51584513,
+      "multiwfn": {
+        "status": "MULTIWFN_FAILED",
+        "returncode": 24,
+        "tail": "sosurface of Cele and Chole functions simultaneously\n 9 Show isosurface of transition magnetic dipole moment density\n 10 Output cube file of hole distribution to current folder\n 11 Output cube file of electron distribution to current folder\n 12 Output cube file of overlap of hole-electron to current folder\n 13 Output cube file of transition density to current folder\n 14 Output cube file of transition dipole moment density to current folder\n 15 Output cube file of charge density difference to current folder\n 16 Output cube file of Cele and Chole functions to current folder\n 17 Output cube file of transition magnetic dipole moment density\n 18 Calculate hole-electron Coulomb attractive energy (exciton binding energy)\n\nforrtl: severe (24): end-of-file during read, unit -4, file /proc/1225456/fd/0\nImage              PC                Routine            Line        Source             \nMultiwfn_noGUI     0000000001E48BA9  Unknown               Unknown  Unknown\nMultiwfn_noGUI     00000000009DEE44  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000977878  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000847D69  Unknown               Unknown  Unknown\nMultiwfn_noGUI     000000000040691D  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A610  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A6C0  __libc_start_main     Unknown  Unknown\nMultiwfn_noGUI     000000000040683E  Unknown               Unknown  Unknown\n"
+      }
+    },
+    {
+      "molecule": "D191_A711",
+      "status": "FORMCHK_OK",
+      "chk": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_tddft.chk",
+      "log_mentions_cam": true,
+      "formchk_returncode": 0,
+      "formchk_stderr": "",
+      "fchk_method": "CAM-B3LYP",
+      "fchk_bytes": 56884802,
+      "multiwfn": {
+        "status": "MULTIWFN_FAILED",
+        "returncode": 24,
+        "tail": "sosurface of Cele and Chole functions simultaneously\n 9 Show isosurface of transition magnetic dipole moment density\n 10 Output cube file of hole distribution to current folder\n 11 Output cube file of electron distribution to current folder\n 12 Output cube file of overlap of hole-electron to current folder\n 13 Output cube file of transition density to current folder\n 14 Output cube file of transition dipole moment density to current folder\n 15 Output cube file of charge density difference to current folder\n 16 Output cube file of Cele and Chole functions to current folder\n 17 Output cube file of transition magnetic dipole moment density\n 18 Calculate hole-electron Coulomb attractive energy (exciton binding energy)\n\nforrtl: severe (24): end-of-file during read, unit -4, file /proc/1225719/fd/0\nImage              PC                Routine            Line        Source             \nMultiwfn_noGUI     0000000001E48BA9  Unknown               Unknown  Unknown\nMultiwfn_noGUI     00000000009DEE44  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000977878  Unknown               Unknown  Unknown\nMultiwfn_noGUI     0000000000847D69  Unknown               Unknown  Unknown\nMultiwfn_noGUI     000000000040691D  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A610  Unknown               Unknown  Unknown\nlibc.so.6          00007FFFF7C2A6C0  __libc_start_main     Unknown  Unknown\nMultiwfn_noGUI     000000000040683E  Unknown               Unknown  Unknown\n"
+      }
+    }
+  ],
+  "used_b3lyp_fchk": false
+}

@@ -1,0 +1,627 @@
+{
+  "n_ids": 76992,
+  "first_pass_max_matches": 8,
+  "status_counts": {
+    "SEARCH_TRUNCATED": 21135,
+    "SYMMETRY_EQUIVALENT": 37453,
+    "UNIQUE_MAPPING": 18403,
+    "CROSS_FRAGMENT_AMBIGUITY": 1
+  },
+  "legacy_counts": {
+    "LEGACY_AGREES": 76831,
+    "LEGACY_MAPPING_MISMATCH": 161
+  },
+  "n_capped_at_8": 21135,
+  "promoted_at_64": {
+    "SYMMETRY_EQUIVALENT": 17529,
+    "SEARCH_TRUNCATED": 3606
+  },
+  "still_truncated_or_cross": [
+    {
+      "molecule": "D175_A488",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D175_A500",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D175_A534",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D176_A528",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D177_A526",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A380",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A381",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A384",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A387",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A388",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A394",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A396",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A399",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A402",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A404",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A406",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A408",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A415",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A416",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A419",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A421",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A429",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A431",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A432",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A438",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A440",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A442",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A446",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A449",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A453",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A455",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A456",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A459",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A460",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A463",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A469",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A470",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A473",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A475",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A482",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A484",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A488",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A490",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A492",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A497",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A498",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A500",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A501",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A514",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A517",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A519",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A521",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A527",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A530",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A532",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A534",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A535",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A539",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A540",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A542",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A543",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A546",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A549",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A554",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A557",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A559",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A567",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A573",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A575",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A578",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A580",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A581",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A583",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A587",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A589",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A590",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A591",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A594",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A597",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A602",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A605",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A607",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A608",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A610",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A615",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A617",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A618",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A622",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A628",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A629",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A631",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A635",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A638",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A639",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A644",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A645",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A649",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A650",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A653",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    },
+    {
+      "molecule": "D178_A655",
+      "status": "SEARCH_TRUNCATED",
+      "reason": "match_cap_with_one_observed_partition",
+      "n_partitions": 1
+    }
+  ],
+  "n_still_flagged": 3606,
+  "cross_fragment_at_8": [
+    "D183_A711"
+  ],
+  "legacy_mismatch_donors": 93,
+  "legacy_mismatch_total": 161
+}

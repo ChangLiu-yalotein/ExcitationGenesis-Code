@@ -1,0 +1,35 @@
+{
+  "parser_bug": {
+    "phase2_1_pattern": "D index is",
+    "installed_multiwfn_text": "D index:",
+    "effect": "hole_p2_qa.json stored nulls even though the 20 output files contain D, Sr, and Coulomb values.",
+    "fix": "multiwfn_hole_electron_v2 reads the printed labels and keeps the last match."
+  },
+  "shared_menu": {
+    "historical_function": "extract_tddft_results_v2.run_multiwfn",
+    "historical_default_grid_quality": 2,
+    "current_pilot_grid_quality": 2,
+    "sequence": "18, 1, log, root, 1, grid_quality, 18, 0, q",
+    "binary": "/home/h3/yali862c/Gaussian/Fan/excitation/multiwfn/Multiwfn_3.8_dev_src_Linux/Multiwfn_noGUI",
+    "fchk_rule": "CAM-B3LYP TDDFT fchk only. B3LYP optimization orbitals are not paired with the response."
+  },
+  "descriptor_text": {
+    "current_sr": "Sr index (integral of Sr function), atomic units",
+    "historical_json_key": "Sr_index_au",
+    "legacy_parser_also_accepts": "Sr index : <au> (<Angstrom>)",
+    "current_file_note": "cfgcrossthres 0.01 is printed by Multiwfn before the grid integral."
+  },
+  "after_reparse": {
+    "historical_0p05_gate": false,
+    "D_interaction_historical_angstrom": -0.09,
+    "D_interaction_reparsed_angstrom": -0.16,
+    "J_interaction_historical_ev": -0.03906,
+    "J_interaction_reparsed_ev": 0.118462,
+    "interpretation": "The Coulomb interaction changes sign between the stored historical JSON and the reparsed grid-2 outputs. This is a protocol discrepancy. It is not evidence of an electronic-state crossing, and it does not authorize lowering the 0.05 gate."
+  },
+  "not_yet_tested": [
+    "Whether the historical JSON was produced from the same fchk bytes as the new formchk",
+    "Grid qualities 1 and 3",
+    "Independent quadrature from cube files"
+  ]
+}

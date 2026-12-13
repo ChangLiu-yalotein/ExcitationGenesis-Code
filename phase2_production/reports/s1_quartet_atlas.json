@@ -1,0 +1,49 @@
+{
+  "n_molecules_with_s1": 76992,
+  "n_missing_s1": 0,
+  "n_same_site_donor_pairs": 3,
+  "n_same_site_acceptor_pairs": 1,
+  "n_complete_s1_quartets": 2,
+  "examples": [
+    {
+      "y00": "D191_A709",
+      "y10": "D330_A709",
+      "y01": "D191_A711",
+      "y11": "D330_A711",
+      "s1_interaction_ev": -0.44709999999999983
+    },
+    {
+      "y00": "D218_A709",
+      "y10": "D348_A709",
+      "y01": "D218_A711",
+      "y11": "D348_A711",
+      "s1_interaction_ev": 0.011500000000000288
+    }
+  ],
+  "output": "/data/horse/ws/yali862c-eg_phase2_20261212/atlas/s1_same_site_quartets.jsonl",
+  "identity": "Lowest-root S1 energy interaction. Not a tracked electronic state.",
+  "pilot_checks": [
+    {
+      "keys": [
+        "D330_A709",
+        "D191_A709",
+        "D330_A711",
+        "D191_A711"
+      ],
+      "interaction": 0.44709999999999983,
+      "expected": 0.4471,
+      "abs_error": 1.6653345369377348e-16
+    },
+    {
+      "keys": [
+        "D348_A709",
+        "D218_A709",
+        "D348_A711",
+        "D218_A711"
+      ],
+      "interaction": -0.011500000000000288,
+      "expected": -0.0115,
+      "abs_error": 2.8796409701215e-16
+    }
+  ]
+}

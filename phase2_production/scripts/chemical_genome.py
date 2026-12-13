@@ -131,6 +131,17 @@ def add_gene(store, seen, kind, key, parent_kind, parent_index, atoms, detail):
 
 def fragment_parent(store, seen, kind, index, smiles):
     mol, anchor = parent_mol(smiles)
+    try:
+        Chem.SanitizeMol(Chem.Mol(mol))
+    except Exception as exc:
+        store["errors"].append({
+            "parent": f"{kind}{index}",
+            "method": "sanitize",
+            "error": str(exc),
+            "brics": "not_run",
+            "recap": "not_run",
+        })
+        return None, {"sanitize_failed": True}
     canonical = Chem.MolToSmiles(mol, canonical=True)
     add_gene(store, seen, "G6_attachment_port", f"{mol.GetAtomWithIdx(anchor).GetSymbol()}", kind, index, [anchor], {"parent_smiles": canonical})
     try:

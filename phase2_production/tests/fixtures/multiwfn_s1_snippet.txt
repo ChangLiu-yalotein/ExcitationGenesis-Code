@@ -1,0 +1,14 @@
+ Integral of hole:        0.999651
+ Integral of electron:    1.000173
+ Integral of transition density:    0.000011
+ Sm index (integral of Sm function):   0.05961 a.u.
+ Sr index (integral of Sr function):   0.23610 a.u.
+ Centroid of hole in X/Y/Z:       -1.322926   -0.375612    0.040543 Angstrom
+ Centroid of electron in X/Y/Z:    2.586861   -0.124320   -0.341813 Angstrom
+ D_x:   3.910  D_y:   0.251  D_z:   0.382    D index:   3.936 Angstrom
+ H_x:  1.381  H_y:  1.425  H_z:  1.297  H_CT:  1.381  H index:  2.488 Angstrom
+ t index:  2.556 Angstrom
+ Hole delocalization index (HDI):      10.16
+ Electron delocalization index (EDI):   8.83
+ Excitation energy of this state:     2.521 eV
+ Coulomb attractive energy:    0.125678 a.u.  (    3.419882 eV )

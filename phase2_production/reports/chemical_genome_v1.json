@@ -1,0 +1,146 @@
+{
+  "n_donors": 516,
+  "n_acceptors": 760,
+  "n_genes": 1917,
+  "n_occurrences": 21856,
+  "n_errors": 4,
+  "errors_head": [
+    {
+      "parent": "A261",
+      "method": "brics",
+      "error": "'Mol' object has no attribute 'pSmi'"
+    },
+    {
+      "parent": "A261",
+      "method": "recap",
+      "error": "'Mol' object has no attribute 'pSmi'"
+    },
+    {
+      "parent": "A262",
+      "method": "brics",
+      "error": "'Mol' object has no attribute 'pSmi'"
+    },
+    {
+      "parent": "A262",
+      "method": "recap",
+      "error": "'Mol' object has no attribute 'pSmi'"
+    }
+  ],
+  "regression": {
+    "D330_D191": "same_site_terminal_substitution",
+    "D348_D218": "same_site_terminal_substitution",
+    "D213_D285": "same_site_terminal_substitution",
+    "A709_A711": "same_site_terminal_substitution",
+    "D188_D262": "substituent_on_different_site_or_different_core"
+  },
+  "atlas": {
+    "n_ids": 76992,
+    "n_donors_observed": 309,
+    "n_acceptors_observed": 354,
+    "n_same_site_donor_pairs_with_shared_acceptors": 3,
+    "n_shared_acceptor_slots": 808,
+    "pair_examples": [
+      [
+        "D191",
+        "D330",
+        "OMe",
+        "F",
+        332
+      ],
+      [
+        "D213",
+        "D285",
+        "F",
+        "OMe",
+        140
+      ],
+      [
+        "D218",
+        "D348",
+        "OMe",
+        "F",
+        336
+      ]
+    ],
+    "quartet_examples": [
+      [
+        "D191",
+        "D330",
+        "A380"
+      ],
+      [
+        "D191",
+        "D330",
+        "A381"
+      ],
+      [
+        "D191",
+        "D330",
+        "A382"
+      ],
+      [
+        "D191",
+        "D330",
+        "A383"
+      ],
+      [
+        "D191",
+        "D330",
+        "A384"
+      ],
+      [
+        "D213",
+        "D285",
+        "A381"
+      ],
+      [
+        "D213",
+        "D285",
+        "A382"
+      ],
+      [
+        "D213",
+        "D285",
+        "A388"
+      ],
+      [
+        "D213",
+        "D285",
+        "A389"
+      ],
+      [
+        "D213",
+        "D285",
+        "A394"
+      ],
+      [
+        "D218",
+        "D348",
+        "A380"
+      ],
+      [
+        "D218",
+        "D348",
+        "A381"
+      ],
+      [
+        "D218",
+        "D348",
+        "A382"
+      ],
+      [
+        "D218",
+        "D348",
+        "A383"
+      ],
+      [
+        "D218",
+        "D348",
+        "A384"
+      ]
+    ],
+    "note": "Counts are shared-acceptor slots, not expanded 1.14e9 ID cycles. Full quartet rows are not stored."
+  },
+  "database": "/data/horse/ws/yali862c-eg_phase2_20261212/genome/chemical_genome_v1.sqlite",
+  "physical_scope": "Structural genes only. No excitation energy or orbital eigenvalue is assigned to a fragment."
+}

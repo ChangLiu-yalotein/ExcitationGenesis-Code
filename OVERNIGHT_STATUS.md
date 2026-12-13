@@ -1,23 +1,22 @@
-# ExcitationGenesis Phase 2.1 overnight status
+# ExcitationGenesis Phase 2.2 status
 
-Writable workspace: /data/horse/ws/yali862c-eg_phase2_20261212
-The older density workspace is mounted read-only and is not used for new files.
+Updated after the ten-hour check. All Phase 2.1 Slurm jobs had already finished; none were still running.
 
-| Job | Slurm ID | State |
-| --- | --- | --- |
-| Chemical genome | 43497437 | running at the time of this note |
-| S1-S5 scalar extraction, 40 chunks, 6 at a time | 43497438 | running; finished chunks had no missing logs |
-| Provenance cap-8 then cap-64 | 43497439 | completed, exit 0 |
-| P2 formchk | 43497440 | completed, exit 0; four CAM-B3LYP fchks |
-| P2 S1-S5 hole-electron | 43497471 | submitted after correcting the Multiwfn input |
-| 100-molecule expansion gate | 43497472 | waits for 43497471 and submits only if S1 matches history |
-| 500-molecule gate | created by 43497472 only if the 100 pass | not started |
-| Same-site S1 quartet atlas | 43497473 | waits for 43497437 and 43497438 |
-| New Gaussian SCF/TDDFT or torsion | none | blocked |
+Writable workspace: `/data/horse/ws/yali862c-eg_phase2_20261212`
 
-Provenance covered 76,992 IDs. The only cross-fragment case is D183_A711. Legacy mismatches remain 161 molecules across 93 donors. 21,135 assemblies hit the 8-match cap; 17,529 of those resolved to one fragment partition at 64 matches. The remaining 3,606 still hit the 64-match cap but showed only one observed partition, so they are not additional cross-fragment ambiguities.
+| Branch | State |
+| --- | --- |
+| Chemical genome V1 | Finished, job 43497437, exit 0. 1,917 genes and 21,856 occurrences. |
+| S1-S5 scalars | Finished, job 43497438, 40/40 chunks, exit 0. Coverage audit is submitted separately. |
+| Provenance | Finished, job 43497439. One cross-fragment case, D183_A711. 161 legacy mismatches. |
+| P2 formchk | Finished, job 43497440. Four CAM-B3LYP fchks. |
+| P2 hole-electron | Finished, job 43497471. Twenty outputs exist. Parser v1 read them as null. |
+| 100/500 expansion | Blocked by job 43497472. Not resubmitted. |
+| Same-site quartet atlas | Finished, job 43497473. Two complete Tier C quartets. P2 and P3 pilot interactions match. |
+| New Gaussian SCF/TDDFT | Not submitted. |
 
-Formchk succeeded for D330_A709, D191_A709, D330_A711, and D191_A711. All four fchks are CAM-B3LYP. The first Multiwfn call stopped because its input sequence ended before the grid and Coulomb steps. That was not a method mismatch. NTO weights are not launched: the certified historical path is hole-electron analysis, and there is no checked NTO menu sequence in the old extractor.
+Phase 2.2 parser `multiwfn_hole_electron_v2` rereads the existing twenty outputs and does not rerun them. The historical 0.05 gate still fails. Reparsed S1 interactions are about -0.160 Å for D and +0.118 eV for Coulomb, against historical -0.090 Å and -0.039 eV. The Coulomb sign difference is a protocol discrepancy, not a state assignment.
 
-Running ExcitationNexus jobs were not cancelled or modified.
-Historical Baidu uploads already in the queue were not duplicated.
+Grid qualities 1 and 3 are a separate P2 S1 job. Context responses for the certified F/OMe edits are a separate job. Neither job expands excited-state analysis to 100 molecules.
+
+Submitted 2026-12-13: eg_context 43504588 (2 CPU, 8 GB, 1 h) and eg_grid_p2 43504589 (4 CPU, 16 GB, 3 h).

@@ -1,0 +1,7 @@
+{
+  "D213_A711_gaussian": "BLOCKED",
+  "reason": "The directory contains no finished PM6/DFT/TDDFT output. A new conformer would not be guaranteed to match the historical RDKit seed, so the one allowed Gaussian completion is not submitted in this unattended run.",
+  "files_present": [],
+  "P2_torsion_gaussian": "BLOCKED",
+  "torsion_reason": "The D-A linkage can be identified from the assembly port, but a relaxed CAM-B3LYP scan is not submitted until the TDDFT formchk pilot confirms that the checkpoint carries the CAM-B3LYP reference orbitals."
+}

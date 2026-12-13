@@ -1,0 +1,718 @@
+{
+  "passed_historical_0p05": false,
+  "parser_version": "multiwfn_hole_electron_v2",
+  "reran_multiwfn": false,
+  "definition": "Reparsed existing grid-quality-2 outputs. Not a new protocol and not NTO weights.",
+  "molecules": [
+    {
+      "molecule": "D330_A709",
+      "historical_s1": {
+        "D_index_angstrom": 4.252,
+        "coulomb_ev": 3.154507,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_351/D330_A709/tddft/D330_A709_excitation.json"
+      },
+      "s1_abs_d_error": 0.31599999999999984,
+      "s1_abs_coulomb_error_ev": 0.2653749999999997,
+      "within_0p05": false,
+      "states": [
+        {
+          "state": 1,
+          "hole_integral": 0.999651,
+          "electron_integral": 1.000173,
+          "transition_density_integral": 1.1e-05,
+          "Sm_index_au": 0.05961,
+          "Sr_index_au": 0.2361,
+          "D_index_angstrom": 3.936,
+          "H_index_angstrom": 2.488,
+          "t_index_angstrom": 2.556,
+          "HDI": 10.16,
+          "EDI": 8.83,
+          "coulomb_au": 0.125678,
+          "coulomb_ev": 3.419882,
+          "excitation_energy_ev": 2.521,
+          "hole_centroid_angstrom": [
+            -1.322926,
+            -0.375612,
+            0.040543
+          ],
+          "electron_centroid_angstrom": [
+            2.586861,
+            -0.12432,
+            -0.341813
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A709_S1.out",
+          "bytes": 25601
+        },
+        {
+          "state": 2,
+          "hole_integral": 0.999751,
+          "electron_integral": 0.999995,
+          "transition_density_integral": 0.000835,
+          "Sm_index_au": 0.46635,
+          "Sr_index_au": 0.73293,
+          "D_index_angstrom": 0.034,
+          "H_index_angstrom": 2.797,
+          "t_index_angstrom": -1.908,
+          "HDI": 9.45,
+          "EDI": 7.38,
+          "coulomb_au": 0.199231,
+          "coulomb_ev": 5.421343,
+          "excitation_energy_ev": 4.145,
+          "hole_centroid_angstrom": [
+            -1.472684,
+            -0.321854,
+            -0.020406
+          ],
+          "electron_centroid_angstrom": [
+            -1.492845,
+            -0.348724,
+            -0.027563
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A709_S2.out",
+          "bytes": 25601
+        },
+        {
+          "state": 3,
+          "hole_integral": 0.999786,
+          "electron_integral": 1.000306,
+          "transition_density_integral": -0.000504,
+          "Sm_index_au": 0.52152,
+          "Sr_index_au": 0.78386,
+          "D_index_angstrom": 1.694,
+          "H_index_angstrom": 2.79,
+          "t_index_angstrom": -0.161,
+          "HDI": 7.01,
+          "EDI": 8.79,
+          "coulomb_au": 0.174466,
+          "coulomb_ev": 4.747464,
+          "excitation_energy_ev": 4.185,
+          "hole_centroid_angstrom": [
+            1.077746,
+            -0.064337,
+            0.23255
+          ],
+          "electron_centroid_angstrom": [
+            2.596743,
+            -0.184517,
+            -0.50721
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A709_S3.out",
+          "bytes": 25601
+        },
+        {
+          "state": 4,
+          "hole_integral": 0.999915,
+          "electron_integral": 1.00024,
+          "transition_density_integral": -7.8e-05,
+          "Sm_index_au": 0.22034,
+          "Sr_index_au": 0.50065,
+          "D_index_angstrom": 3.523,
+          "H_index_angstrom": 2.862,
+          "t_index_angstrom": 1.799,
+          "HDI": 6.17,
+          "EDI": 8.87,
+          "coulomb_au": 0.132168,
+          "coulomb_ev": 3.596478,
+          "excitation_energy_ev": 4.256,
+          "hole_centroid_angstrom": [
+            -0.825274,
+            -0.482811,
+            0.014178
+          ],
+          "electron_centroid_angstrom": [
+            2.654884,
+            -0.140216,
+            -0.41574
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A709_S4.out",
+          "bytes": 25601
+        },
+        {
+          "state": 5,
+          "hole_integral": 0.999885,
+          "electron_integral": 1.000017,
+          "transition_density_integral": -0.001003,
+          "Sm_index_au": 0.53874,
+          "Sr_index_au": 0.80338,
+          "D_index_angstrom": 0.66,
+          "H_index_angstrom": 3.108,
+          "t_index_angstrom": -1.384,
+          "HDI": 7.61,
+          "EDI": 6.67,
+          "coulomb_au": 0.172436,
+          "coulomb_ev": 4.692215,
+          "excitation_energy_ev": 4.582,
+          "hole_centroid_angstrom": [
+            -1.142903,
+            0.153004,
+            -0.042334
+          ],
+          "electron_centroid_angstrom": [
+            -1.200286,
+            0.810112,
+            -0.048703
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A709_S5.out",
+          "bytes": 25601
+        }
+      ]
+    },
+    {
+      "molecule": "D191_A709",
+      "historical_s1": {
+        "D_index_angstrom": 4.159,
+        "coulomb_ev": 3.346778,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_998/D191_A709/tddft/D191_A709_excitation.json"
+      },
+      "s1_abs_d_error": 0.16699999999999982,
+      "s1_abs_coulomb_error_ev": 0.08064800000000005,
+      "within_0p05": false,
+      "states": [
+        {
+          "state": 1,
+          "hole_integral": 0.999933,
+          "electron_integral": 0.999918,
+          "transition_density_integral": -0.000348,
+          "Sm_index_au": 0.05806,
+          "Sr_index_au": 0.23049,
+          "D_index_angstrom": 3.992,
+          "H_index_angstrom": 2.504,
+          "t_index_angstrom": 2.564,
+          "HDI": 10.03,
+          "EDI": 8.9,
+          "coulomb_au": 0.125956,
+          "coulomb_ev": 3.427426,
+          "excitation_energy_ev": 2.451,
+          "hole_centroid_angstrom": [
+            0.397218,
+            1.33768,
+            -0.004816
+          ],
+          "electron_centroid_angstrom": [
+            -2.05154,
+            -1.794236,
+            -0.366508
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A709_S1.out",
+          "bytes": 25442
+        },
+        {
+          "state": 2,
+          "hole_integral": 1.000278,
+          "electron_integral": 0.999885,
+          "transition_density_integral": 0.000313,
+          "Sm_index_au": 0.0458,
+          "Sr_index_au": 0.21775,
+          "D_index_angstrom": 4.396,
+          "H_index_angstrom": 2.716,
+          "t_index_angstrom": 2.781,
+          "HDI": 8.02,
+          "EDI": 8.92,
+          "coulomb_au": 0.117392,
+          "coulomb_ev": 3.194389,
+          "excitation_energy_ev": 3.909,
+          "hole_centroid_angstrom": [
+            1.505176,
+            0.665186,
+            0.019932
+          ],
+          "electron_centroid_angstrom": [
+            -2.084856,
+            -1.83921,
+            -0.382539
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A709_S2.out",
+          "bytes": 25442
+        },
+        {
+          "state": 3,
+          "hole_integral": 1.000024,
+          "electron_integral": 0.999873,
+          "transition_density_integral": -0.000412,
+          "Sm_index_au": 0.54308,
+          "Sr_index_au": 0.80771,
+          "D_index_angstrom": 0.662,
+          "H_index_angstrom": 3.262,
+          "t_index_angstrom": -1.158,
+          "HDI": 6.59,
+          "EDI": 6.11,
+          "coulomb_au": 0.160412,
+          "coulomb_ev": 4.365039,
+          "excitation_energy_ev": 4.18,
+          "hole_centroid_angstrom": [
+            -0.508391,
+            -0.070082,
+            0.128389
+          ],
+          "electron_centroid_angstrom": [
+            -0.926672,
+            -0.362631,
+            -0.293839
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A709_S3.out",
+          "bytes": 25442
+        },
+        {
+          "state": 4,
+          "hole_integral": 1.000051,
+          "electron_integral": 0.999899,
+          "transition_density_integral": -0.001094,
+          "Sm_index_au": 0.52739,
+          "Sr_index_au": 0.79305,
+          "D_index_angstrom": 0.6,
+          "H_index_angstrom": 3.293,
+          "t_index_angstrom": -1.245,
+          "HDI": 6.68,
+          "EDI": 5.99,
+          "coulomb_au": 0.160339,
+          "coulomb_ev": 4.36305,
+          "excitation_energy_ev": 4.197,
+          "hole_centroid_angstrom": [
+            -0.336951,
+            0.214922,
+            0.076051
+          ],
+          "electron_centroid_angstrom": [
+            -0.782227,
+            0.044723,
+            -0.287796
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A709_S4.out",
+          "bytes": 25442
+        },
+        {
+          "state": 5,
+          "hole_integral": 1.000077,
+          "electron_integral": 0.999891,
+          "transition_density_integral": -4.1e-05,
+          "Sm_index_au": 0.54558,
+          "Sr_index_au": 0.8105,
+          "D_index_angstrom": 0.435,
+          "H_index_angstrom": 3.163,
+          "t_index_angstrom": -1.608,
+          "HDI": 7.43,
+          "EDI": 6.32,
+          "coulomb_au": 0.171981,
+          "coulomb_ev": 4.679835,
+          "excitation_energy_ev": 4.557,
+          "hole_centroid_angstrom": [
+            0.747551,
+            0.912168,
+            -0.080504
+          ],
+          "electron_centroid_angstrom": [
+            1.001884,
+            0.561348,
+            -0.122868
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A709_S5.out",
+          "bytes": 25442
+        }
+      ]
+    },
+    {
+      "molecule": "D330_A711",
+      "historical_s1": {
+        "D_index_angstrom": 4.184,
+        "coulomb_ev": 3.15431,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_1092/D330_A711/tddft/D330_A711_excitation.json"
+      },
+      "s1_abs_d_error": 0.15300000000000047,
+      "s1_abs_coulomb_error_ev": 0.1453739999999999,
+      "within_0p05": false,
+      "states": [
+        {
+          "state": 1,
+          "hole_integral": 0.999244,
+          "electron_integral": 0.997562,
+          "transition_density_integral": -0.000254,
+          "Sm_index_au": 0.03925,
+          "Sr_index_au": 0.15806,
+          "D_index_angstrom": 4.031,
+          "H_index_angstrom": 2.479,
+          "t_index_angstrom": 2.724,
+          "HDI": 10.48,
+          "EDI": 8.68,
+          "coulomb_au": 0.121261,
+          "coulomb_ev": 3.299684,
+          "excitation_energy_ev": 2.521,
+          "hole_centroid_angstrom": [
+            -1.396648,
+            0.398975,
+            -0.013718
+          ],
+          "electron_centroid_angstrom": [
+            2.557254,
+            -0.023198,
+            -0.674605
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A711_S1.out",
+          "bytes": 26082
+        },
+        {
+          "state": 2,
+          "hole_integral": 0.998878,
+          "electron_integral": 0.997459,
+          "transition_density_integral": 0.000813,
+          "Sm_index_au": 0.51825,
+          "Sr_index_au": 0.79849,
+          "D_index_angstrom": 1.462,
+          "H_index_angstrom": 2.365,
+          "t_index_angstrom": -0.141,
+          "HDI": 9.48,
+          "EDI": 9.12,
+          "coulomb_au": 0.211133,
+          "coulomb_ev": 5.74522,
+          "excitation_energy_ev": 3.845,
+          "hole_centroid_angstrom": [
+            1.805203,
+            -0.009808,
+            0.218073
+          ],
+          "electron_centroid_angstrom": [
+            2.756561,
+            -0.029276,
+            -0.892198
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A711_S2.out",
+          "bytes": 26082
+        },
+        {
+          "state": 3,
+          "hole_integral": 0.999262,
+          "electron_integral": 0.999997,
+          "transition_density_integral": -4.7e-05,
+          "Sm_index_au": 0.45518,
+          "Sr_index_au": 0.71934,
+          "D_index_angstrom": 0.096,
+          "H_index_angstrom": 2.671,
+          "t_index_angstrom": -1.93,
+          "HDI": 10.01,
+          "EDI": 7.72,
+          "coulomb_au": 0.216128,
+          "coulomb_ev": 5.881139,
+          "excitation_energy_ev": 4.094,
+          "hole_centroid_angstrom": [
+            -1.671302,
+            0.355259,
+            -0.043574
+          ],
+          "electron_centroid_angstrom": [
+            -1.71938,
+            0.43781,
+            -0.031852
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A711_S3.out",
+          "bytes": 26082
+        },
+        {
+          "state": 4,
+          "hole_integral": 0.999523,
+          "electron_integral": 0.997492,
+          "transition_density_integral": 0.000273,
+          "Sm_index_au": 0.01768,
+          "Sr_index_au": 0.11784,
+          "D_index_angstrom": 4.44,
+          "H_index_angstrom": 2.735,
+          "t_index_angstrom": 3.128,
+          "HDI": 7.56,
+          "EDI": 8.82,
+          "coulomb_au": 0.107299,
+          "coulomb_ev": 2.919753,
+          "excitation_energy_ev": 4.299,
+          "hole_centroid_angstrom": [
+            -1.749366,
+            0.334635,
+            -0.037408
+          ],
+          "electron_centroid_angstrom": [
+            2.617437,
+            -0.023915,
+            -0.755688
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A711_S4.out",
+          "bytes": 26082
+        },
+        {
+          "state": 5,
+          "hole_integral": 0.998703,
+          "electron_integral": 0.999413,
+          "transition_density_integral": -0.003164,
+          "Sm_index_au": 0.53525,
+          "Sr_index_au": 0.80654,
+          "D_index_angstrom": 0.495,
+          "H_index_angstrom": 3.271,
+          "t_index_angstrom": -1.57,
+          "HDI": 7.07,
+          "EDI": 6.06,
+          "coulomb_au": 0.163185,
+          "coulomb_ev": 4.440501,
+          "excitation_energy_ev": 4.544,
+          "hole_centroid_angstrom": [
+            -0.769814,
+            -0.032558,
+            -0.148522
+          ],
+          "electron_centroid_angstrom": [
+            -0.920476,
+            -0.500915,
+            -0.201885
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D330_A711_S5.out",
+          "bytes": 26082
+        }
+      ]
+    },
+    {
+      "molecule": "D191_A711",
+      "historical_s1": {
+        "D_index_angstrom": 4.001,
+        "coulomb_ev": 3.307521,
+        "source": "/data/horse/ws/yali862c-v31bothnew_40150915_2051/D191_A711/tddft/D191_A711_excitation.json"
+      },
+      "s1_abs_d_error": 0.07400000000000029,
+      "s1_abs_coulomb_error_ev": 0.11816899999999997,
+      "within_0p05": false,
+      "states": [
+        {
+          "state": 1,
+          "hole_integral": 1.000819,
+          "electron_integral": 1.002977,
+          "transition_density_integral": 0.000102,
+          "Sm_index_au": 0.04468,
+          "Sr_index_au": 0.17143,
+          "D_index_angstrom": 3.927,
+          "H_index_angstrom": 2.518,
+          "t_index_angstrom": 2.561,
+          "HDI": 10.01,
+          "EDI": 9.05,
+          "coulomb_au": 0.125892,
+          "coulomb_ev": 3.42569,
+          "excitation_energy_ev": 2.898,
+          "hole_centroid_angstrom": [
+            0.391468,
+            1.353698,
+            -0.017875
+          ],
+          "electron_centroid_angstrom": [
+            -1.672046,
+            -1.959507,
+            -0.448342
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A711_S1.out",
+          "bytes": 25919
+        },
+        {
+          "state": 2,
+          "hole_integral": 1.001356,
+          "electron_integral": 1.003145,
+          "transition_density_integral": 0.002167,
+          "Sm_index_au": 0.51784,
+          "Sr_index_au": 0.80706,
+          "D_index_angstrom": 1.388,
+          "H_index_angstrom": 2.375,
+          "t_index_angstrom": -0.144,
+          "HDI": 9.24,
+          "EDI": 9.41,
+          "coulomb_au": 0.209808,
+          "coulomb_ev": 5.709164,
+          "excitation_energy_ev": 4.048,
+          "hole_centroid_angstrom": [
+            -1.277942,
+            -1.330453,
+            0.395481
+          ],
+          "electron_centroid_angstrom": [
+            -1.776591,
+            -2.138532,
+            -0.616905
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A711_S2.out",
+          "bytes": 25919
+        },
+        {
+          "state": 3,
+          "hole_integral": 1.001094,
+          "electron_integral": 0.999998,
+          "transition_density_integral": 9.7e-05,
+          "Sm_index_au": 0.45599,
+          "Sr_index_au": 0.72448,
+          "D_index_angstrom": 0.222,
+          "H_index_angstrom": 2.737,
+          "t_index_angstrom": -1.846,
+          "HDI": 9.65,
+          "EDI": 7.52,
+          "coulomb_au": 0.201546,
+          "coulomb_ev": 5.484344,
+          "excitation_energy_ev": 4.181,
+          "hole_centroid_angstrom": [
+            0.617089,
+            1.541286,
+            -0.111808
+          ],
+          "electron_centroid_angstrom": [
+            0.397268,
+            1.569952,
+            -0.129594
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A711_S3.out",
+          "bytes": 25919
+        },
+        {
+          "state": 4,
+          "hole_integral": 1.000493,
+          "electron_integral": 1.003064,
+          "transition_density_integral": -0.000145,
+          "Sm_index_au": 0.02799,
+          "Sr_index_au": 0.15953,
+          "D_index_angstrom": 4.225,
+          "H_index_angstrom": 2.703,
+          "t_index_angstrom": 2.692,
+          "HDI": 8.19,
+          "EDI": 9.18,
+          "coulomb_au": 0.119925,
+          "coulomb_ev": 3.263315,
+          "excitation_energy_ev": 4.32,
+          "hole_centroid_angstrom": [
+            1.554449,
+            0.664663,
+            -0.085183
+          ],
+          "electron_centroid_angstrom": [
+            -1.697447,
+            -1.997894,
+            -0.515621
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A711_S4.out",
+          "bytes": 25919
+        },
+        {
+          "state": 5,
+          "hole_integral": 1.001954,
+          "electron_integral": 1.001068,
+          "transition_density_integral": -0.003205,
+          "Sm_index_au": 0.5519,
+          "Sr_index_au": 0.82548,
+          "D_index_angstrom": 0.329,
+          "H_index_angstrom": 3.404,
+          "t_index_angstrom": -1.843,
+          "HDI": 6.1,
+          "EDI": 5.77,
+          "coulomb_au": 0.155832,
+          "coulomb_ev": 4.240406,
+          "excitation_energy_ev": 4.561,
+          "hole_centroid_angstrom": [
+            0.074468,
+            -0.033087,
+            -0.171608
+          ],
+          "electron_centroid_angstrom": [
+            0.365097,
+            -0.111027,
+            -0.305117
+          ],
+          "n_d_index": 1,
+          "n_coulomb": 1,
+          "text_has_result": true,
+          "parser_version": "multiwfn_hole_electron_v2",
+          "source": "/data/horse/ws/yali862c-eg_phase2_20261212/hole_p2/D191_A711_S5.out",
+          "bytes": 25919
+        }
+      ]
+    }
+  ],
+  "s1_interactions": {
+    "D_index_angstrom": {
+      "historical": -0.08999999999999986,
+      "reparsed": -0.16000000000000014
+    },
+    "coulomb_ev": {
+      "historical": -0.039060000000000095,
+      "reparsed": 0.11846199999999962
+    },
+    "endpoint_order": [
+      "D330_A709",
+      "D191_A709",
+      "D330_A711",
+      "D191_A711"
+    ],
+    "formula": "I = y(D191,A711) - y(D191,A709) - y(D330,A711) + y(D330,A709)",
+    "note": "Lowest-root descriptors. A sign change between protocols is a protocol difference, not a demonstrated state crossing."
+  }
+}
