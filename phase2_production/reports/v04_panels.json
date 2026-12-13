@@ -1,0 +1,40 @@
+[
+  {
+    "id": "P01",
+    "op": "bridge",
+    "parent": "A:452",
+    "partners": [
+      {
+        "after_id": "EGV03_008",
+        "fixed": "D:8",
+        "before": "COc1cnc(-c2ncc(-c3cccs3)s2)s1",
+        "after": "COc1cnc(-c2ccc(-c3ncc(-c4cccs4)s3)cc2)s1"
+      },
+      {
+        "after_id": "EGV03_068",
+        "fixed": "D:251",
+        "before": "COc1cnc(-c2ncc(N3c4ccc(Br)cc4Oc4c3ccc(Br)c4C)s2)s1",
+        "after": "COc1cnc(-c2ccc(-c3ncc(N4c5ccc(Br)cc5Oc5c4ccc(Br)c5C)s3)cc2)s1"
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "op": "replace",
+    "parent": "A:468",
+    "partners": [
+      {
+        "after_id": "EGV03_017",
+        "fixed": "D:8",
+        "before": "Fc1cnc2c(-c3cccs3)cncc2n1",
+        "after": "Clc1cnc2c(-c3cccs3)cncc2n1"
+      },
+      {
+        "after_id": "EGV03_081",
+        "fixed": "D:450",
+        "before": "Cc1ccc2c(c1)C1(c3ccccc3-c3ccccc31)c1cc(C)ccc1N2c1cccc(-c2cncc3nc(F)cnc23)c1",
+        "after": "Cc1ccc2c(c1)C1(c3ccccc3-c3ccccc31)c1cc(C)ccc1N2c1cccc(-c2cncc3nc(Cl)cnc23)c1"
+      }
+    ]
+  }
+]

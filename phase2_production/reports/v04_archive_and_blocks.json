@@ -1,0 +1,18 @@
+{
+  "baidu": {
+    "status": "BLOCKED",
+    "reason": "BaiduPCS-Go is installed but not logged in. quota reports username '-' and 0 bytes. No upload was attempted and no local files were deleted."
+  },
+  "torsion": {
+    "status": "BLOCKED",
+    "reason": "P2/P3 linker dihedral atom indices are not certified against the historical Gaussian atom order. No torsion job was submitted."
+  },
+  "fixed_core": {
+    "status": "BLOCKED",
+    "reason": "The four P2 common-core atoms are not certified in the Gaussian atom order. No constrained job was submitted."
+  },
+  "dscf": {
+    "status": "NOT_SUBMITTED",
+    "reason": "Vertical IP/EA needs the new DFT geometries. It waits until the V0.4 DFT batch has stationary points."
+  }
+}

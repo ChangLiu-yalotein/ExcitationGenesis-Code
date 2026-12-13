@@ -1,0 +1,38 @@
+[
+  {
+    "id": "EGV04B_001",
+    "panel": "P01",
+    "smiles": "COc1cnc(-c2ncc(-c3cccs3)s2)s1",
+    "after_id": "EGV03_008",
+    "op": "bridge",
+    "parent": "A:452",
+    "fixed": "D:8"
+  },
+  {
+    "id": "EGV04B_002",
+    "panel": "P01",
+    "smiles": "COc1cnc(-c2ncc(N3c4ccc(Br)cc4Oc4c3ccc(Br)c4C)s2)s1",
+    "after_id": "EGV03_068",
+    "op": "bridge",
+    "parent": "A:452",
+    "fixed": "D:251"
+  },
+  {
+    "id": "EGV04B_003",
+    "panel": "P02",
+    "smiles": "Fc1cnc2c(-c3cccs3)cncc2n1",
+    "after_id": "EGV03_017",
+    "op": "replace",
+    "parent": "A:468",
+    "fixed": "D:8"
+  },
+  {
+    "id": "EGV04B_004",
+    "panel": "P02",
+    "smiles": "Cc1ccc2c(c1)C1(c3ccccc3-c3ccccc31)c1cc(C)ccc1N2c1cccc(-c2cncc3nc(F)cnc23)c1",
+    "after_id": "EGV03_081",
+    "op": "replace",
+    "parent": "A:468",
+    "fixed": "D:450"
+  }
+]

@@ -42,3 +42,16 @@ Submitted jobs:
 - 43507611 eg_v03_prep, which queued 43507616 eg_pm6_v03, array 1-100, at most 6 at once.
 
 V0.3 code is in release_v0.3. The frozen 0.1.0 package was not edited. Torsion, fixed-core, D213_A711, hallucination, and Baidu upload were not submitted in this round.
+
+## V0.4 submitted 2026-12-13
+
+The V0.3 queue is empty. PM6 success is 96/100. The four failures are EGV03_030, EGV03_039, EGV03_048 and EGV03_086. 030 and 086 failed while loading the Gaussian module. 039 did not reach a stationary point and then aborted in l9999. 048 stopped with an SCF convergence failure.
+
+Submitted once each, with no further automatic retries:
+
+- 43507762 eg_pm6_retry, four tasks, at most two at once. Module-cache failures use a private LMOD cache. Nonconverged jobs use one new conformer seed and SCF=XQC.
+- 43507763 eg_dft_v04, 24 existing stationary PM6 molecules, four of each of the six edit classes, then CAM-B3LYP with five roots.
+- 43507764 prepares four unedited before endpoints. Only two edits in the successful PM6 set occur with two different partners.
+- 43507765 eg_enum_v04. Independent quotas: add 6000, delete 5000, replace 7000, swap 7000, move 5000, bridge 6000, sidechain 8000, hetero O-to-S 6000. Shortfalls are kept.
+
+Baidu upload is blocked because BaiduPCS-Go is not logged in. Torsion and fixed-core jobs are blocked because the historical P2 Gaussian atom order is not certified. No local quantum files were deleted.
