@@ -43,3 +43,4 @@ This section overrides every earlier instruction to upload raw Gaussian assets.
 - The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
 - A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
 - Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.
+- V0.3–V0.5 enumerations are frozen because they assembled same-side partners. Correct D–A enumeration is `release_v0.6.2/enumerate_da.py`. Formal scalar rows are schema v2 from `release_v0.6.2/extract_scalars_v2.py`; schema v1 is not a training set.

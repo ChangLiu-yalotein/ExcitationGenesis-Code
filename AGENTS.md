@@ -29,6 +29,14 @@ Do not cancel or resubmit a job that is already queued or running. As of the V0.
 - ExcitationNexus V5.3.1 weights are not an input to this project.
 - Do not touch `rest18387`, `liu-speedup`, or other first-project jobs.
 
+## Chemical identity
+
+The frozen V0.3, V0.4, and V0.5 enumerators look up `counterparts` and then invert the side again, so they assemble D–D and A–A. Leave those JSONL files unchanged as evidence. V0.1.0 and V0.2 do not have that second inversion. The corrected enumerator is `release_v0.6.2/enumerate_da.py`: `other_ids = counterparts[side]`, with an assertion that the partner side differs. Completed same-side calculations stay as a control set. They are not the covalent D–A training set, and they are not deleted.
+
+`excitationgenesis-scalars-v1` is exploratory. Job `43517078` failed on jammed Gaussian eigenvalues and must not be rerun as the formal extract. Formal rows use `excitationgenesis-scalars-v2` in `release_v0.6.2/extract_scalars_v2.py`. There is no single `passed` flag. `training_eligible` is true only for a certified D–A or A–D pair whose used channels come from one quantum tree and each pass their own check.
+
+Do not cancel the running DFT task `43509015_80` (`EGV04B_004`). Do not start a new 10,000-molecule Gaussian batch until this identity gate is clean.
+
 ## What a new molecule must keep
 
 For every new conformer and electronic state, keep the SMILES, donor/acceptor origin, edit operation, site, atom map, RDKit conformer protocol and seed, Gaussian input, log, optimized geometry, checkpoint, and the QA record. Generate FCHK, cube, or response files when a later analysis needs them. Keep the failure record when a candidate or job fails.
@@ -49,3 +57,4 @@ This section overrides every earlier instruction to upload raw Gaussian assets.
 - The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
 - A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
 - Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.
+- V0.6.2 feature checks live in `release_v0.6.2/package_policy.py`. They refuse raw Gaussian suffixes and refuse a training row that is not a certified hetero pair.

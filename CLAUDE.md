@@ -25,6 +25,8 @@ These rules apply to every later phase.
 - Do not cancel or edit running historical jobs.
 - Do not treat the 1,141,069,850 ID-level 2x2 cycles as rows to materialize.
 - Missing values stay missing. Do not fill them with zero.
+- V0.3–V0.5 candidate libraries are frozen. Their partner lookup assembles same-side D–D and A–A pairs. The fix is a new V0.6.2 enumerator, not an in-place edit. Same-side results stay as controls and are not the main D–A training set.
+- Scalar schema v1 is exploratory. Formal features use schema v2, per-channel status, and `training_eligible` only for certified hetero pairs.
 - Lowest-root differences and same-state differences are separate tables.
 - ExcitationNexus V5.3.1 is not a required model for this project.
 
@@ -46,3 +48,4 @@ This section overrides every earlier instruction to upload raw Gaussian assets.
 - The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
 - A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
 - Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.
+- V0.6.2 checks live in `release_v0.6.2/package_policy.py` and `release_v0.6.2/extract_scalars_v2.py`.
