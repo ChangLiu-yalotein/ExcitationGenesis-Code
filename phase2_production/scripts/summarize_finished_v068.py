@@ -175,7 +175,7 @@ def parse_td(name, log_path, dft_log, dft_gjf):
         state["transition_dipole_au"] = {k: dip[k] for k in ("x_au", "y_au", "z_au")}
         state["length_gauge_interval_compatible"] = ok
         checks.append(ok)
-        state["length_gauge_f_interval_eV"] = [flo, fhi]
+        state["length_gauge_f_interval"] = [flo, fhi]
     record = {
         "name": name,
         "status": "NORMAL_TERMINATION" if normal_once(raw) else "INCOMPLETE",
