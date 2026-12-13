@@ -10,6 +10,9 @@
     "torsion_dft": "43520426",
     "torsion_tddft_aftercorr": "43520427",
     "fixed_core_prepare": "43520428",
-    "fixed_core_pm6_afterok": "43520429"
-  }
+    "fixed_core_pm6_afterok": "43520429",
+    "torsion_extra_dft_angle_held": "43520486",
+    "torsion_extra_tddft_aftercorr": "43520487"
+  },
+  "torsion_extra_partial_audit": "5/7 ANGLE_HELD; D191_A711 0 repair and D218_A711 0 still running and not promoted"
 }

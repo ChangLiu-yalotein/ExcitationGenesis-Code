@@ -1,0 +1,161 @@
+{
+  "schema": "eg-mechanism-audit-v1",
+  "records": [
+    {
+      "name": "D191_A711_a090",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D191_A711_a090/D191_A711_a090.gjf",
+        "bytes": 2390,
+        "sha256": "7267348fa0fc7b3af91a3a1efe19b6188be091e753c051cadc83ec70c0db3674",
+        "mtime_ns": 1797179317000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D191_A711_a090/D191_A711_a090.log",
+        "bytes": 805986,
+        "sha256": "127148bce5d856bb620cf205a38c2ca368c5f5442dbe62845d2dfce4a3a37e1d",
+        "mtime_ns": 1797179333000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "input_angle_deg": 90.00000000241998,
+      "final_angle_deg": 90.00012925439563,
+      "periodic_deviation_deg": 0.00012925197563617985,
+      "legacy_target_deg": 90.0,
+      "legacy_to_standard_deg": 2.4199948711611796e-09,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D218_A709_a000",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D218_A709_a000/D218_A709_a000.gjf",
+        "bytes": 2186,
+        "sha256": "ecf4c91a771a30d43a4e1bec3bf126292f2f8a6dc22a8fb2ae506b7ec6c80136",
+        "mtime_ns": 1797179317000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D218_A709_a000/D218_A709_a000.log",
+        "bytes": 930999,
+        "sha256": "b3e13db219d488e2b7bed85a134ec307caafe93cd06e6091b45b222694243a61",
+        "mtime_ns": 1797179337000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "input_angle_deg": -0.04999892898199155,
+      "final_angle_deg": -0.049954512096805556,
+      "periodic_deviation_deg": 4.44168851743143e-05,
+      "legacy_target_deg": -0.04999906550287765,
+      "legacy_to_standard_deg": 1.3652089592142147e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D330_A711_a090",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D330_A711_a090/D330_A711_a090.gjf",
+        "bytes": 2187,
+        "sha256": "611b113d515ca243859a5dbd299ccce9bfe37df22b861e11d11a37872439dd9d",
+        "mtime_ns": 1797179317000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D330_A711_a090/D330_A711_a090.log",
+        "bytes": 1198602,
+        "sha256": "3048d205a699da73831dc6b1c8159347122165a1ab81d6920e32b70edeefcb62",
+        "mtime_ns": 1797179345000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "input_angle_deg": 90.00000014489906,
+      "final_angle_deg": 90.00004040187967,
+      "periodic_deviation_deg": 4.025698061127514e-05,
+      "legacy_target_deg": 90.0,
+      "legacy_to_standard_deg": 1.4489904742731596e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D348_A709_a000",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D348_A709_a000/D348_A709_a000.gjf",
+        "bytes": 1982,
+        "sha256": "f27c09c751d2c9c4241e55edf17879f24927883fdf375a35daa947fe87c34c5a",
+        "mtime_ns": 1797179317000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D348_A709_a000/D348_A709_a000.log",
+        "bytes": 982685,
+        "sha256": "1caba566b4d8a48b5cebd78b3aed35397f80cc63bde4f0e33987194bd699204a",
+        "mtime_ns": 1797179341000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "input_angle_deg": -0.05000065825459853,
+      "final_angle_deg": -0.0499060400449744,
+      "periodic_deviation_deg": 9.46182096299708e-05,
+      "legacy_target_deg": -0.050000038123247076,
+      "legacy_to_standard_deg": -6.201313453857438e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "D348_A711_a000",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D348_A711_a000/D348_A711_a000.gjf",
+        "bytes": 2186,
+        "sha256": "9eec06484e73daad681b074df97db6c09505772369af018be4bd26286478ea66",
+        "mtime_ns": 1797179317000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/torsion_extra_audit_view_v067/D348_A711_a000/D348_A711_a000.log",
+        "bytes": 966086,
+        "sha256": "bad250df0beb701c1d63996974a902c5d7313da0ac33dde51258b4e3e9111291",
+        "mtime_ns": 1797179341000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "input_angle_deg": 0.05000081682445906,
+      "final_angle_deg": 0.05008348153969609,
+      "periodic_deviation_deg": 8.266471525075758e-05,
+      "legacy_target_deg": 0.050001202864055655,
+      "legacy_to_standard_deg": -3.860396020627377e-07,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    }
+  ],
+  "note": "Only audit finished files after scheduler confirms tasks stopped. Angles/shape do not certify chemical atom identities or the electronic protocol."
+}
