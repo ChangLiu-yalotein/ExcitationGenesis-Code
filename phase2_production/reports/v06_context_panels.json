@@ -1,0 +1,372 @@
+{
+  "note": "Root-order differences only. No same-state assignment and no confidence interval.",
+  "endpoints": {
+    "P01": [
+      {
+        "role": "before",
+        "id": "EGV04B_001",
+        "tree": "quantum_v05",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.4862,
+              "nm": 355.64,
+              "f": 0.8695
+            },
+            "2": {
+              "eV": 4.6337,
+              "nm": 267.57,
+              "f": 0.0059
+            },
+            "3": {
+              "eV": 4.9684,
+              "nm": 249.54,
+              "f": 0.0022
+            },
+            "4": {
+              "eV": 5.0443,
+              "nm": 245.79,
+              "f": 0.007
+            },
+            "5": {
+              "eV": 5.1026,
+              "nm": 242.98,
+              "f": 0.0001
+            }
+          }
+        },
+        "dft_stationary": true
+      },
+      {
+        "role": "after",
+        "id": "EGV03_008",
+        "tree": "quantum_v04",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.4749,
+              "nm": 356.8,
+              "f": 1.4181
+            },
+            "2": {
+              "eV": 4.3247,
+              "nm": 286.69,
+              "f": 0.0485
+            },
+            "3": {
+              "eV": 4.7257,
+              "nm": 262.36,
+              "f": 0.0021
+            },
+            "4": {
+              "eV": 4.9109,
+              "nm": 252.47,
+              "f": 0.0033
+            },
+            "5": {
+              "eV": 4.9366,
+              "nm": 251.15,
+              "f": 0.003
+            }
+          }
+        },
+        "dft_stationary": true
+      },
+      {
+        "role": "before",
+        "id": "EGV04B_002",
+        "tree": "quantum_v05",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.5164,
+              "nm": 352.59,
+              "f": 0.0002
+            },
+            "2": {
+              "eV": 3.9283,
+              "nm": 315.62,
+              "f": 0.7543
+            },
+            "3": {
+              "eV": 4.0941,
+              "nm": 302.84,
+              "f": 0.0435
+            },
+            "4": {
+              "eV": 4.5504,
+              "nm": 272.47,
+              "f": 0.1565
+            },
+            "5": {
+              "eV": 4.6643,
+              "nm": 265.81,
+              "f": 0.0111
+            }
+          }
+        },
+        "dft_stationary": true
+      },
+      {
+        "role": "after",
+        "id": "EGV03_068",
+        "tree": "quantum_v05",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.611,
+              "nm": 343.35,
+              "f": 0.0002
+            },
+            "2": {
+              "eV": 3.7523,
+              "nm": 330.43,
+              "f": 1.3716
+            },
+            "3": {
+              "eV": 4.0973,
+              "nm": 302.6,
+              "f": 0.0433
+            },
+            "4": {
+              "eV": 4.5519,
+              "nm": 272.38,
+              "f": 0.1553
+            },
+            "5": {
+              "eV": 4.6559,
+              "nm": 266.3,
+              "f": 0.0212
+            }
+          }
+        },
+        "dft_stationary": true
+      }
+    ],
+    "P02": [
+      {
+        "role": "before",
+        "id": "EGV04B_003",
+        "tree": "quantum_v05",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.5903,
+              "nm": 345.33,
+              "f": 0.1901
+            },
+            "2": {
+              "eV": 3.9278,
+              "nm": 315.66,
+              "f": 0.011
+            },
+            "3": {
+              "eV": 4.4716,
+              "nm": 277.27,
+              "f": 0.0269
+            },
+            "4": {
+              "eV": 4.5022,
+              "nm": 275.39,
+              "f": 0.0088
+            },
+            "5": {
+              "eV": 4.8451,
+              "nm": 255.9,
+              "f": 0.0306
+            }
+          }
+        },
+        "dft_stationary": true
+      },
+      {
+        "role": "after",
+        "id": "EGV03_017",
+        "tree": "quantum_v04",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.4797,
+              "nm": 356.31,
+              "f": 0.2142
+            },
+            "2": {
+              "eV": 3.831,
+              "nm": 323.64,
+              "f": 0.0014
+            },
+            "3": {
+              "eV": 4.358,
+              "nm": 284.5,
+              "f": 0.0136
+            },
+            "4": {
+              "eV": 4.4039,
+              "nm": 281.53,
+              "f": 0.0026
+            },
+            "5": {
+              "eV": 4.6161,
+              "nm": 268.59,
+              "f": 0.0027
+            }
+          }
+        },
+        "dft_stationary": true
+      },
+      {
+        "role": "before",
+        "id": "EGV04B_004",
+        "tree": "quantum_v05",
+        "tddft": null,
+        "dft_stationary": false
+      },
+      {
+        "role": "after",
+        "id": "EGV03_081",
+        "tree": "quantum_v05",
+        "tddft": {
+          "normal": true,
+          "complete_s1_s5": true,
+          "states": {
+            "1": {
+              "eV": 3.3461,
+              "nm": 370.53,
+              "f": 0.0022
+            },
+            "2": {
+              "eV": 3.8291,
+              "nm": 323.8,
+              "f": 0.0107
+            },
+            "3": {
+              "eV": 4.1015,
+              "nm": 302.29,
+              "f": 0.1483
+            },
+            "4": {
+              "eV": 4.2961,
+              "nm": 288.6,
+              "f": 0.0045
+            },
+            "5": {
+              "eV": 4.3963,
+              "nm": 282.02,
+              "f": 0.0313
+            }
+          }
+        },
+        "dft_stationary": true
+      }
+    ]
+  },
+  "contrasts": [
+    {
+      "panel": "P01",
+      "before": "EGV04B_001",
+      "after": "EGV03_008",
+      "root_order_delta": {
+        "1": {
+          "dE_eV": -0.0113,
+          "df": 0.5486
+        },
+        "2": {
+          "dE_eV": -0.309,
+          "df": 0.0426
+        },
+        "3": {
+          "dE_eV": -0.2427,
+          "df": -0.0001
+        },
+        "4": {
+          "dE_eV": -0.1334,
+          "df": -0.0037
+        },
+        "5": {
+          "dE_eV": -0.166,
+          "df": 0.0029
+        }
+      },
+      "label": "context_dependent_response_contrast",
+      "same_state_match": false
+    },
+    {
+      "panel": "P01",
+      "before": "EGV04B_002",
+      "after": "EGV03_068",
+      "root_order_delta": {
+        "1": {
+          "dE_eV": 0.0946,
+          "df": 0.0
+        },
+        "2": {
+          "dE_eV": -0.176,
+          "df": 0.6173
+        },
+        "3": {
+          "dE_eV": 0.0032,
+          "df": -0.0002
+        },
+        "4": {
+          "dE_eV": 0.0015,
+          "df": -0.0012
+        },
+        "5": {
+          "dE_eV": -0.0084,
+          "df": 0.0101
+        }
+      },
+      "label": "context_dependent_response_contrast",
+      "same_state_match": false
+    },
+    {
+      "panel": "P02",
+      "before": "EGV04B_003",
+      "after": "EGV03_017",
+      "root_order_delta": {
+        "1": {
+          "dE_eV": -0.1106,
+          "df": 0.0241
+        },
+        "2": {
+          "dE_eV": -0.0968,
+          "df": -0.0096
+        },
+        "3": {
+          "dE_eV": -0.1136,
+          "df": -0.0133
+        },
+        "4": {
+          "dE_eV": -0.0983,
+          "df": -0.0062
+        },
+        "5": {
+          "dE_eV": -0.229,
+          "df": -0.0279
+        }
+      },
+      "label": "context_dependent_response_contrast",
+      "same_state_match": false
+    },
+    {
+      "panel": "P02",
+      "before": "EGV04B_004",
+      "after": "EGV03_081",
+      "root_order_delta": null,
+      "label": "context_dependent_response_contrast",
+      "same_state_match": false
+    }
+  ]
+}
