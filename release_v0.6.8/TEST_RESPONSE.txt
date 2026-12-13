@@ -1,0 +1,8 @@
+test_bounds (__main__.Test.test_bounds) ... ok
+test_invalid_mask (__main__.Test.test_invalid_mask) ... ok
+test_no_information (__main__.Test.test_no_information) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.016s
+
+OK

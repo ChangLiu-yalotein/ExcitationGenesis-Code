@@ -109,6 +109,63 @@ def mmff_target(atoms, indices, target):
     return rebuilt, status, float(ff.CalcEnergy()), mol
 
 
+def embed_target(atoms, indices, target):
+    """Fresh conformers mapped back onto the historical atom order.
+
+    Used only when rotating or relaxing the saved conformer breaks bonds.
+    Methyl-hydrogen automorphisms are allowed; bond lengths are checked on
+    the original topology.
+    """
+    topology = perceived(atoms)
+    seed_mol = Chem.AddHs(Chem.MolFromSmiles(Chem.MolToSmiles(Chem.RemoveHs(topology))))
+    if seed_mol.GetNumAtoms() != topology.GetNumAtoms():
+        raise ValueError("embedded atom count does not match the historical geometry")
+    matches = topology.GetSubstructMatches(seed_mol, uniquify=False, maxMatches=64)
+    if not matches:
+        raise ValueError("no atom mapping back to the historical order")
+    inverse = [None] * topology.GetNumAtoms()
+    for query_index, historical_index in enumerate(matches[0]):
+        inverse[historical_index] = query_index
+    if any(index is None for index in inverse):
+        raise ValueError("atom mapping is not bijective")
+    torsion = [inverse[i - 1] for i in indices]
+    accepted = []
+    for seed in range(12):
+        mol = Chem.Mol(seed_mol)
+        params = AllChem.ETKDGv3()
+        params.randomSeed = 700 + seed
+        params.useRandomCoords = True
+        params.numThreads = 1
+        if AllChem.EmbedMolecule(mol, params) != 0:
+            continue
+        rdMolTransforms.SetDihedralDeg(mol.GetConformer(), *torsion, float(target))
+        props = AllChem.MMFFGetMoleculeProperties(mol, mmffVariant="MMFF94s")
+        if props is None:
+            continue
+        ff = AllChem.MMFFGetMoleculeForceField(mol, props)
+        ff.MMFFAddTorsionConstraint(*torsion, False, target - 0.05, target + 0.05, 1.0e5)
+        status = 1
+        for _ in range(4):
+            status = ff.Minimize(maxIts=2000)
+            if status == 0:
+                break
+        conf = mol.GetConformer()
+        rebuilt = []
+        for historical_index, symbol in enumerate(atom[0] for atom in atoms):
+            point = conf.GetAtomPosition(inverse[historical_index])
+            rebuilt.append((symbol, float(point.x), float(point.y), float(point.z)))
+        actual = angle_of(rebuilt, indices)
+        problems = clashes(rebuilt, topology)
+        energy = float(ff.CalcEnergy())
+        if problems or abs(wrap(actual - target)) > 0.10 or not np.isfinite(energy) or energy > 500:
+            continue
+        accepted.append((energy, rebuilt, actual, status))
+    if not accepted:
+        raise ValueError(f"no intact conformer at {target}")
+    energy, rebuilt, actual, status = min(accepted, key=lambda item: item[0])
+    return rebuilt, actual, energy, status
+
+
 def write_gjf(work, molecule, target, atoms, indices, actual, method, clashes_avoided):
     work = Path(work)
     if any((work / name).exists() for name in ("input.gjf", "run.log", "run.chk", "record.json")):
@@ -162,17 +219,17 @@ def build(molecule, target, work):
     if not problems:
         write_gjf(work, molecule, target, trial, indices, actual, "rigid_fragment_rotation", False)
         return
-    rebuilt, status, energy, relaxed = mmff_target(atoms, indices, target)
-    actual = angle_of(rebuilt, indices)
-    problems = clashes(rebuilt, relaxed)
-    # The constraint window is +/-0.05 deg, so the optimizer can sit just
-    # outside a 0.05 acceptance cut. 0.10 deg is still far inside the 0.2 deg
-    # Gaussian audit tolerance and is recorded as the actual input angle.
-    if status != 0 or problems or abs(wrap(actual - target)) > 0.10 or not np.isfinite(energy):
-        raise SystemExit(
-            f"MMFF repair failed for {molecule} at {target}: status={status} angle={actual} clashes={problems[:4]}"
-        )
-    write_gjf(work, molecule, target, rebuilt, indices, actual, "MMFF94s_same_atom_order", True)
+    try:
+        rebuilt, status, energy, relaxed = mmff_target(atoms, indices, target)
+        actual = angle_of(rebuilt, indices)
+        problems = clashes(rebuilt, topology)
+        if status != 0 or problems or abs(wrap(actual - target)) > 0.10 or not np.isfinite(energy) or energy > 500:
+            raise ValueError("saved-conformer relaxation is not intact")
+        write_gjf(work, molecule, target, rebuilt, indices, actual, "MMFF94s_same_atom_order", True)
+        return
+    except (ValueError, RuntimeError):
+        rebuilt, actual, energy, status = embed_target(atoms, indices, target)
+        write_gjf(work, molecule, target, rebuilt, indices, actual, "ETKDG_MMFF94s_historical_order", True)
 
 
 if __name__ == "__main__":

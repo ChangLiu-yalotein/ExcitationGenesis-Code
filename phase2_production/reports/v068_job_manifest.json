@@ -1,0 +1,12 @@
+{
+  "training_eligible": false,
+  "dft_angle_audit": "14/14 ANGLE_HELD",
+  "extra_pm6_angle_audit": "7/7 ANGLE_HELD",
+  "fixed_core_pm6": "4/4 CORE_HELD vs shared 74.523 reference",
+  "jobs": {
+    "tail_dft_tddft": "43520530",
+    "fixed_core_dft_tddft": "43520531",
+    "history_overlap": "43520532",
+    "feature_upload": "43520533"
+  }
+}

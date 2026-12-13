@@ -1,0 +1,286 @@
+{
+  "schema": "eg-v068-geometry-audit",
+  "training_eligible": false,
+  "extra_pm6": [
+    {
+      "name": "D191_A711_a000_repair",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.049984091503304545,
+      "final_angle_deg": 0.04986816801617488,
+      "periodic_deviation_deg": 0.00011592348712952116,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a090",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00000000241998,
+      "final_angle_deg": 90.00012925439563,
+      "periodic_deviation_deg": 0.00012925197563617985,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A709_a000",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -0.04999892898199155,
+      "final_angle_deg": -0.049954512096805556,
+      "periodic_deviation_deg": 4.44168851743143e-05,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A711_a000",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -0.050006255044694775,
+      "final_angle_deg": -0.04983409494625697,
+      "periodic_deviation_deg": 0.0001721600984296856,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 42
+    },
+    {
+      "name": "D330_A711_a090",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00000014489906,
+      "final_angle_deg": 90.00004040187967,
+      "periodic_deviation_deg": 4.025698061127514e-05,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A709_a000",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -0.05000065825459853,
+      "final_angle_deg": -0.0499060400449744,
+      "periodic_deviation_deg": 9.46182096299708e-05,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A711_a000",
+      "label": "pm6_extra",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.05000081682445906,
+      "final_angle_deg": 0.05008348153969609,
+      "periodic_deviation_deg": 8.266471525075758e-05,
+      "route": "#p PM6 Opt=ModRedundant NoSymm",
+      "n_atoms": 38
+    }
+  ],
+  "dft": [
+    {
+      "name": "D191_A709_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.0007789629069623225,
+      "final_angle_deg": 0.0007027629646914743,
+      "periodic_deviation_deg": 7.619994227070492e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00000247212378,
+      "final_angle_deg": 89.99989637421798,
+      "periodic_deviation_deg": 0.00010609790581384004,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A711_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00012925439563,
+      "final_angle_deg": 90.00007057159326,
+      "periodic_deviation_deg": 5.8682802375642495e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A709_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -0.049954512096805556,
+      "final_angle_deg": -0.04980875195719119,
+      "periodic_deviation_deg": 0.0001457601396168684,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00005457121743,
+      "final_angle_deg": 90.00012042333049,
+      "periodic_deviation_deg": 6.585211303899996e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A711_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.0000576882975,
+      "final_angle_deg": 90.00006982486941,
+      "periodic_deviation_deg": 1.2136571911014471e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 42
+    },
+    {
+      "name": "D330_A709_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.00010565190243108541,
+      "final_angle_deg": 3.7228591242109724e-05,
+      "periodic_deviation_deg": 6.842331117695721e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00004821098851,
+      "final_angle_deg": 89.99985677235371,
+      "periodic_deviation_deg": 0.0001914386348005337,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A711_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.0006238714429444997,
+      "final_angle_deg": 0.0007397838321838134,
+      "periodic_deviation_deg": 0.00011591238924779645,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00004040187967,
+      "final_angle_deg": 90.00001152204582,
+      "periodic_deviation_deg": 2.8879833848804992e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A709_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -0.0499060400449744,
+      "final_angle_deg": -0.04970467642777573,
+      "periodic_deviation_deg": 0.00020136361720801688,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 90.00005865094506,
+      "final_angle_deg": 90.00017637785197,
+      "periodic_deviation_deg": 0.00011772690692168908,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A711_a000",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 0.05008348153969609,
+      "final_angle_deg": 0.05010605782039236,
+      "periodic_deviation_deg": 2.2576280684916128e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a090",
+      "label": "dft",
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 89.99995932849909,
+      "final_angle_deg": 89.99998559146738,
+      "periodic_deviation_deg": 2.6262968276569154e-05,
+      "route": "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+      "n_atoms": 38
+    }
+  ],
+  "fixed_core_pm6": [
+    {
+      "cell": "00",
+      "training_eligible": false,
+      "status": "CORE_HELD",
+      "molecule_id": "D330_A709",
+      "n_core": 23,
+      "max_internal_distance_change_A": 0.0,
+      "max_rigid_deviation_vs_reference_A": 3.2406343207394936e-15,
+      "rms_rigid_vs_reference_A": 1.89529924448224e-15,
+      "max_rigid_deviation_vs_input_A": 3.2406343207394936e-15
+    },
+    {
+      "cell": "10",
+      "training_eligible": false,
+      "status": "CORE_HELD",
+      "molecule_id": "D191_A709",
+      "n_core": 23,
+      "max_internal_distance_change_A": 0.0,
+      "max_rigid_deviation_vs_reference_A": 3.2406343207394936e-15,
+      "rms_rigid_vs_reference_A": 1.89529924448224e-15,
+      "max_rigid_deviation_vs_input_A": 3.2406343207394936e-15
+    },
+    {
+      "cell": "01",
+      "training_eligible": false,
+      "status": "CORE_HELD",
+      "molecule_id": "D330_A711",
+      "n_core": 23,
+      "max_internal_distance_change_A": 0.0,
+      "max_rigid_deviation_vs_reference_A": 3.2406343207394936e-15,
+      "rms_rigid_vs_reference_A": 1.89529924448224e-15,
+      "max_rigid_deviation_vs_input_A": 3.2406343207394936e-15
+    },
+    {
+      "cell": "11",
+      "training_eligible": false,
+      "status": "CORE_HELD",
+      "molecule_id": "D191_A711",
+      "n_core": 23,
+      "max_internal_distance_change_A": 0.0,
+      "max_rigid_deviation_vs_reference_A": 3.2406343207394936e-15,
+      "rms_rigid_vs_reference_A": 1.89529924448224e-15,
+      "max_rigid_deviation_vs_input_A": 3.2406343207394936e-15
+    }
+  ],
+  "note": "Angle and core-shape evidence only. Not checkpoint ancestry, graph identity, or training admission."
+}

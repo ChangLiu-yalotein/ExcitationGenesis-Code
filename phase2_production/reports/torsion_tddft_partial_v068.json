@@ -1,0 +1,279 @@
+{
+  "records": [
+    {
+      "name": "D330_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.4443,
+          "wavelength_nm": 359.97,
+          "oscillator_strength": 0.1265
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.3644,
+          "wavelength_nm": 284.08,
+          "oscillator_strength": 0.0107
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.6281,
+          "wavelength_nm": 267.89,
+          "oscillator_strength": 0.1404
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6469,
+          "wavelength_nm": 266.81,
+          "oscillator_strength": 0.0508
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.8969,
+          "wavelength_nm": 253.19,
+          "oscillator_strength": 0.0729
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D191_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.3999,
+          "wavelength_nm": 364.67,
+          "oscillator_strength": 0.1235
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.1666,
+          "wavelength_nm": 297.57,
+          "oscillator_strength": 0.0107
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.6234,
+          "wavelength_nm": 268.17,
+          "oscillator_strength": 0.1436
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6302,
+          "wavelength_nm": 267.77,
+          "oscillator_strength": 0.0527
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.8335,
+          "wavelength_nm": 256.51,
+          "oscillator_strength": 0.0749
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D330_A711_a000",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.9351,
+          "wavelength_nm": 422.41,
+          "oscillator_strength": 0.094
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.9782,
+          "wavelength_nm": 311.66,
+          "oscillator_strength": 0.0791
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.3098,
+          "wavelength_nm": 287.68,
+          "oscillator_strength": 0.023
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.4362,
+          "wavelength_nm": 279.48,
+          "oscillator_strength": 0.0687
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5536,
+          "wavelength_nm": 272.28,
+          "oscillator_strength": 0.1248
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D330_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.4942,
+          "wavelength_nm": 497.1,
+          "oscillator_strength": 0.0007
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.1337,
+          "wavelength_nm": 299.93,
+          "oscillator_strength": 0.0369
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1909,
+          "wavelength_nm": 295.84,
+          "oscillator_strength": 0.1072
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.221,
+          "wavelength_nm": 293.73,
+          "oscillator_strength": 0.0075
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5774,
+          "wavelength_nm": 270.86,
+          "oscillator_strength": 0.1521
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D191_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.4222,
+          "wavelength_nm": 511.86,
+          "oscillator_strength": 0.0008
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.8729,
+          "wavelength_nm": 320.13,
+          "oscillator_strength": 0.0004
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1739,
+          "wavelength_nm": 297.05,
+          "oscillator_strength": 0.0657
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.1805,
+          "wavelength_nm": 296.58,
+          "oscillator_strength": 0.0765
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5538,
+          "wavelength_nm": 272.27,
+          "oscillator_strength": 0.1677
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D348_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.8175,
+          "wavelength_nm": 440.05,
+          "oscillator_strength": 0.0002
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.0582,
+          "wavelength_nm": 305.52,
+          "oscillator_strength": 0.1198
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.2021,
+          "wavelength_nm": 295.05,
+          "oscillator_strength": 0.0032
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.2501,
+          "wavelength_nm": 291.72,
+          "oscillator_strength": 0.0004
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.6103,
+          "wavelength_nm": 268.93,
+          "oscillator_strength": 0.1781
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    },
+    {
+      "name": "D218_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "n_states": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.3629,
+          "wavelength_nm": 368.68,
+          "oscillator_strength": 0.1323
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.3835,
+          "wavelength_nm": 282.84,
+          "oscillator_strength": 0.0028
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.5665,
+          "wavelength_nm": 271.51,
+          "oscillator_strength": 0.0264
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6304,
+          "wavelength_nm": 267.76,
+          "oscillator_strength": 0.1315
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.7645,
+          "wavelength_nm": 260.22,
+          "oscillator_strength": 0.0156
+        }
+      ],
+      "scf_done_count": 1,
+      "training_eligible": false
+    }
+  ],
+  "note": "Completed logs only. Root order is not state tracking. Angles of the near-zero points remain the actual constrained angles.",
+  "training_eligible": false
+}

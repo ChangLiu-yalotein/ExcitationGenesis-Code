@@ -1,0 +1,11 @@
+test_conflict (__main__.Test.test_conflict) ... ok
+test_graph (__main__.Test.test_graph) ... ok
+test_incomplete_scope (__main__.Test.test_incomplete_scope) ... ok
+test_real_archives (__main__.Test.test_real_archives) ... ok
+test_stereo_unresolved (__main__.Test.test_stereo_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.337s
+
+OK
+REAL DATA REPLAY: {"history_status": {"RECORDED_GRAPH_CONSISTENT": 1, "STEREO_VARIANTS_OR_UNSPECIFIED": 1, "MISSING_GRAPH": 1}, "valid_candidate_rows": 288, "unique_candidate_products": 288, "edit_groups": 288, "multi_partner_groups": 0, "before_status": {"NO_MATCH_IN_PARTIAL_INDEX": 287, "RECORDED_EXACT_GRAPH_MATCH": 1}, "after_status": {"NO_MATCH_IN_PARTIAL_INDEX": 288}}

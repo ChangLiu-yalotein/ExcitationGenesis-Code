@@ -1,0 +1,8 @@
+
+当前目录: /HPC_molecule_backup/ExcitationGenesis/features_v068
+----
+  #   文件大小         修改日期               文件(目录)         
+  0      60.00KB  2026-12-14 00:49:20  eg_features_v068.tar      
+  1         153B  2026-12-14 00:49:21  features_v068.sha256      
+     总: 60.15KB                       文件总数: 2, 目录总数: 0  
+----
