@@ -7,6 +7,8 @@
     "tail_dft_tddft": "43520530",
     "fixed_core_dft_tddft": "43520531",
     "history_overlap": "43520532",
-    "feature_upload": "43520533"
-  }
+    "feature_upload": "43520533",
+    "torsion80_pm6": "43520544"
+  },
+  "torsion80": "80 intact inputs submitted; 0 and 90 degree points were not repeated"
 }
