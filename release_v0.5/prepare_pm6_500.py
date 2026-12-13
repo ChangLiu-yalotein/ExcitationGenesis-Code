@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, "/home/h3/yali862c/ExcitationGenesis/release_v0.3")
@@ -45,13 +45,24 @@ def main():
     if len(chosen) < 100:
         raise SystemExit(f"only found {len(chosen)} new molecules")
     lines = []
-    failures = 0
+    failures = []
     for row in chosen:
         mol_id = f"EGV05_{len(lines)+1:04d}"
         try:
             mol, records, method = identify_and_embed(row["mapped_product"])
-        except Exception:
-            failures += 1
+        except Exception as err:
+            failures.append({
+                "candidate_id": row.get("id"),
+                "op": row.get("op"),
+                "parent": row.get("parent"),
+                "fixed": row.get("fixed"),
+                "after": row.get("after"),
+                "mapped_product": row.get("mapped_product"),
+                "heavy_atoms": row.get("heavy_atoms"),
+                "stage": "identify_and_embed",
+                "exception": type(err).__name__,
+                "reason": str(err),
+            })
             continue
         folder = OUT / mol_id
         folder.mkdir(parents=True, exist_ok=True)
@@ -87,7 +98,13 @@ def main():
     counts = defaultdict(int)
     for mol_id in lines:
         counts[json.loads((OUT / mol_id / "atom_identity.json").read_text())["op"]] += 1
-    summary = {"prepared": len(lines), "embed_failures": failures, "by_op": dict(counts)}
+    (OUT / "embed_failures.jsonl").write_text("".join(json.dumps(row) + "\n" for row in failures))
+    summary = {
+        "prepared": len(lines),
+        "embed_failures": len(failures),
+        "failure_reasons": dict(Counter(row["reason"] for row in failures)),
+        "by_op": dict(counts),
+    }
     (OUT / "selection.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps(summary))
 

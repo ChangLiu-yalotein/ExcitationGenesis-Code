@@ -22,3 +22,14 @@ The script only reads existing JSON and mol blocks. It does not submit Gaussian.
 ## Storage
 
 See `CLAUDE.md`. HOME is the working copy for code and small tables. The workspace is for large quantum files. GitHub is the private code remote. Baidu, when an authorized uploader already exists, is for large archives after a checksum check.
+
+
+## Production
+
+PM6, DFT, and TDDFT for a protocol that has already passed QA are submitted as Slurm arrays. Test batches use one concurrent slot per task. Formal production uses at most 1000 concurrent ExcitationGenesis tasks in total:
+
+```bash
+#SBATCH --array=1-10000%1000
+```
+
+If the cluster rejects an array of that length, split it and keep the sum of the running production tasks at or below 1000. See `AGENTS.md` for the standing schedule, deduplication labels, and storage split. Large quantum files stay on `/data/horse/ws/yali862c-eg_phase2_20261212`.

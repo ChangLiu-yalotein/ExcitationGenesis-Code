@@ -12,6 +12,7 @@ from rdkit import Chem
 ROOT = Path("/home/h3/yali862c/ExcitationGenesis/release_v0.1.0")
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, "/home/h3/yali862c/ExcitationGenesis/release_v0.3")
+sys.path.insert(0, "/home/h3/yali862c/ExcitationGenesis/release_v0.4")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from eg.chem import dump, key, load_parents, mapped, sm, uid  # noqa: E402

@@ -5,7 +5,8 @@ These rules apply to every later phase.
 ## Where files go
 
 - HOME `/home/h3/yali862c/ExcitationGenesis` holds source code, Slurm scripts, configuration, SMILES, small CSV/JSON/Parquet tables, audit reports, and the Git repository.
-- The horse workspace `/data/horse/ws/yali862c-yali862c_density_phase1_20261108/ExcitationGenesis` holds Gaussian scratch, CHK, FCHK, wavefunctions, cubes, large feature matrices, and run caches.
+- The phase 1 horse workspace `/data/horse/ws/yali862c-yali862c_density_phase1_20261108/ExcitationGenesis` holds the earlier audit artifacts.
+- The current production workspace `/data/horse/ws/yali862c-eg_phase2_20261212` holds new Gaussian scratch, CHK, FCHK, wavefunctions, cubes, large candidate databases, and run caches.
 - Do not write those large artifacts into HOME.
 - Historical ExcitationNexus files are read-only. Do not delete or overwrite them.
 - Paths live in `config/paths.json`. Do not hard-code a second copy of a workspace path inside a new script when that file already has the path.
@@ -20,9 +21,18 @@ These rules apply to every later phase.
 
 ## Science boundary
 
-- No new Gaussian job until a later instruction says otherwise.
+- Do not cancel running jobs. A validated PM6, DFT, or TDDFT protocol may be submitted under the concurrency rules in `AGENTS.md`. A new method, element range, or conformer protocol still needs its own small pilot.
 - Do not cancel or edit running historical jobs.
 - Do not treat the 1,141,069,850 ID-level 2x2 cycles as rows to materialize.
 - Missing values stay missing. Do not fill them with zero.
 - Lowest-root differences and same-state differences are separate tables.
 - ExcitationNexus V5.3.1 is not a required model for this project.
+
+
+## Production schedule
+
+Test concurrency equals the number of test tasks: 5, 10, 50, or 500. Formal production of 10000, 100000, or 1000000 tasks uses one shared cap of 1000 concurrent ExcitationGenesis production tasks. Arrays that would exceed the cluster array length are split, and the splits share that cap. Slurm and the project quota can run fewer than the cap. They are not a reason to add a second manual cap such as `%4` or `%6` on a protocol that has already passed QA.
+
+`43509015` and `43509099` stay as submitted. The V0.5 enumeration failure `43509017` was `ModuleNotFoundError: grammar_v04` because `enumerate_v05.py` did not put `release_v0.4` on `sys.path`.
+
+Before a production batch of tens or hundreds of thousands of new molecules, match full molecular graphs against the verified historical assembly index. `NEW_RELATIVE_TO_GENESIS` only means the SMILES was absent from the 204-structure Genesis exclusion list. `UNKNOWN_ARCHIVE_OVERLAP` stays unknown.
