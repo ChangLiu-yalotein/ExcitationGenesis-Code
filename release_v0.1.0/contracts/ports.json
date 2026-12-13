@@ -1,0 +1,7 @@
+{
+  "assembly":{"marker":"[A]","maps":"parent index + 1, add 10000 on A after join","allowed":"D x A, single bond; consume one H per endpoint in generation cohort","mutation":"move only, equivalent sites rejected"},
+  "edit":{"marker":"[*:9000]","allowed":"one per piece; symmetric integer is local to cut; never join to assembly","restore_exact":"same cut, reciprocal atom and partner maps","same_side_r2_arC":"same D/A side and CReM radius-2 core context, ar_C_0 to ar_C_0, no hold"},
+  "isolation":"source atom map 1..1999; transplanted branch +2000; new atoms 5000..5005; assembly A +10000",
+  "evidence":["GRAPH_ONLY","TEMPLATE_SUPPORTED","ROUTE_VERIFIED"],
+  "promotion":"No automatic promotion. TEMPLATE_SUPPORTED requires reactants, reaction definition and mapped forward product equivalence. ROUTE_VERIFIED additionally requires a reviewed full route and experimental evidence."
+}

@@ -1,0 +1,20 @@
+{
+  "version": "V5.3.1 Quantum Integration",
+  "production_approved": false,
+  "tests_cpu": 86,
+  "v3_library_audit": "1276_PARENTS_MATCH_OFFICIAL_PARSER",
+  "pm6_edge_exchange": "CPU_VERIFIED_THREE_RAW_ARCHIVES_AND_PREDICTION_REGRESSIONS",
+  "quantum_controls": "CPU_TESTED_FOR_PM6_BRANCHES",
+  "quantum_feedback_depth": "EARLY_LATE_ITERATIVE_TWO_MOLECULES_CPU_REPLAY",
+  "quantum_cascade_outputs": "PACKED_TWO_MOLECULES_CPU_REPLAY",
+  "joint_quantum_with_qk": "SERIAL_CPU_REPLAY_Q_GRID_ONE_QUALIFIED_MOLECULE",
+  "cross_molecule_cka": "NOT_OBSERVED_IN_TWO_MOLECULE_CASCADE",
+  "certified_da_dipole_losses": "NOT_OBSERVED_IN_REPLAY",
+  "complete_omega_joint_field_projection": "PARTIAL",
+  "packed_all_modal_ddp": "NOT_IMPLEMENTED",
+  "dft_p_s_full_mo_and_signed_full_xy": "ABSENT_IN_INSPECTED_ARCHIVES",
+  "v31_full_frozen_routes": "MISSING_IN_AVAILABLE_METADATA",
+  "formal_p51_v31_full_harvest": "NOT_RUN_LOCAL_DISKS_UNMOUNTED",
+  "sjtu_cuda_nccl": "NOT_RUN",
+  "independent_double_family_ood": "NOT_RUN"
+}

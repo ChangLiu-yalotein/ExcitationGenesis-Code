@@ -1,0 +1,11 @@
+{
+  "version":"0.1.0",
+  "scope":"one edit to one side, fixed counterparty, closed-shell neutral subset",
+  "add":"aromatic CH excluding assembly -> aryl F",
+  "delete":"aryl F/Cl/Br off anchor -> aromatic CH",
+  "replace":"aryl F -> Cl, aryl Cl/Br -> F",
+  "swap":"exchange a pendant aromatic module via same_side_r2_arC (one bond only)",
+  "move":"relocate assembly marker between aromatic CH sites, keep graph",
+  "bridge":"insert para-phenylene into a non-ring conjugated aryl-aryl single bond away from anchor",
+  "veto":["assembly cut","ring bond","non-single","stereo adjacent","listed functional motif internal","protected aliphatic tail","audit hold for generation"]
+}

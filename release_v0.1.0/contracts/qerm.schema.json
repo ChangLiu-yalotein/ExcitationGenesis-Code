@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "common_core": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "delta": {
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "E1_eV": {
+          "type": "number"
+        },
+        "HOMO_eV": {
+          "type": "number"
+        },
+        "J_eh_eV": {
+          "type": "number"
+        },
+        "LUMO_eV": {
+          "type": "number"
+        },
+        "sum_f123": {
+          "type": "number"
+        }
+      },
+      "type": "object"
+    },
+    "edit_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "left": {
+      "additionalProperties": false,
+      "properties": {
+        "alignment": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "fidelity": {
+          "enum": [
+            "DFT",
+            "PM6",
+            "TDDFT"
+          ]
+        },
+        "product_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "type": "string"
+        },
+        "product_smiles": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "protocol": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "train",
+            "valid",
+            "test"
+          ]
+        },
+        "state": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "const": "VERIFIED"
+        },
+        "values": {
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "E1_eV": {
+              "type": "number"
+            },
+            "HOMO_eV": {
+              "type": "number"
+            },
+            "J_eh_eV": {
+              "type": "number"
+            },
+            "LUMO_eV": {
+              "type": "number"
+            },
+            "sum_f123": {
+              "type": "number"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "product_smiles",
+        "product_id",
+        "fidelity",
+        "protocol",
+        "state",
+        "source_sha256",
+        "split",
+        "values",
+        "alignment",
+        "status"
+      ],
+      "type": "object"
+    },
+    "partner_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "right": {
+      "additionalProperties": false,
+      "properties": {
+        "alignment": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "fidelity": {
+          "enum": [
+            "DFT",
+            "PM6",
+            "TDDFT"
+          ]
+        },
+        "product_id": {
+          "pattern": "^[a-f0-9]{24}$",
+          "type": "string"
+        },
+        "product_smiles": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "protocol": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "source_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "split": {
+          "enum": [
+            "train",
+            "valid",
+            "test"
+          ]
+        },
+        "state": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "status": {
+          "const": "VERIFIED"
+        },
+        "values": {
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "E1_eV": {
+              "type": "number"
+            },
+            "HOMO_eV": {
+              "type": "number"
+            },
+            "J_eh_eV": {
+              "type": "number"
+            },
+            "LUMO_eV": {
+              "type": "number"
+            },
+            "sum_f123": {
+              "type": "number"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "required": [
+        "product_smiles",
+        "product_id",
+        "fidelity",
+        "protocol",
+        "state",
+        "source_sha256",
+        "split",
+        "values",
+        "alignment",
+        "status"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "left",
+    "right",
+    "delta",
+    "edit_id",
+    "partner_id",
+    "common_core"
+  ],
+  "type": "object"
+}

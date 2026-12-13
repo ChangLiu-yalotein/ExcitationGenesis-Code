@@ -1,0 +1,57 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "added": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "after_cut": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "before_cut": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "common_core": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "delta": {
+      "type": "null"
+    },
+    "id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "partner": {
+      "type": "null"
+    },
+    "removed": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "side": {
+      "enum": [
+        "D",
+        "A"
+      ]
+    },
+    "status": {
+      "const": "STRUCTURE_ONLY"
+    }
+  },
+  "required": [
+    "id",
+    "side",
+    "before_cut",
+    "after_cut",
+    "common_core",
+    "removed",
+    "added",
+    "partner",
+    "delta",
+    "status"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,112 @@
+{
+  "A": {
+    "anchored": 744,
+    "charge_separated": 5,
+    "flags": {
+      "extended_elements": 27,
+      "formal_charge_sites": 11,
+      "net_charge": 6,
+      "no_anchor_H": 2
+    },
+    "graphs": 645,
+    "hold": 33,
+    "n": 760
+  },
+  "D": {
+    "anchored": 510,
+    "charge_separated": 0,
+    "flags": {
+      "extended_elements": 10,
+      "metal_flag": 1,
+      "no_anchor_H": 3,
+      "rdkit_radical_flag": 3
+    },
+    "graphs": 427,
+    "hold": 14,
+    "n": 516
+  },
+  "alignment": {
+    "ambiguous": 72,
+    "unique": 84
+  },
+  "anchored_cartesian_upper_bound": 379440,
+  "candidate_audit": {
+    "A_add": 24,
+    "A_bridge": 24,
+    "A_delete": 24,
+    "A_move": 24,
+    "A_replace": 24,
+    "A_swap": 24,
+    "D_add": 24,
+    "D_bridge": 24,
+    "D_delete": 24,
+    "D_move": 24,
+    "D_replace": 24,
+    "D_swap": 24,
+    "known_anchored_side": 19,
+    "rejected": 464,
+    "total": 288
+  },
+  "cut_veto_counts": {
+    "anchor": 47,
+    "motif": 3816,
+    "no_rule": 771,
+    "nonsingle": 4203,
+    "stereo": 133,
+    "tail": 22690
+  },
+  "inventory": {
+    "CORE_COMPLETE": 100332,
+    "P5.1": 24400,
+    "PARTIAL": 2060,
+    "V31": 77992,
+    "strict_certified": 0,
+    "unique_ids": 102392
+  },
+  "methods": {
+    "BRICS": {
+      "branch_types": 885,
+      "cuts": 3038,
+      "parents": 902
+    },
+    "CReM": {
+      "branch_types": 127,
+      "cuts": 3674,
+      "parents": 1003
+    },
+    "MMP": {
+      "branch_types": 127,
+      "cuts": 3674,
+      "parents": 1003
+    },
+    "PI": {
+      "branch_types": 776,
+      "cuts": 1999,
+      "parents": 713
+    },
+    "RECAP": {
+      "branch_types": 872,
+      "cuts": 3133,
+      "parents": 904
+    }
+  },
+  "mmp_unique": 156,
+  "mutable_contexts": 42,
+  "pairs_by_side": {
+    "A": 64,
+    "D": 92
+  },
+  "pilot_n": 12,
+  "registry": {
+    "cut_pass": 5650,
+    "distinct_keys": 5254,
+    "records": 11452,
+    "roles": {
+      "anchor_core": 5650,
+      "branch": 5650,
+      "whole": 152
+    },
+    "uncut_pass": 152
+  },
+  "whole": 152
+}

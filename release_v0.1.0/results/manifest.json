@@ -1,0 +1,26 @@
+{
+  "frozen": "6dcf20fa388e6ad6400a09fda55f83da0a2b2ee34488606ccf23fd0b2c7b061f",
+  "hashes": {
+    "alignment.jsonl": "63a3d2c97ade1c3b4c3a5f761a3d9237a0b8b83b997465007aa7719ff559c944",
+    "candidates.jsonl": "28fdfd0320f31540a88b6b06ebe64804343d6485203644b8be3ab2f4e214fd4f",
+    "crem.jsonl": "76bd58aa6d3604834e216b4ef9d03e28b0ffe54258ee8d307f4424ee4be3c95b",
+    "cut_decisions.jsonl": "9bf24a20829f3c4e4b0dc1b96289deea3218e911f6567867607505fa1d46247f",
+    "fragments.jsonl": "27d06e094f2ed542b22b186cca09935a9522f646a2e6a907de9e85ae5ec24ebf",
+    "mmp.jsonl": "7609c38a3c1946b80a924a913563a857bff9a59c9fcc7c4f0f314a0f4740fee2",
+    "parents.jsonl": "0f868a002251341fffb0849e8ccee012c3f53d03d4da529a2baaacad8cddbbac",
+    "pilot12.csv": "f6d941e48e01e998cd81050dd7d7e4e6e7f7b9ad52cbdfba9a6af2e0f49fa28d",
+    "rejections.jsonl": "c32ce78070fa8483e095fafeb209892425011ef4022b6a2247d987f8908a6311",
+    "roundtrip.jsonl": "06b16d42a6c9941da69619d570fe3be1d8350afa2c51cb023593809ef2d1bea3",
+    "summary.json": "20a4541266c039283391974f5e5822b4731ce47915f5ea91dc6155f2fcc86cd1",
+    "test_only.json": "da69abef16acbeb3ab14122ddacc8fdd75117e6cc48635dbee113a385c0a523b"
+  },
+  "packages": {
+    "crem": "0.3.2",
+    "numpy": "2.3.5",
+    "rdkit": "2026.9.3"
+  },
+  "python": "3.12.16",
+  "seed": 531,
+  "test_oracle": "SHA256 prefix, no properties",
+  "version": "0.1.0"
+}

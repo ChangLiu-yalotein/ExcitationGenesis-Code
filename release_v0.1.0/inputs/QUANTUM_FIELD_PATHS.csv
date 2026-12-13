@@ -1,0 +1,18 @@
+field,source,evidence,input_policy,supervision,execution
+PM6 shell population and block norm,pm6_matrices.npz,verified fixture,Tier D if certified,qualified label and cascade,packed and serial
+PM6 occupied–virtual coupling,pm6_matrices.npz,verified fixture,Tier D if certified,qualified label and cascade,packed and serial
+PM6 p-shell tensor,pm6_matrices.npz and PM6 coordinates,verified fixture,Tier D if certified,qualified label and cascade,packed and serial
+DFT frontier spectrum,dft_orbital.npz,verified fixture,training only,qualified spectrum loss,packed and serial
+DFT full density/overlap/operators,Historical Gaussian archives,missing in inspected samples,training only,unavailable,blocked
+PM6 to DFT geometry,geometry_multifidelity.npz,fixture; D/A torsion masked when uncertified,training only,bond/internal probes,packed and serial
+Frontier atom local K4,frontier_orbitals.npz,verified fixture,training only,qualified local loss,packed and serial
+Printed X/Y,printed_xy.npz,fixture magnitude/fingerprint only,training only,same-source gate for denominated energy bins,wave head serial
+Full signed X/Y,Historical Gaussian archives,missing in inspected samples,training only,unavailable,blocked
+K0/K2/K3/K4,K-series carriers,verified terms,training only,K loss and eligible Q projection,packed and serial for supported K
+Six Q fields,Gaussian CUBE,one grid-eligible fixture,training only,channel loss and eligible Q/K consistency,serial
+Directed Omega,Full-X/Y-derived NPZ,verified terms,training only,pair supervision,full serial
+NTO,Full-X/Y-derived NPZ,weights/populations verified; source orbitals missing,training only,population and block losses,block serial
+Dipole,same-geometry same-state receipt,not active in V5.3.1 replay,training only,eligible vector loss,needs real receipt
+D/A,frozen certified fragment map,not active in V5.3.1 replay,only if legal and available tier-wise,qualified D/A supervision,needs real receipt
+J_eh,Multiwfn archive,verified fixture,prediction,"direct target, separated from Q/Jjoint",packed and serial
+Cross-molecule Linear CKA,matched teacher and student representation,not active at n=2,training only,n>=3 qualified observations,packed without DDP

@@ -1,0 +1,8 @@
+rdkit==2026.9.3
+numpy==2.3.5
+crem==0.3.2
+joblib==1.5.3
+tqdm==4.70.1
+pillow==13.0.0
+setuptools-scm==10.3.4
+jsonschema==4.26.0
