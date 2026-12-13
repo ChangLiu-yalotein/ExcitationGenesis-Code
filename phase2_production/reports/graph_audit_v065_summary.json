@@ -1,0 +1,8 @@
+{
+  "reconstructed": 52097,
+  "jsonl_lines": 52097,
+  "unique_products": 52097,
+  "failures": 0,
+  "training_eligible": false,
+  "note": "Graph reconstruction only. Not Gaussian identity, historical deduplication, or training certification."
+}

@@ -37,12 +37,18 @@ def sha256(path):
 
 
 def sections(path):
-    names = []
+    """Read real FCHK headers. A scalar field has no N= and must not be missed."""
+    found = []
     with Path(path).open("r", errors="replace") as handle:
         for line in handle:
-            if " N=" in line or " I=" in line:
-                names.append(line.split("  ")[0].rstrip())
-    return names
+            if len(line) < 44 or line[43] not in "IRCL":
+                continue
+            name = line[:43].strip()
+            count = None
+            if "N=" in line[44:]:
+                count = int(line[44:].split("N=", 1)[1].split()[0])
+            found.append((name, count))
+    return found
 
 
 def main():
@@ -57,7 +63,14 @@ def main():
     if [int(match.group(1)) for match in headers] != [1, 2, 3, 4, 5]:
         raise SystemExit("S1-S5 headers are missing or not a single contiguous set")
     arrays = read_fchk_arrays(td_fchk, KEYS)
-    present = sections(td_fchk)
+    present_rows = sections(td_fchk)
+    present = {name for name, _count in present_rows}
+    counts = {name: count for name, count in present_rows if count is not None}
+    n_basis = int(arrays["Number of basis functions"])
+    n_occupied = int(arrays["Number of alpha electrons"])
+    for name, expected in (("Alpha Orbital Energies", n_basis), ("Alpha MO coefficients", n_basis * n_basis)):
+        if counts.get(name) != expected:
+            raise SystemExit(f"{name} count {counts.get(name)} != {expected}")
     n_basis = int(arrays["Number of basis functions"])
     n_occupied = int(arrays["Number of alpha electrons"])
     states = []
