@@ -1,0 +1,68 @@
+{
+  "edit_definition": "Single terminal F or OMe removed from a mapped aromatic site. Cl, CN, chain, bridge, and scaffold edits are not certified here.",
+  "n_donor_same_site_pairs": 3,
+  "n_acceptor_same_site_pairs": 1,
+  "n_tier_a_slots": 808,
+  "n_tier_c_quartets": 2,
+  "edits": [
+    {
+      "tier": "B",
+      "edit": "D191:OMe->D330:F",
+      "n_shared_acceptors_with_s1": 332,
+      "response_ev": {
+        "n": 332,
+        "mean_ev": 0.07459457831325302,
+        "stdev_ev": 0.09993661199174424,
+        "min_ev": -0.5552999999999999,
+        "max_ev": 0.4520999999999997,
+        "n_negative": 47,
+        "n_positive": 285,
+        "n_zero": 0
+      },
+      "n_tier_c_quartets_with_same_site_acceptor_edit": 1,
+      "dependence": "Responses share the two donor endpoints and are not independent experiments."
+    },
+    {
+      "tier": "B",
+      "edit": "D213:F->D285:OMe",
+      "n_shared_acceptors_with_s1": 140,
+      "response_ev": {
+        "n": 140,
+        "mean_ev": -0.034836428571428546,
+        "stdev_ev": 0.07136211601074208,
+        "min_ev": -0.19340000000000002,
+        "max_ev": 0.528,
+        "n_negative": 122,
+        "n_positive": 18,
+        "n_zero": 0
+      },
+      "n_tier_c_quartets_with_same_site_acceptor_edit": 0,
+      "dependence": "Responses share the two donor endpoints and are not independent experiments."
+    },
+    {
+      "tier": "B",
+      "edit": "D218:OMe->D348:F",
+      "n_shared_acceptors_with_s1": 336,
+      "response_ev": {
+        "n": 336,
+        "mean_ev": 0.08841279761904759,
+        "stdev_ev": 0.11060628392887213,
+        "min_ev": -0.5658999999999998,
+        "max_ev": 0.4129999999999998,
+        "n_negative": 50,
+        "n_positive": 286,
+        "n_zero": 0
+      },
+      "n_tier_c_quartets_with_same_site_acceptor_edit": 1,
+      "dependence": "Responses share the two donor endpoints and are not independent experiments."
+    }
+  ],
+  "root_coverage_rows": {
+    "1": 76992,
+    "2": 76992,
+    "3": 76992,
+    "4": 76992,
+    "5": 76992
+  },
+  "output": "/data/horse/ws/yali862c-eg_phase2_20261212/atlas/tier_a_s1_responses.jsonl"
+}
