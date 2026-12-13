@@ -1,0 +1,57 @@
+{
+  "schema": "excitationgenesis-scalars-v1",
+  "molecule_id": "EGV05_0001",
+  "chemical_identity": {
+    "enumeration_id": "73c9807612059122f5c5aff2",
+    "op": "add",
+    "parent": "D:1",
+    "fixed": "D:8",
+    "before": "Brc1ccc2c(c1)Oc1cc(Br)ccc1N2c1cccs1",
+    "after": "Fc1cc2c(cc1Br)Oc1cc(Br)ccc1N2c1cccs1",
+    "archive_overlap": "UNKNOWN"
+  },
+  "pm6": {
+    "present": true,
+    "normal_termination": true,
+    "stationary_point": true,
+    "energy_hartree": 0.0301163913256,
+    "method": "RPM6",
+    "homo_hartree": -0.30931,
+    "lumo_hartree": -0.03698,
+    "homo_lumo_gap_hartree": 0.27232999999999996
+  },
+  "dft": {
+    "present": false,
+    "normal_termination": false,
+    "stationary_point": false,
+    "energy_hartree": null,
+    "method": null,
+    "homo_hartree": null,
+    "lumo_hartree": null,
+    "homo_lumo_gap_hartree": null
+  },
+  "tddft": {
+    "present": false,
+    "normal_termination": false,
+    "states_1_to_5_complete": false,
+    "states": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null
+    },
+    "same_state_assignment": false
+  },
+  "not_extracted": [
+    "NTO",
+    "hole_electron_density",
+    "cubes",
+    "transition_density",
+    "full_xy",
+    "atomic_populations",
+    "MO_coefficients"
+  ],
+  "raw_files_archived_to_baidu": false,
+  "passed": true
+}

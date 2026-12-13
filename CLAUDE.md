@@ -36,3 +36,13 @@ Test concurrency equals the number of test tasks: 5, 10, 50, or 500. Formal prod
 `43509015` and `43509099` stay as submitted. The V0.5 enumeration failure `43509017` was `ModuleNotFoundError: grammar_v04` because `enumerate_v05.py` did not put `release_v0.4` on `sys.path`.
 
 Before a production batch of tens or hundreds of thousands of new molecules, match full molecular graphs against the verified historical assembly index. `NEW_RELATIVE_TO_GENESIS` only means the SMILES was absent from the 204-structure Genesis exclusion list. `UNKNOWN_ARCHIVE_OVERLAP` stays unknown.
+
+## Selected-feature archive policy
+
+This section overrides every earlier instruction to upload raw Gaussian assets.
+
+- CHK, FCHK, WFN, WFX, RWF, LOG, and GJF stay on `/data/horse/ws/yali862c-eg_phase2_20261212`. They are not a Baidu payload.
+- Baidu receives only checked derived records: JSON now, and later NPZ, Parquet, or cubes that pass their own QA.
+- The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
+- A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
+- Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.

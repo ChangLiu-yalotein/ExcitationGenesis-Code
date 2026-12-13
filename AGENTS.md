@@ -39,3 +39,13 @@ For every new conformer and electronic state, keep the SMILES, donor/acceptor or
 - Phase 2 workspace `/data/horse/ws/yali862c-eg_phase2_20261212`: CHK, FCHK, cubes, large databases, Gaussian logs, scratch.
 - Commit and push code and light reports to `ChangLiu-yalotein/ExcitationGenesis-Code` on `main`. Do not `git add -A` and do not force-push.
 - Large batches go to Baidu only through an already authorized uploader, with a manifest and SHA256. Do not delete workspace files before the remote check succeeds. If Baidu is not logged in, say so and keep the files on the workspace.
+
+## Selected-feature archive policy
+
+This section overrides every earlier instruction to upload raw Gaussian assets.
+
+- CHK, FCHK, WFN, WFX, RWF, LOG, and GJF stay on `/data/horse/ws/yali862c-eg_phase2_20261212`. They are not a Baidu payload.
+- Baidu receives only checked derived records: JSON now, and later NPZ, Parquet, or cubes that pass their own QA.
+- The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
+- A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
+- Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.

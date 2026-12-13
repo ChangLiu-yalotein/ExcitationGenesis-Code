@@ -33,3 +33,13 @@ PM6, DFT, and TDDFT for a protocol that has already passed QA are submitted as S
 ```
 
 If the cluster rejects an array of that length, split it and keep the sum of the running production tasks at or below 1000. See `AGENTS.md` for the standing schedule, deduplication labels, and storage split. Large quantum files stay on `/data/horse/ws/yali862c-eg_phase2_20261212`.
+
+## Selected-feature archive policy
+
+This section overrides every earlier instruction to upload raw Gaussian assets.
+
+- CHK, FCHK, WFN, WFX, RWF, LOG, and GJF stay on `/data/horse/ws/yali862c-eg_phase2_20261212`. They are not a Baidu payload.
+- Baidu receives only checked derived records: JSON now, and later NPZ, Parquet, or cubes that pass their own QA.
+- The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
+- A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
+- Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.

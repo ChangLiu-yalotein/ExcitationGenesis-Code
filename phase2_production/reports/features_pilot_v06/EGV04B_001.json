@@ -1,0 +1,69 @@
+{
+  "schema": "excitationgenesis-scalars-v1",
+  "molecule_id": "EGV04B_001",
+  "chemical_identity": {},
+  "pm6": {
+    "present": false,
+    "normal_termination": false,
+    "stationary_point": false,
+    "energy_hartree": null,
+    "method": null,
+    "homo_hartree": null,
+    "lumo_hartree": null,
+    "homo_lumo_gap_hartree": null
+  },
+  "dft": {
+    "present": true,
+    "normal_termination": true,
+    "stationary_point": true,
+    "energy_hartree": -1803.24232284,
+    "method": "RB3LYP",
+    "homo_hartree": -0.1961,
+    "lumo_hartree": -0.07097,
+    "homo_lumo_gap_hartree": 0.12513
+  },
+  "tddft": {
+    "present": true,
+    "normal_termination": true,
+    "states_1_to_5_complete": true,
+    "states": {
+      "1": {
+        "eV": 3.4862,
+        "nm": 355.64,
+        "oscillator_strength": 0.8695
+      },
+      "2": {
+        "eV": 4.6337,
+        "nm": 267.57,
+        "oscillator_strength": 0.0059
+      },
+      "3": {
+        "eV": 4.9684,
+        "nm": 249.54,
+        "oscillator_strength": 0.0022
+      },
+      "4": {
+        "eV": 5.0443,
+        "nm": 245.79,
+        "oscillator_strength": 0.007
+      },
+      "5": {
+        "eV": 5.1026,
+        "nm": 242.98,
+        "oscillator_strength": 0.0001
+      }
+    },
+    "same_state_assignment": false
+  },
+  "not_extracted": [
+    "NTO",
+    "hole_electron_density",
+    "cubes",
+    "transition_density",
+    "full_xy",
+    "atomic_populations",
+    "MO_coefficients"
+  ],
+  "raw_files_archived_to_baidu": false,
+  "passed": true
+}
