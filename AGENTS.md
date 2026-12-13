@@ -33,7 +33,9 @@ Do not cancel or resubmit a job that is already queued or running. As of the V0.
 
 The frozen V0.3, V0.4, and V0.5 enumerators look up `counterparts` and then invert the side again, so they assemble D–D and A–A. Leave those JSONL files unchanged as evidence. V0.1.0 and V0.2 do not have that second inversion. The corrected enumerator is `release_v0.6.2/enumerate_da.py`: `other_ids = counterparts[side]`, with an assertion that the partner side differs. Completed same-side calculations stay as a control set. They are not the covalent D–A training set, and they are not deleted.
 
-`excitationgenesis-scalars-v1` is exploratory. Job `43517078` failed on jammed Gaussian eigenvalues and must not be rerun as the formal extract. Formal rows use `excitationgenesis-scalars-v2` in `release_v0.6.2/extract_scalars_v2.py`. There is no single `passed` flag. `training_eligible` is true only for a certified D–A or A–D pair whose used channels come from one quantum tree and each pass their own check.
+`excitationgenesis-scalars-v1` is exploratory. Job `43517078` failed on jammed Gaussian eigenvalues and must not be rerun as the formal extract. `release_v0.6.2/extract_scalars_v2.py` is an audit extract only. A shared directory is not a calculation lineage, and a letter pair is not `certified_hetero`.
+
+Do not treat `same_tree` or the first letters of `parent` and `fixed` as a finished identity. V0.6.3 records `ROLE_LETTER_ONLY`, and it verifies PM6 to DFT and DFT to TDDFT by coordinates. `training_eligible` stays false while the graph and conformer binding are unchecked. V0.2 identities live in `provenance.json`, not only `atom_identity.json`.
 
 Do not cancel the running DFT task `43509015_80` (`EGV04B_004`). Do not start a new 10,000-molecule Gaussian batch until this identity gate is clean.
 
