@@ -53,7 +53,7 @@ def bonds(atoms):
 
 def dihedral(a, b, c, d) -> float:
     import numpy as np
-    b0 = np.array(b) - np.array(a)
+    b0 = np.array(a) - np.array(b)
     b1 = np.array(c) - np.array(b)
     b2 = np.array(d) - np.array(c)
     b1 = b1 / np.linalg.norm(b1)

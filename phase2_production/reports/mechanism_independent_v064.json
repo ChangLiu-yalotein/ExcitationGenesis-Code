@@ -1,0 +1,144 @@
+{
+  "schema": "eg-mechanism-audit-v1",
+  "records": [
+    {
+      "name": "dihedral_p0",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_p0/dihedral_p0.gjf",
+        "bytes": 1944,
+        "sha256": "d1894175febae1b7c91ab0af07e43238afbc713d58231a371cecdca204c5bc11",
+        "mtime_ns": 1797173461000000000
+      },
+      "output": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_p0/dihedral_p0.log",
+        "bytes": 1042549,
+        "sha256": "9f2b35c1b0b6f8edec8eb150334082d8c822e914fd1cd5c2be003e4e4b39a11a",
+        "mtime_ns": 1797173534000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 104.5233281423213,
+      "final_angle_deg": 104.52330611517912,
+      "periodic_deviation_deg": 2.2027142165370606e-05,
+      "legacy_target_deg": -75.477,
+      "legacy_to_standard_deg": -179.99967185767866,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "dihedral_p30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_p30/dihedral_p30.gjf",
+        "bytes": 1947,
+        "sha256": "155a29427226820bc3bbf1ba879ea69dd705696692925d1eea0e05f9023f0815",
+        "mtime_ns": 1797173461000000000
+      },
+      "output": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_p30/dihedral_p30.log",
+        "bytes": 599956,
+        "sha256": "edb0e5a99e8347622495af4360ca123a4d7353a97134144e6e216c0d9f65f9ce",
+        "mtime_ns": 1797173501000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 74.52332786400639,
+      "final_angle_deg": 74.52316396832741,
+      "periodic_deviation_deg": 0.00016389567898045243,
+      "legacy_target_deg": -105.477,
+      "legacy_to_standard_deg": -179.9996721359936,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "dihedral_m30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_m30/dihedral_m30.gjf",
+        "bytes": 1948,
+        "sha256": "5b36ecd6b556628198213b53ecd5d750fa8766f3d994ad064602470f16378a09",
+        "mtime_ns": 1797173461000000000
+      },
+      "output": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/dihedral_m30/dihedral_m30.log",
+        "bytes": 898362,
+        "sha256": "aecdbe3d9762c943ce8a5bf9dc01fd438df988b72798807af0c8e372e0357b48",
+        "mtime_ns": 1797173630000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 134.52332814394748,
+      "final_angle_deg": 134.52319388482258,
+      "periodic_deviation_deg": 0.00013425912490561132,
+      "legacy_target_deg": -45.477,
+      "legacy_to_standard_deg": -179.9996718560525,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "freeze_donor",
+      "kind": "freeze_donor_syntax_pilot",
+      "training_eligible": false,
+      "input": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/freeze_donor/freeze_donor.gjf",
+        "bytes": 2109,
+        "sha256": "0cb727fd27a117fa810e662606cc1f4d6a4105a658e7d37ed82a6e18ffc7f727",
+        "mtime_ns": 1797173461000000000
+      },
+      "output": {
+        "path": "/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709/freeze_donor/freeze_donor.log",
+        "bytes": 1177009,
+        "sha256": "a24e71b435aec3203b2fecd4eff848d5e78cfe0feeb219275fc72d05ca93a7e3",
+        "mtime_ns": 1797173530000000000
+      },
+      "element_order_match": true,
+      "frozen_atom_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        31,
+        32,
+        33,
+        34
+      ],
+      "max_frozen_internal_distance_change_A": 0.00013646514977105895,
+      "status": "FROZEN_SHAPE_CONSISTENT",
+      "note": "Internal distances only; not a full Cartesian constraint or common-core proof."
+    }
+  ],
+  "note": "Only audit finished files after scheduler confirms tasks stopped. Angles/shape do not certify chemical atom identities or the electronic protocol."
+}

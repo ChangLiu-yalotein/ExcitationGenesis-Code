@@ -12,13 +12,20 @@ set -euo pipefail
 module load Gaussian/16.C.01
 OUT=/data/horse/ws/yali862c-eg_phase2_20261212/mechanism_v063/D330_A709
 if [[ "${SLURM_ARRAY_TASK_ID}" == "1" ]]; then
-  rm -rf "${OUT}"
+  if [[ -e "${OUT}/manifest.json" ]]; then
+    echo "refusing to overwrite ${OUT}" >&2
+    exit 1
+  fi
   mkdir -p "${OUT}"
   /software/rapids/r23.10/Anaconda3/2023.07-2/bin/python \
     /home/h3/yali862c/ExcitationGenesis/release_v0.6.3/prepare_mechanism_pilot.py \
     "${OUT}"
 fi
-while [[ ! -f "${OUT}/manifest.json" ]]; do sleep 2; done
+for _try in $(seq 1 30); do
+  [[ -f "${OUT}/manifest.json" ]] && break
+  sleep 2
+done
+[[ -f "${OUT}/manifest.json" ]] || { echo "manifest was not written" >&2; exit 1; }
 NAME=$(/software/rapids/r23.10/Anaconda3/2023.07-2/bin/python - << PY
 import json
 from pathlib import Path
