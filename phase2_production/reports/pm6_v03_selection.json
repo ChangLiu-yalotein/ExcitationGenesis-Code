@@ -1,0 +1,14 @@
+{
+  "prepared": 100,
+  "by_op": {
+    "add": 17,
+    "bridge": 17,
+    "delete": 17,
+    "move": 17,
+    "replace": 16,
+    "swap": 16
+  },
+  "shortfall": {},
+  "excluded_existing_v02": 20,
+  "source": "/data/horse/ws/yali862c-eg_phase2_20261212/enumeration_v02/candidates.jsonl"
+}

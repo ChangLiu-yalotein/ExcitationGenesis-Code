@@ -20,3 +20,25 @@ Phase 2.2 parser `multiwfn_hole_electron_v2` rereads the existing twenty outputs
 Grid qualities 1 and 3 are a separate P2 S1 job. Context responses for the certified F/OMe edits are a separate job. Neither job expands excited-state analysis to 100 molecules.
 
 Submitted 2026-12-13: eg_context 43504588 (2 CPU, 8 GB, 1 h) and eg_grid_p2 43504589 (4 CPU, 16 GB, 3 h).
+
+## V0.3 submitted 2026-12-13
+
+V0.2 pilot QA, read from the Gaussian logs rather than from Normal termination alone:
+
+- PM6 20/20 stationary points, charge 0, multiplicity 1.
+- DFT 4/4 stationary points, B3LYP/6-31G(d). The other 16 were not calculated yet.
+- TDDFT 4/4, CAM-B3LYP, five roots each.
+- All 20 PM6 inputs were regenerated from the canonical SMILES with ETKDGv3 seed 531 and match the submitted coordinates.
+- Atom maps: 10 PROVEN_UNIQUE, 10 SYMMETRY_EQUIVALENT. None were assigned by distance. Archive overlap remains UNKNOWN.
+- The four finished high-fidelity molecules are all port migrations (move), so they do not yet form an edit-response series.
+
+S1 of the finished TDDFT molecules: EGV02_001 5.3225 eV, EGV02_002 4.2377 eV, EGV02_003 3.4480 eV, EGV02_004 3.8467 eV.
+
+Submitted jobs:
+
+- 43507608 eg_dft_td_rest, array 5-20, at most 4 at once. Each task runs its own DFT then TDDFT.
+- 43507609 eg_formchk_v02 for EGV02_001-004.
+- 43507610 eg_enum_v03, cap 50000, partner-major assembly.
+- 43507611 eg_v03_prep, which queued 43507616 eg_pm6_v03, array 1-100, at most 6 at once.
+
+V0.3 code is in release_v0.3. The frozen 0.1.0 package was not edited. Torsion, fixed-core, D213_A711, hallucination, and Baidu upload were not submitted in this round.

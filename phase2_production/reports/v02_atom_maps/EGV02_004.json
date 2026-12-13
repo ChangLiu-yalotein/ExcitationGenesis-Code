@@ -1,0 +1,209 @@
+{
+  "id": "EGV02_004",
+  "status": "PROVEN_UNIQUE",
+  "matches": 1,
+  "mapped_product": "[cH:1]1[cH:2][cH:3][s:4][c:5]1-[c:10001]1[cH:10002][cH:10003][c:10004]2[n:10005][o:10006][n:10007][c:10008]2[cH:10009]1",
+  "canonical_input": "c1csc(-c2ccc3nonc3c2)c1",
+  "gaussian_atoms": [
+    {
+      "gaussian_index": 1,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        2
+      ],
+      "unique": true,
+      "map": 2
+    },
+    {
+      "gaussian_index": 2,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        3
+      ],
+      "unique": true,
+      "map": 3
+    },
+    {
+      "gaussian_index": 3,
+      "element": "S",
+      "role": "heavy",
+      "map_choices": [
+        4
+      ],
+      "unique": true,
+      "map": 4
+    },
+    {
+      "gaussian_index": 4,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        5
+      ],
+      "unique": true,
+      "map": 5
+    },
+    {
+      "gaussian_index": 5,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10001
+      ],
+      "unique": true,
+      "map": 10001
+    },
+    {
+      "gaussian_index": 6,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10002
+      ],
+      "unique": true,
+      "map": 10002
+    },
+    {
+      "gaussian_index": 7,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10003
+      ],
+      "unique": true,
+      "map": 10003
+    },
+    {
+      "gaussian_index": 8,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10004
+      ],
+      "unique": true,
+      "map": 10004
+    },
+    {
+      "gaussian_index": 9,
+      "element": "N",
+      "role": "heavy",
+      "map_choices": [
+        10005
+      ],
+      "unique": true,
+      "map": 10005
+    },
+    {
+      "gaussian_index": 10,
+      "element": "O",
+      "role": "heavy",
+      "map_choices": [
+        10006
+      ],
+      "unique": true,
+      "map": 10006
+    },
+    {
+      "gaussian_index": 11,
+      "element": "N",
+      "role": "heavy",
+      "map_choices": [
+        10007
+      ],
+      "unique": true,
+      "map": 10007
+    },
+    {
+      "gaussian_index": 12,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10008
+      ],
+      "unique": true,
+      "map": 10008
+    },
+    {
+      "gaussian_index": 13,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        10009
+      ],
+      "unique": true,
+      "map": 10009
+    },
+    {
+      "gaussian_index": 14,
+      "element": "C",
+      "role": "heavy",
+      "map_choices": [
+        1
+      ],
+      "unique": true,
+      "map": 1
+    },
+    {
+      "gaussian_index": 15,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 1,
+      "parent_map_choices": [
+        2
+      ],
+      "unique": true
+    },
+    {
+      "gaussian_index": 16,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 2,
+      "parent_map_choices": [
+        3
+      ],
+      "unique": true
+    },
+    {
+      "gaussian_index": 17,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 6,
+      "parent_map_choices": [
+        10002
+      ],
+      "unique": true
+    },
+    {
+      "gaussian_index": 18,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 7,
+      "parent_map_choices": [
+        10003
+      ],
+      "unique": true
+    },
+    {
+      "gaussian_index": 19,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 13,
+      "parent_map_choices": [
+        10009
+      ],
+      "unique": true
+    },
+    {
+      "gaussian_index": 20,
+      "element": "H",
+      "role": "hydrogen",
+      "parent_gaussian_index": 14,
+      "parent_map_choices": [
+        1
+      ],
+      "unique": true
+    }
+  ]
+}
