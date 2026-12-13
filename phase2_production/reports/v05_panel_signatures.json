@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P01",
+    "op": "bridge",
+    "parent": "A:452",
+    "same_atom_change": true,
+    "same_edited_side": true,
+    "relation": "same_parent_edit_different_partner",
+    "label": "context_dependent_response_contrast"
+  },
+  {
+    "id": "P02",
+    "op": "replace",
+    "parent": "A:468",
+    "same_atom_change": true,
+    "same_edited_side": true,
+    "relation": "same_parent_edit_different_partner",
+    "label": "context_dependent_response_contrast"
+  }
+]

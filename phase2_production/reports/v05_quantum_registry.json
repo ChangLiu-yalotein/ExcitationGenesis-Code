@@ -1,0 +1,2158 @@
+[
+  {
+    "id": "EGV02_001",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.2424,
+      "lumo_hartree": -0.04977
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 5.3225,
+          "wavelength_nm": 232.94,
+          "oscillator": 0.3815
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.5523,
+          "wavelength_nm": 223.3,
+          "oscillator": 0.0509
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.8592,
+          "wavelength_nm": 211.61,
+          "oscillator": 0.0007
+        },
+        {
+          "root": 4,
+          "energy_eV": 6.3392,
+          "wavelength_nm": 195.58,
+          "oscillator": 0.2711
+        },
+        {
+          "root": 5,
+          "energy_eV": 6.3721,
+          "wavelength_nm": 194.57,
+          "oscillator": 0.0002
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_002",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21015,
+      "lumo_hartree": -0.06013
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.2377,
+          "wavelength_nm": 292.57,
+          "oscillator": 0.3406
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7922,
+          "wavelength_nm": 258.72,
+          "oscillator": 0.0104
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1101,
+          "wavelength_nm": 242.63,
+          "oscillator": 0.4214
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.4151,
+          "wavelength_nm": 228.96,
+          "oscillator": 0.0721
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.8981,
+          "wavelength_nm": 210.21,
+          "oscillator": 0.0
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_003",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.2194,
+      "lumo_hartree": -0.10329
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.448,
+          "wavelength_nm": 359.59,
+          "oscillator": 0.2147
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.1307,
+          "wavelength_nm": 300.15,
+          "oscillator": 0.0008
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.6088,
+          "wavelength_nm": 269.01,
+          "oscillator": 0.0644
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.7135,
+          "wavelength_nm": 263.04,
+          "oscillator": 0.3991
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.7159,
+          "wavelength_nm": 262.9,
+          "oscillator": 0.0009
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_004",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.22626,
+      "lumo_hartree": -0.09301
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.8467,
+          "wavelength_nm": 322.31,
+          "oscillator": 0.2024
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.6614,
+          "wavelength_nm": 265.98,
+          "oscillator": 0.2065
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.9387,
+          "wavelength_nm": 251.05,
+          "oscillator": 0.3206
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.1669,
+          "wavelength_nm": 239.96,
+          "oscillator": 0.0409
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.2857,
+          "wavelength_nm": 234.56,
+          "oscillator": 0.0
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_005",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21871,
+      "lumo_hartree": -0.09534
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.6012,
+          "wavelength_nm": 344.29,
+          "oscillator": 0.2081
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.0318,
+          "wavelength_nm": 307.52,
+          "oscillator": 0.0012
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.4682,
+          "wavelength_nm": 277.48,
+          "oscillator": 0.0025
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.477,
+          "wavelength_nm": 276.94,
+          "oscillator": 0.0066
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.7145,
+          "wavelength_nm": 262.98,
+          "oscillator": 0.0257
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_006",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20705,
+      "lumo_hartree": -0.08583
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.4356,
+          "wavelength_nm": 360.88,
+          "oscillator": 0.7472
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7819,
+          "wavelength_nm": 259.28,
+          "oscillator": 0.0013
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.8929,
+          "wavelength_nm": 253.39,
+          "oscillator": 0.0003
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.0723,
+          "wavelength_nm": 244.43,
+          "oscillator": 0.0555
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.1242,
+          "wavelength_nm": 241.96,
+          "oscillator": 0.0265
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_007",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21,
+      "lumo_hartree": -0.08134
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.6353,
+          "wavelength_nm": 341.06,
+          "oscillator": 0.2145
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.8074,
+          "wavelength_nm": 325.64,
+          "oscillator": 0.0097
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.4395,
+          "wavelength_nm": 279.28,
+          "oscillator": 0.0305
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.8682,
+          "wavelength_nm": 254.68,
+          "oscillator": 0.182
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.9222,
+          "wavelength_nm": 251.89,
+          "oscillator": 0.1322
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_008",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20475,
+      "lumo_hartree": -0.04501
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.4088,
+          "wavelength_nm": 281.22,
+          "oscillator": 0.9184
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.9533,
+          "wavelength_nm": 250.31,
+          "oscillator": 0.0006
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.2655,
+          "wavelength_nm": 235.47,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.535,
+          "wavelength_nm": 224.0,
+          "oscillator": 0.0703
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.5987,
+          "wavelength_nm": 221.45,
+          "oscillator": 0.0263
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_009",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20973,
+      "lumo_hartree": -0.02756
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.9637,
+          "wavelength_nm": 249.78,
+          "oscillator": 0.0343
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.1158,
+          "wavelength_nm": 242.35,
+          "oscillator": 0.194
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.2172,
+          "wavelength_nm": 237.65,
+          "oscillator": 0.3188
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.2755,
+          "wavelength_nm": 235.02,
+          "oscillator": 0.0018
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.9995,
+          "wavelength_nm": 206.66,
+          "oscillator": 0.0102
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_010",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20758,
+      "lumo_hartree": -0.03524
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.5377,
+          "wavelength_nm": 273.23,
+          "oscillator": 0.1336
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7175,
+          "wavelength_nm": 262.82,
+          "oscillator": 0.0346
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.0235,
+          "wavelength_nm": 246.81,
+          "oscillator": 0.0871
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.4045,
+          "wavelength_nm": 229.41,
+          "oscillator": 0.1674
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.625,
+          "wavelength_nm": 220.42,
+          "oscillator": 0.0059
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_011",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21716,
+      "lumo_hartree": -0.07362
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.9816,
+          "wavelength_nm": 311.39,
+          "oscillator": 0.6561
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.9765,
+          "wavelength_nm": 249.14,
+          "oscillator": 0.021
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1478,
+          "wavelength_nm": 240.85,
+          "oscillator": 0.0443
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.3053,
+          "wavelength_nm": 233.7,
+          "oscillator": 0.0793
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.5192,
+          "wavelength_nm": 224.64,
+          "oscillator": 0.083
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_012",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21376,
+      "lumo_hartree": -0.02471
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 5.0352,
+          "wavelength_nm": 246.24,
+          "oscillator": 0.0171
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.126,
+          "wavelength_nm": 241.88,
+          "oscillator": 0.2601
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.252,
+          "wavelength_nm": 236.07,
+          "oscillator": 0.0058
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.3278,
+          "wavelength_nm": 232.71,
+          "oscillator": 0.2768
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.7263,
+          "wavelength_nm": 216.52,
+          "oscillator": 0.0003
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_013",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21558,
+      "lumo_hartree": -0.02878
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.9542,
+          "wavelength_nm": 250.26,
+          "oscillator": 0.0197
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.1277,
+          "wavelength_nm": 241.79,
+          "oscillator": 0.2151
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1848,
+          "wavelength_nm": 239.13,
+          "oscillator": 0.0977
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.3388,
+          "wavelength_nm": 232.23,
+          "oscillator": 0.2612
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.737,
+          "wavelength_nm": 216.11,
+          "oscillator": 0.0003
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_014",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20381,
+      "lumo_hartree": -0.06067
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.1295,
+          "wavelength_nm": 300.24,
+          "oscillator": 1.5151
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.538,
+          "wavelength_nm": 273.21,
+          "oscillator": 0.0016
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.5704,
+          "wavelength_nm": 271.27,
+          "oscillator": 0.0054
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.8382,
+          "wavelength_nm": 256.26,
+          "oscillator": 0.0112
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.899,
+          "wavelength_nm": 253.08,
+          "oscillator": 0.0245
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_015",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.19281,
+      "lumo_hartree": -0.08217
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.4299,
+          "wavelength_nm": 361.48,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.0759,
+          "wavelength_nm": 304.19,
+          "oscillator": 0.6283
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.098,
+          "wavelength_nm": 302.55,
+          "oscillator": 0.0437
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.5526,
+          "wavelength_nm": 272.34,
+          "oscillator": 0.1549
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.6669,
+          "wavelength_nm": 265.67,
+          "oscillator": 0.0098
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_016",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.17481,
+      "lumo_hartree": -0.1174
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 1.9248,
+          "wavelength_nm": 644.15,
+          "oscillator": 0.0
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.4787,
+          "wavelength_nm": 356.41,
+          "oscillator": 0.0041
+        },
+        {
+          "root": 3,
+          "energy_eV": 3.4823,
+          "wavelength_nm": 356.04,
+          "oscillator": 0.0
+        },
+        {
+          "root": 4,
+          "energy_eV": 3.7653,
+          "wavelength_nm": 329.28,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 5,
+          "energy_eV": 3.855,
+          "wavelength_nm": 321.62,
+          "oscillator": 0.0001
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_017",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.17772,
+      "lumo_hartree": -0.11972
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 1.9336,
+          "wavelength_nm": 641.21,
+          "oscillator": 0.0
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.478,
+          "wavelength_nm": 356.48,
+          "oscillator": 0.004
+        },
+        {
+          "root": 3,
+          "energy_eV": 3.482,
+          "wavelength_nm": 356.07,
+          "oscillator": 0.0
+        },
+        {
+          "root": 4,
+          "energy_eV": 3.7042,
+          "wavelength_nm": 334.72,
+          "oscillator": 0.1183
+        },
+        {
+          "root": 5,
+          "energy_eV": 3.7682,
+          "wavelength_nm": 329.02,
+          "oscillator": 0.0003
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_018",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21445,
+      "lumo_hartree": -0.06905
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.1213,
+          "wavelength_nm": 300.84,
+          "oscillator": 1.099
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.3257,
+          "wavelength_nm": 286.62,
+          "oscillator": 0.0076
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.5358,
+          "wavelength_nm": 273.35,
+          "oscillator": 0.0887
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.6441,
+          "wavelength_nm": 266.97,
+          "oscillator": 0.0067
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.8508,
+          "wavelength_nm": 255.59,
+          "oscillator": 0.1726
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_019",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.18277,
+      "lumo_hartree": -0.11452
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 2.1719,
+          "wavelength_nm": 570.85,
+          "oscillator": 0.0
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.484,
+          "wavelength_nm": 355.86,
+          "oscillator": 0.0041
+        },
+        {
+          "root": 3,
+          "energy_eV": 3.4895,
+          "wavelength_nm": 355.31,
+          "oscillator": 0.0
+        },
+        {
+          "root": 4,
+          "energy_eV": 3.6683,
+          "wavelength_nm": 337.99,
+          "oscillator": 0.1196
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.0087,
+          "wavelength_nm": 309.29,
+          "oscillator": 0.0001
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV02_020",
+    "cohort": "v02",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20692,
+      "lumo_hartree": -0.0649
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.0032,
+          "wavelength_nm": 309.71,
+          "oscillator": 1.2236
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.6738,
+          "wavelength_nm": 265.27,
+          "oscillator": 0.0523
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.8868,
+          "wavelength_nm": 253.71,
+          "oscillator": 0.0002
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.1155,
+          "wavelength_nm": 242.37,
+          "oscillator": 0.0751
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.2576,
+          "wavelength_nm": 235.82,
+          "oscillator": 0.0324
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_001",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.23917,
+      "lumo_hartree": -0.06556
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.7375,
+          "wavelength_nm": 261.71,
+          "oscillator": 0.3983
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.4597,
+          "wavelength_nm": 227.09,
+          "oscillator": 0.099
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.8165,
+          "wavelength_nm": 213.16,
+          "oscillator": 0.0022
+        },
+        {
+          "root": 4,
+          "energy_eV": 6.2284,
+          "wavelength_nm": 199.06,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 5,
+          "energy_eV": 6.5569,
+          "wavelength_nm": 189.09,
+          "oscillator": 0.0
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_002",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20063,
+      "lumo_hartree": -0.0785
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.4841,
+          "wavelength_nm": 355.86,
+          "oscillator": 1.2903
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.4633,
+          "wavelength_nm": 277.78,
+          "oscillator": 0.0557
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.7116,
+          "wavelength_nm": 263.14,
+          "oscillator": 0.0052
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.8954,
+          "wavelength_nm": 253.27,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.957,
+          "wavelength_nm": 250.12,
+          "oscillator": 0.024
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_003",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.2112,
+      "lumo_hartree": -0.09122
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.3545,
+          "wavelength_nm": 369.6,
+          "oscillator": 0.2317
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.5481,
+          "wavelength_nm": 272.61,
+          "oscillator": 0.1394
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.7533,
+          "wavelength_nm": 260.84,
+          "oscillator": 0.0875
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.7544,
+          "wavelength_nm": 260.78,
+          "oscillator": 0.0023
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.8999,
+          "wavelength_nm": 253.03,
+          "oscillator": 0.1256
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_004",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.22062,
+      "lumo_hartree": -0.08948
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.7643,
+          "wavelength_nm": 329.37,
+          "oscillator": 0.2176
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.3793,
+          "wavelength_nm": 283.11,
+          "oscillator": 0.2566
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.7673,
+          "wavelength_nm": 260.07,
+          "oscillator": 0.0
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.9594,
+          "wavelength_nm": 250.0,
+          "oscillator": 0.3166
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.1795,
+          "wavelength_nm": 239.38,
+          "oscillator": 0.0258
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_005",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21993,
+      "lumo_hartree": -0.09553
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.5207,
+          "wavelength_nm": 352.16,
+          "oscillator": 0.1789
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.4342,
+          "wavelength_nm": 279.61,
+          "oscillator": 0.0059
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.4945,
+          "wavelength_nm": 275.86,
+          "oscillator": 0.2029
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.7445,
+          "wavelength_nm": 261.32,
+          "oscillator": 0.0163
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.9197,
+          "wavelength_nm": 252.01,
+          "oscillator": 0.0373
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_006",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20325,
+      "lumo_hartree": -0.07591
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.5615,
+          "wavelength_nm": 348.12,
+          "oscillator": 0.7243
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7795,
+          "wavelength_nm": 259.41,
+          "oscillator": 0.0011
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.847,
+          "wavelength_nm": 255.8,
+          "oscillator": 0.0052
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.0524,
+          "wavelength_nm": 245.39,
+          "oscillator": 0.0048
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.1341,
+          "wavelength_nm": 241.49,
+          "oscillator": 0.0266
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_007",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.23576,
+      "lumo_hartree": -0.07266
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.4087,
+          "wavelength_nm": 281.22,
+          "oscillator": 0.3882
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.9176,
+          "wavelength_nm": 252.13,
+          "oscillator": 0.0004
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.2496,
+          "wavelength_nm": 236.18,
+          "oscillator": 0.0675
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.444,
+          "wavelength_nm": 227.75,
+          "oscillator": 0.0003
+        },
+        {
+          "root": 5,
+          "energy_eV": 6.0981,
+          "wavelength_nm": 203.32,
+          "oscillator": 0.0179
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_008",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.19571,
+      "lumo_hartree": -0.07357
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.4749,
+          "wavelength_nm": 356.8,
+          "oscillator": 1.4181
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.3247,
+          "wavelength_nm": 286.69,
+          "oscillator": 0.0485
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.7257,
+          "wavelength_nm": 262.36,
+          "oscillator": 0.0021
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.9109,
+          "wavelength_nm": 252.47,
+          "oscillator": 0.0033
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.9366,
+          "wavelength_nm": 251.15,
+          "oscillator": 0.003
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_009",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21571,
+      "lumo_hartree": -0.06357
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.1462,
+          "wavelength_nm": 299.03,
+          "oscillator": 0.6009
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.6702,
+          "wavelength_nm": 265.48,
+          "oscillator": 0.0419
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.062,
+          "wavelength_nm": 244.93,
+          "oscillator": 0.0003
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.2347,
+          "wavelength_nm": 236.85,
+          "oscillator": 0.0726
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.5914,
+          "wavelength_nm": 221.74,
+          "oscillator": 0.0
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_010",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21999,
+      "lumo_hartree": -0.10347
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.2896,
+          "wavelength_nm": 376.9,
+          "oscillator": 0.2963
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.9285,
+          "wavelength_nm": 315.6,
+          "oscillator": 0.0006
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.3478,
+          "wavelength_nm": 285.16,
+          "oscillator": 0.0048
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.698,
+          "wavelength_nm": 263.91,
+          "oscillator": 0.0
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.7311,
+          "wavelength_nm": 262.06,
+          "oscillator": 0.097
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_011",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21864,
+      "lumo_hartree": -0.10195
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.323,
+          "wavelength_nm": 373.11,
+          "oscillator": 0.2356
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.384,
+          "wavelength_nm": 282.81,
+          "oscillator": 0.0984
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.5111,
+          "wavelength_nm": 274.84,
+          "oscillator": 0.1398
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.72,
+          "wavelength_nm": 262.68,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.8687,
+          "wavelength_nm": 254.66,
+          "oscillator": 0.1456
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_012",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20637,
+      "lumo_hartree": -0.04688
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.4067,
+          "wavelength_nm": 281.35,
+          "oscillator": 0.9264
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.9442,
+          "wavelength_nm": 250.77,
+          "oscillator": 0.0008
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1947,
+          "wavelength_nm": 238.67,
+          "oscillator": 0.0097
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.5153,
+          "wavelength_nm": 224.8,
+          "oscillator": 0.0712
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.5926,
+          "wavelength_nm": 221.69,
+          "oscillator": 0.027
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_013",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.23938,
+      "lumo_hartree": -0.06269
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.8524,
+          "wavelength_nm": 255.51,
+          "oscillator": 0.4161
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.4006,
+          "wavelength_nm": 229.57,
+          "oscillator": 0.0854
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.7222,
+          "wavelength_nm": 216.67,
+          "oscillator": 0.0009
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.9895,
+          "wavelength_nm": 207.0,
+          "oscillator": 0.0004
+        },
+        {
+          "root": 5,
+          "energy_eV": 6.3099,
+          "wavelength_nm": 196.49,
+          "oscillator": 0.0001
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_014",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21324,
+      "lumo_hartree": -0.07671
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.1199,
+          "wavelength_nm": 300.94,
+          "oscillator": 1.6292
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7459,
+          "wavelength_nm": 261.24,
+          "oscillator": 0.0072
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.8963,
+          "wavelength_nm": 253.22,
+          "oscillator": 0.0343
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.9103,
+          "wavelength_nm": 252.5,
+          "oscillator": 0.0006
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.9969,
+          "wavelength_nm": 248.12,
+          "oscillator": 0.0016
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_015",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21252,
+      "lumo_hartree": -0.09981
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.1851,
+          "wavelength_nm": 389.26,
+          "oscillator": 0.275
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.46,
+          "wavelength_nm": 277.99,
+          "oscillator": 0.0344
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.6342,
+          "wavelength_nm": 267.54,
+          "oscillator": 0.1356
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.6688,
+          "wavelength_nm": 265.56,
+          "oscillator": 0.0001
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.8207,
+          "wavelength_nm": 257.19,
+          "oscillator": 0.1219
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_016",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.20263,
+      "lumo_hartree": -0.04548
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.1158,
+          "wavelength_nm": 301.24,
+          "oscillator": 0.1298
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.0536,
+          "wavelength_nm": 245.34,
+          "oscillator": 0.0626
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.5541,
+          "wavelength_nm": 223.23,
+          "oscillator": 0.4874
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.7061,
+          "wavelength_nm": 217.28,
+          "oscillator": 0.0615
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.9291,
+          "wavelength_nm": 209.11,
+          "oscillator": 0.0105
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_017",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.22157,
+      "lumo_hartree": -0.10099
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.4797,
+          "wavelength_nm": 356.31,
+          "oscillator": 0.2142
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.831,
+          "wavelength_nm": 323.64,
+          "oscillator": 0.0014
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.358,
+          "wavelength_nm": 284.5,
+          "oscillator": 0.0136
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.4039,
+          "wavelength_nm": 281.53,
+          "oscillator": 0.0026
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.6161,
+          "wavelength_nm": 268.59,
+          "oscillator": 0.0027
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_018",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.19291,
+      "lumo_hartree": -0.04851
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.0306,
+          "wavelength_nm": 307.61,
+          "oscillator": 0.8573
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.7119,
+          "wavelength_nm": 263.13,
+          "oscillator": 0.0509
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1302,
+          "wavelength_nm": 241.67,
+          "oscillator": 0.0097
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.4602,
+          "wavelength_nm": 227.07,
+          "oscillator": 0.0283
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.5001,
+          "wavelength_nm": 225.42,
+          "oscillator": 0.0096
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_019",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.2165,
+      "lumo_hartree": -0.07403
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.9018,
+          "wavelength_nm": 317.76,
+          "oscillator": 0.5487
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.0226,
+          "wavelength_nm": 246.85,
+          "oscillator": 0.0
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.1108,
+          "wavelength_nm": 242.59,
+          "oscillator": 0.015
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.2797,
+          "wavelength_nm": 234.83,
+          "oscillator": 0.0002
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.3945,
+          "wavelength_nm": 229.83,
+          "oscillator": 0.0953
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_020",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21073,
+      "lumo_hartree": -0.07984
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.9693,
+          "wavelength_nm": 312.36,
+          "oscillator": 1.7042
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.671,
+          "wavelength_nm": 265.43,
+          "oscillator": 0.0015
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.6997,
+          "wavelength_nm": 263.81,
+          "oscillator": 0.0021
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.8115,
+          "wavelength_nm": 257.68,
+          "oscillator": 0.0072
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.9107,
+          "wavelength_nm": 252.48,
+          "oscillator": 0.0005
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_021",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21072,
+      "lumo_hartree": -0.07648
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.7349,
+          "wavelength_nm": 331.96,
+          "oscillator": 0.1529
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.8221,
+          "wavelength_nm": 324.39,
+          "oscillator": 0.0703
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.4846,
+          "wavelength_nm": 276.46,
+          "oscillator": 0.0224
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.9636,
+          "wavelength_nm": 249.79,
+          "oscillator": 0.2013
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.0506,
+          "wavelength_nm": 245.48,
+          "oscillator": 0.0342
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_022",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.197,
+      "lumo_hartree": -0.0418
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.2249,
+          "wavelength_nm": 293.46,
+          "oscillator": 0.0602
+        },
+        {
+          "root": 2,
+          "energy_eV": 5.2172,
+          "wavelength_nm": 237.64,
+          "oscillator": 0.2007
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.6278,
+          "wavelength_nm": 220.31,
+          "oscillator": 0.7925
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.8028,
+          "wavelength_nm": 213.66,
+          "oscillator": 0.0009
+        },
+        {
+          "root": 5,
+          "energy_eV": 6.3555,
+          "wavelength_nm": 195.08,
+          "oscillator": 0.0249
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_023",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.23175,
+      "lumo_hartree": -0.10284
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 3.6097,
+          "wavelength_nm": 343.48,
+          "oscillator": 0.2733
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.5534,
+          "wavelength_nm": 272.29,
+          "oscillator": 0.0108
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.7956,
+          "wavelength_nm": 258.54,
+          "oscillator": 0.022
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.9549,
+          "wavelength_nm": 250.23,
+          "oscillator": 0.0988
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.2381,
+          "wavelength_nm": 236.7,
+          "oscillator": 0.1184
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  },
+  {
+    "id": "EGV03_024",
+    "cohort": "v04",
+    "dft": {
+      "normal": true,
+      "stationary": true,
+      "charge_spin": true,
+      "homo_hartree": -0.21448,
+      "lumo_hartree": -0.07013
+    },
+    "tddft": {
+      "normal": true,
+      "cam": true,
+      "roots": [
+        {
+          "root": 1,
+          "energy_eV": 4.0199,
+          "wavelength_nm": 308.43,
+          "oscillator": 0.7311
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.4907,
+          "wavelength_nm": 276.09,
+          "oscillator": 0.1277
+        },
+        {
+          "root": 3,
+          "energy_eV": 5.0064,
+          "wavelength_nm": 247.65,
+          "oscillator": 0.0457
+        },
+        {
+          "root": 4,
+          "energy_eV": 5.2669,
+          "wavelength_nm": 235.4,
+          "oscillator": 0.0173
+        },
+        {
+          "root": 5,
+          "energy_eV": 5.4252,
+          "wavelength_nm": 228.53,
+          "oscillator": 0.0551
+        }
+      ],
+      "root_set_1_to_5": true,
+      "energies_nondecreasing": true
+    }
+  }
+]
