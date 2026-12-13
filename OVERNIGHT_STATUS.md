@@ -69,3 +69,17 @@ Submitted without an artificial concurrency cap:
 - 43509017 eg_enum_v05. Class quotas sum to 100000 and each class is split equally between D and A. Shortfalls stay empty.
 
 Baidu remains blocked because the client is not logged in. Torsion and fixed-core jobs remain blocked: the historical P2 Gaussian atom order is still not certified. No local quantum files were deleted.
+
+## V0.5 closeout 2026-12-13
+
+The running calculation was left alone: `43509015_80`, molecule `EGV04B_004`, B3LYP optimization then CAM-B3LYP with five roots. It is not part of this closeout.
+
+Checked from the logs, not from the queue state alone:
+
+- PM6 `43509099`: 389/402 have both Normal termination and a stationary point. Seven stopped because the optimization step limit was reached: EGV05_0039, 0057, 0063, 0167, 0265, 0364, 0392. Six never started Gaussian because concurrent jobs collided on the shared Lmod cache: EGV05_0081, 0188, 0201, 0272, 0285, 0308.
+- DFT/TDDFT `43509015`: 77 finished molecules have a stationary B3LYP/6-31G(d) geometry and CAM-B3LYP roots 1 through 5. EGV03_039 and EGV03_048 failed before Gaussian because atomic number 16 in the PM6 coordinate table was parsed as the letter S.
+- Enumeration `43509515` finished in 9 min 42 s with exit 0. It wrote 52,080 unique candidates, not 100,000. Add and port migration filled their quotas. Heteroatom edits remained 258 and side-chain edits 7,723, the same ceilings as V0.4. Donor-side products 27,096, acceptor-side 24,984.
+
+`archive_overlap` is still UNKNOWN against the 76,992 historical molecules. Registry: `phase2_production/reports/v05_closeout.json`.
+
+BaiduPCS-Go is not logged in: the username is `-` and the quota is 0 bytes. No upload was started and no workspace file was deleted. Checksum job `43513513` is writing `v05_backup_manifest.sha256` for the finished V0.5 files, excluding the still-running `EGV04B_004` directories.
