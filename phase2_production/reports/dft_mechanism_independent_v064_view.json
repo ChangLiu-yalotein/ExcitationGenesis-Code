@@ -1,0 +1,99 @@
+{
+  "schema": "eg-mechanism-audit-v1",
+  "records": [
+    {
+      "name": "dihedral_p0",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p0/dihedral_p0.gjf",
+        "bytes": 1998,
+        "sha256": "e39837e5ead13f727fdf8992913d7cd87759119d4986976905eb251116216bf4",
+        "mtime_ns": 1797175085000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p0/dihedral_p0.log",
+        "bytes": 875758,
+        "sha256": "b67ab0c9703347f72c99e8dd878d63d6fee663ea94444ead3b8bcff877f9d801",
+        "mtime_ns": 1797175542000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 104.52330611517912,
+      "final_angle_deg": 104.52332621741421,
+      "periodic_deviation_deg": 2.0102235083641062e-05,
+      "legacy_target_deg": 104.52330611517912,
+      "legacy_to_standard_deg": 0.0,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "dihedral_p30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p30/dihedral_p30.gjf",
+        "bytes": 2001,
+        "sha256": "397d1e7bef352e07e9fea72adb0d259622b2ceb5b4a997accdb456fc8b47f190",
+        "mtime_ns": 1797175085000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p30/dihedral_p30.log",
+        "bytes": 768982,
+        "sha256": "f1c09ea60c089a7cb37d927f0c24787557366abc2ee3567758188b6d20a23318",
+        "mtime_ns": 1797175419000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 74.52316396832741,
+      "final_angle_deg": 74.52313083991307,
+      "periodic_deviation_deg": 3.312841434421898e-05,
+      "legacy_target_deg": 74.52316396832741,
+      "legacy_to_standard_deg": 0.0,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    },
+    {
+      "name": "dihedral_m30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "input": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_m30/dihedral_m30.gjf",
+        "bytes": 2001,
+        "sha256": "9a15082050e4b0a824df5e1c096eff27bced138678806c4102f3f8fa396c5931",
+        "mtime_ns": 1797175085000000000
+      },
+      "output": {
+        "path": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_m30/dihedral_m30.log",
+        "bytes": 1506509,
+        "sha256": "d0c1a2cffc271a95948c33ba59646cdcd72b94c0f4d233fbdc545c5461f2f44b",
+        "mtime_ns": 1797175910000000000
+      },
+      "element_order_match": true,
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "input_angle_deg": 134.52319388482258,
+      "final_angle_deg": 134.52309085042936,
+      "periodic_deviation_deg": 0.00010303439322001395,
+      "legacy_target_deg": 134.52319388482258,
+      "legacy_to_standard_deg": 0.0,
+      "status": "ANGLE_HELD",
+      "angle_tolerance_deg": 0.2
+    }
+  ],
+  "note": "Only audit finished files after scheduler confirms tasks stopped. Angles/shape do not certify chemical atom identities or the electronic protocol."
+}

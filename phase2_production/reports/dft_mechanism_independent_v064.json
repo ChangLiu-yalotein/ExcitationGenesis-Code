@@ -1,0 +1,27 @@
+{
+  "schema": "eg-mechanism-audit-v1",
+  "records": [
+    {
+      "name": "dihedral_p0",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "status": "UNVERIFIED",
+      "reason": "[Errno 2] No such file or directory: '/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dihedral_p0/dihedral_p0.gjf'"
+    },
+    {
+      "name": "dihedral_p30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "status": "UNVERIFIED",
+      "reason": "[Errno 2] No such file or directory: '/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dihedral_p30/dihedral_p30.gjf'"
+    },
+    {
+      "name": "dihedral_m30",
+      "kind": "frozen_dihedral",
+      "training_eligible": false,
+      "status": "UNVERIFIED",
+      "reason": "[Errno 2] No such file or directory: '/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dihedral_m30/dihedral_m30.gjf'"
+    }
+  ],
+  "note": "Only audit finished files after scheduler confirms tasks stopped. Angles/shape do not certify chemical atom identities or the electronic protocol."
+}

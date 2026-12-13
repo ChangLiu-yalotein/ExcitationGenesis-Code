@@ -1,0 +1,9 @@
+{
+  "n": 17,
+  "role_letter_class": {
+    "HETERO_ROLE_LETTERS": 4,
+    "SAME_SIDE_ROLE_LETTERS": 13
+  },
+  "training_eligible": false,
+  "note": "Recovery only. Same-side controls stay out of the covalent D-A set."
+}

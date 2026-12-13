@@ -1,0 +1,35 @@
+[
+  {
+    "kind": "frozen_dihedral",
+    "folder": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p0",
+    "atoms_1based": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "target_dihedral_degrees": 104.52330611517912
+  },
+  {
+    "kind": "frozen_dihedral",
+    "folder": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_p30",
+    "atoms_1based": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "target_dihedral_degrees": 74.52316396832741
+  },
+  {
+    "kind": "frozen_dihedral",
+    "folder": "/home/h3/yali862c/ExcitationGenesis/phase2_production/reports/dft_angle_view_v064/dihedral_m30",
+    "atoms_1based": [
+      6,
+      8,
+      9,
+      10
+    ],
+    "target_dihedral_degrees": 134.52319388482258
+  }
+]
