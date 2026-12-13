@@ -1,0 +1,2012 @@
+{
+  "schema": "eg-torsion-grid-tddft-v068",
+  "training_eligible": false,
+  "note": "Completed logs only. Root order is not state tracking. Near-zero constraints remain their actual angles. D218_A711_a000 is excluded because its DFT job is still writing.",
+  "excluded_running": [
+    {
+      "name": "D218_A711_a000",
+      "dft_normal_termination": true
+    }
+  ],
+  "records": [
+    {
+      "name": "D191_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.3999,
+          "wavelength_nm": 364.67,
+          "oscillator_strength": 0.1235,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.7851,
+            "y_au": 0.9301,
+            "z_au": 0.0401
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1235178843848184,
+            0.12355075975264225
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.1666,
+          "wavelength_nm": 297.57,
+          "oscillator_strength": 0.0107,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.1342,
+            "y_au": 0.2766,
+            "z_au": 0.101
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.010684262817724523,
+            0.010694968262687886
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.6234,
+          "wavelength_nm": 268.17,
+          "oscillator_strength": 0.1436,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.8933,
+            "y_au": -0.2295,
+            "z_au": -0.646
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1436030386608309,
+            0.1436462159563649
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6302,
+          "wavelength_nm": 267.77,
+          "oscillator_strength": 0.0527,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.4775,
+            "y_au": 0.247,
+            "z_au": 0.4185
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.05263947569063201,
+            0.052666544738389234
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.8335,
+          "wavelength_nm": 256.51,
+          "oscillator_strength": 0.0749,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.6277,
+            "y_au": 0.3408,
+            "z_au": -0.3499
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.07489305994830459,
+            0.07492583435292714
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1543.35605397,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1543.91229576,
+          "scf_done_count": 10
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 0.0007789629069623225,
+        "final_angle_deg": 0.0007027629646914743,
+        "periodic_deviation_deg": 7.619994227070492e-05,
+        "atoms_1based": [
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D191_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.4222,
+          "wavelength_nm": 511.86,
+          "oscillator_strength": 0.0008,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0861,
+            "y_au": -0.0725,
+            "z_au": 0.0126
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0007602313666446663,
+            0.0007622946928809378
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.8729,
+          "wavelength_nm": 320.13,
+          "oscillator_strength": 0.0004,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0032,
+            "y_au": 0.0473,
+            "z_au": -0.0392
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0003582032960811437,
+            0.0003599147914852732
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1739,
+          "wavelength_nm": 297.05,
+          "oscillator_strength": 0.0657,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.6696,
+            "y_au": -0.2813,
+            "z_au": 0.3392
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.06569237601158502,
+            0.06572033501172399
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.1805,
+          "wavelength_nm": 296.58,
+          "oscillator_strength": 0.0765,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1217,
+            "y_au": -0.7685,
+            "z_au": 0.3766
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.07651774894349257,
+            0.0765455288475984
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5538,
+          "wavelength_nm": 272.27,
+          "oscillator_strength": 0.1677,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 1.1577,
+            "y_au": -0.3726,
+            "z_au": 0.1555
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.16769438516722163,
+            0.16773568374283784
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1543.3711949,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1543.92824102,
+          "scf_done_count": 16
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00000247212378,
+        "final_angle_deg": 89.99989637421798,
+        "periodic_deviation_deg": 0.00010609790581384004,
+        "atoms_1based": [
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D191_A711_a000_repair",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.3828,
+          "wavelength_nm": 366.52,
+          "oscillator_strength": 0.1129,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -1.0514,
+            "y_au": -0.4999,
+            "z_au": 0.0865
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1129316379330055,
+            0.11296212400427735
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.2822,
+          "wavelength_nm": 289.54,
+          "oscillator_strength": 0.0078,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.2047,
+            "y_au": 0.1754,
+            "z_au": -0.0393
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.007781209388231793,
+            0.007790191219279423
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.5887,
+          "wavelength_nm": 270.19,
+          "oscillator_strength": 0.2023,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.8466,
+            "y_au": 1.0047,
+            "z_au": -0.2702
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.20223764092755941,
+            0.20228974905515287
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6328,
+          "wavelength_nm": 267.62,
+          "oscillator_strength": 0.0052,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0465,
+            "y_au": 0.2007,
+            "z_au": -0.0581
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0051969313123325376,
+            0.005203973967225882
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.8448,
+          "wavelength_nm": 255.91,
+          "oscillator_strength": 0.0691,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.7487,
+            "y_au": -0.1025,
+            "z_au": 0.1038
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.06904878617693017,
+            0.06907288246343463
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1558.6123496,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1559.19537676,
+          "scf_done_count": 10
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 0.04986816801617488,
+        "final_angle_deg": 0.04976077590539939,
+        "periodic_deviation_deg": 0.00010739211077748223,
+        "atoms_1based": [
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D191_A711_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.8794,
+          "wavelength_nm": 430.59,
+          "oscillator_strength": 0.002,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1118,
+            "y_au": -0.1213,
+            "z_au": 0.0368
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0020133039930479123,
+            0.002017181946399721
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.0483,
+          "wavelength_nm": 306.26,
+          "oscillator_strength": 0.1206,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1967,
+            "y_au": -0.5236,
+            "z_au": 0.9502
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.12055968425392524,
+            0.12059579927838408
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1676,
+          "wavelength_nm": 297.5,
+          "oscillator_strength": 0.0269,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.4374,
+            "y_au": 0.2689,
+            "z_au": -0.0135
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.026928286277726345,
+            0.02694363153339953
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.3239,
+          "wavelength_nm": 286.74,
+          "oscillator_strength": 0.001,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0257,
+            "y_au": 0.0116,
+            "z_au": 0.0914
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0009678137676331309,
+            0.0009705629130762823
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5547,
+          "wavelength_nm": 272.21,
+          "oscillator_strength": 0.1894,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -1.2384,
+            "y_au": 0.083,
+            "z_au": -0.3956
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1893463119560195,
+            0.1893887889362336
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1558.63488533,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1559.21867448,
+          "scf_done_count": 13
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00012925439563,
+        "final_angle_deg": 90.00007057159326,
+        "periodic_deviation_deg": 5.8682802375642495e-05,
+        "atoms_1based": [
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D218_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.3629,
+          "wavelength_nm": 368.68,
+          "oscillator_strength": 0.1323,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.5682,
+            "y_au": 1.1324,
+            "z_au": 0.0173
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.13225864755401323,
+            0.13229088830303534
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.3835,
+          "wavelength_nm": 282.84,
+          "oscillator_strength": 0.0028,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0197,
+            "y_au": 0.157,
+            "z_au": -0.0336
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0028077810212449143,
+            0.0028123621088347356
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.5665,
+          "wavelength_nm": 271.51,
+          "oscillator_strength": 0.0264,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.4809,
+            "y_au": 0.0575,
+            "z_au": -0.0343
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0263680775301199,
+            0.026381469513921795
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6304,
+          "wavelength_nm": 267.76,
+          "oscillator_strength": 0.1315,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 1.0427,
+            "y_au": -0.2227,
+            "z_au": 0.1505
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.13151580180283504,
+            0.1315507671550311
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.7645,
+          "wavelength_nm": 260.22,
+          "oscillator_strength": 0.0156,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.3455,
+            "y_au": 0.121,
+            "z_au": 0.0021
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.015637759848599726,
+            0.01564902793818037
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1866.34664483,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1866.88899878,
+          "scf_done_count": 11
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": -0.049954512096805556,
+        "final_angle_deg": -0.04980875195719119,
+        "periodic_deviation_deg": 0.0001457601396168684,
+        "atoms_1based": [
+          6,
+          16,
+          17,
+          18
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D218_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.6779,
+          "wavelength_nm": 462.99,
+          "oscillator_strength": 0.0004,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.078,
+            "y_au": -0.0243,
+            "z_au": -0.0071
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.00044047732341030086,
+            0.00044192928772686174
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.026,
+          "wavelength_nm": 307.96,
+          "oscillator_strength": 0.1206,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.828,
+            "y_au": -0.4127,
+            "z_au": 0.6055
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.12056530728429138,
+            0.1206047224952673
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1503,
+          "wavelength_nm": 298.74,
+          "oscillator_strength": 0.0028,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0106,
+            "y_au": 0.1613,
+            "z_au": -0.0349
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0027786282537908013,
+            0.0027829007597477686
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.2014,
+          "wavelength_nm": 295.1,
+          "oscillator_strength": 0.0014,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.1011,
+            "y_au": -0.0114,
+            "z_au": 0.0581
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0014111583808197777,
+            0.0014147040643666502
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5982,
+          "wavelength_nm": 269.64,
+          "oscillator_strength": 0.0989,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.3424,
+            "y_au": -0.3165,
+            "z_au": -0.8127
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.09888015787073168,
+            0.09891546493770043
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1866.35585739,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1866.89848272,
+          "scf_done_count": 15
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00005457121743,
+        "final_angle_deg": 90.00012042333049,
+        "periodic_deviation_deg": 6.585211303899996e-05,
+        "atoms_1based": [
+          6,
+          16,
+          17,
+          18
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D218_A711_a000",
+      "status": "INCOMPLETE",
+      "route_cam_b3lyp": true,
+      "n_states": 0,
+      "unique_s1_s5_block": false,
+      "printed_s1_s5_lines": 0,
+      "states": [],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1881.60182828,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1882.17115294,
+          "scf_done_count": 25
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": -0.04983409494625697,
+        "final_angle_deg": -0.049743134967765286,
+        "periodic_deviation_deg": 9.095997847907711e-05,
+        "atoms_1based": [
+          6,
+          16,
+          17,
+          18
+        ]
+      },
+      "dipole_checks_passed": 0,
+      "dipole_checks": 0
+    },
+    {
+      "name": "D218_A711_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.6544,
+          "wavelength_nm": 467.08,
+          "oscillator_strength": 0.0006,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0942,
+            "y_au": 0.0255,
+            "z_au": 0.0051
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0006202224920547124,
+            0.0006218690776455735
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.7076,
+          "wavelength_nm": 334.4,
+          "oscillator_strength": 0.1305,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.8803,
+            "y_au": -0.6076,
+            "z_au": -0.5413
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.13051915189052127,
+            0.1305595370323353
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1277,
+          "wavelength_nm": 300.37,
+          "oscillator_strength": 0.0018,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0424,
+            "y_au": 0.0859,
+            "z_au": 0.0922
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0017854089216573108,
+            0.0017899119217394202
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.1778,
+          "wavelength_nm": 296.77,
+          "oscillator_strength": 0.0028,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0852,
+            "y_au": -0.1235,
+            "z_au": -0.0692
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0027913857625175465,
+            0.0027971414932406145
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5287,
+          "wavelength_nm": 273.77,
+          "oscillator_strength": 0.1763,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.2535,
+            "y_au": -0.0065,
+            "z_au": -1.2347
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.17625931830438815,
+            0.17629637848755503
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1881.61712508,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1882.18777284,
+          "scf_done_count": 13
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.0000576882975,
+        "final_angle_deg": 90.00006982486941,
+        "periodic_deviation_deg": 1.2136571911014471e-05,
+        "atoms_1based": [
+          6,
+          16,
+          17,
+          18
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D330_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.4443,
+          "wavelength_nm": 359.97,
+          "oscillator_strength": 0.1265,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -1.2186,
+            "y_au": -0.1133,
+            "z_au": 0.0366
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.12649162778622006,
+            0.12651839651070118
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.3644,
+          "wavelength_nm": 284.08,
+          "oscillator_strength": 0.0107,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1947,
+            "y_au": -0.2174,
+            "z_au": 0.1222
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.010697835114960492,
+            0.010709506458454802
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.6281,
+          "wavelength_nm": 267.89,
+          "oscillator_strength": 0.1404,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.464,
+            "y_au": 0.8502,
+            "z_au": -0.5481
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.14041200275090418,
+            0.14045726902473643
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6469,
+          "wavelength_nm": 266.81,
+          "oscillator_strength": 0.0508,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.175,
+            "y_au": 0.5333,
+            "z_au": -0.3618
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0507553987840616,
+            0.05078085682436763
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.8969,
+          "wavelength_nm": 253.19,
+          "oscillator_strength": 0.0729,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.718,
+            "y_au": -0.1934,
+            "z_au": 0.2332
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0728455975628893,
+            0.0728745493974404
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1528.09466492,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1528.62313156,
+          "scf_done_count": 10
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 0.00010565190243108541,
+        "final_angle_deg": 3.7228591242109724e-05,
+        "periodic_deviation_deg": 6.842331117695721e-05,
+        "atoms_1based": [
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D330_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.4942,
+          "wavelength_nm": 497.1,
+          "oscillator_strength": 0.0007,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.1064,
+            "y_au": -0.0152,
+            "z_au": 0.0137
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0007165338902800198,
+            0.0007182162012834418
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.1337,
+          "wavelength_nm": 299.93,
+          "oscillator_strength": 0.0369,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.2079,
+            "y_au": -0.5611,
+            "z_au": 0.0813
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0369219779739954,
+            0.03694009400692038
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1909,
+          "wavelength_nm": 295.84,
+          "oscillator_strength": 0.1072,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.8833,
+            "y_au": 0.1752,
+            "z_au": 0.4827
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.10716685082055326,
+            0.10720105695093626
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.221,
+          "wavelength_nm": 293.73,
+          "oscillator_strength": 0.0075,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.2183,
+            "y_au": 0.0571,
+            "z_au": 0.1486
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.007544362623067441,
+            0.00755331085092687
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5774,
+          "wavelength_nm": 270.86,
+          "oscillator_strength": 0.1521,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.4462,
+            "y_au": 1.0463,
+            "z_au": 0.2502
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1520955122946112,
+            0.1521379222573159
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1528.10968932,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1528.63909596,
+          "scf_done_count": 11
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00004821098851,
+        "final_angle_deg": 89.99985677235371,
+        "periodic_deviation_deg": 0.0001914386348005337,
+        "atoms_1based": [
+          6,
+          8,
+          9,
+          10
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D330_A711_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.9351,
+          "wavelength_nm": 422.41,
+          "oscillator_strength": 0.094,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -1.1166,
+            "y_au": 0.1794,
+            "z_au": -0.1676
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.09397745678231616,
+            0.0940017081363095
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.9782,
+          "wavelength_nm": 311.66,
+          "oscillator_strength": 0.0791,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.4564,
+            "y_au": -0.6195,
+            "z_au": -0.4682
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.07905584803096617,
+            0.07908793452490442
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.3098,
+          "wavelength_nm": 287.68,
+          "oscillator_strength": 0.023,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0098,
+            "y_au": 0.346,
+            "z_au": 0.313
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.022987770019041582,
+            0.023002427044041866
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.4362,
+          "wavelength_nm": 279.48,
+          "oscillator_strength": 0.0687,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.5443,
+            "y_au": 0.5582,
+            "z_au": 0.1555
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.06867766642579452,
+            0.06870655999037538
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5536,
+          "wavelength_nm": 272.28,
+          "oscillator_strength": 0.1248,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.3926,
+            "y_au": -0.6556,
+            "z_au": -0.7313
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1247873388247685,
+            0.12482978431201387
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1543.33656602,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1543.89389081,
+          "scf_done_count": 15
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 0.0006238714429444997,
+        "final_angle_deg": 0.0007397838321838134,
+        "periodic_deviation_deg": 0.00011591238924779645,
+        "atoms_1based": [
+          26,
+          12,
+          11,
+          3
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D330_A711_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.5188,
+          "wavelength_nm": 492.23,
+          "oscillator_strength": 0.0001,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0146,
+            "y_au": 0.0359,
+            "z_au": 0.0036
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            9.315028045623312e-05,
+            9.382168836129813e-05
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.8439,
+          "wavelength_nm": 322.55,
+          "oscillator_strength": 0.1348,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.9799,
+            "y_au": 0.0199,
+            "z_au": -0.6858
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.13473772296513625,
+            0.13477297653440176
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.0916,
+          "wavelength_nm": 303.02,
+          "oscillator_strength": 0.0395,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.1025,
+            "y_au": 0.6074,
+            "z_au": 0.1216
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.03950948125806204,
+            0.03952711740079637
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.2962,
+          "wavelength_nm": 288.59,
+          "oscillator_strength": 0.0001,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0005,
+            "y_au": -0.0315,
+            "z_au": 0.0048
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.00010650283232730524,
+            0.00010727999686823771
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5447,
+          "wavelength_nm": 272.81,
+          "oscillator_strength": 0.1717,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.4158,
+            "y_au": -0.8715,
+            "z_au": -0.7806
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.1716369983369685,
+            0.1716868248038101
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1543.37202238,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1543.92939746,
+          "scf_done_count": 16
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00004040187967,
+        "final_angle_deg": 90.00001152204582,
+        "periodic_deviation_deg": 2.8879833848804992e-05,
+        "atoms_1based": [
+          26,
+          12,
+          11,
+          3
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D348_A709_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.411,
+          "wavelength_nm": 363.48,
+          "oscillator_strength": 0.13,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 1.2259,
+            "y_au": 0.2282,
+            "z_au": 0.0258
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.12998167867760024,
+            0.13001022420236008
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.4547,
+          "wavelength_nm": 278.32,
+          "oscillator_strength": 0.0021,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.113,
+            "y_au": 0.064,
+            "z_au": -0.0508
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.002119751781520788,
+            0.002124771756000042
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.5919,
+          "wavelength_nm": 270.01,
+          "oscillator_strength": 0.0163,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1912,
+            "y_au": 0.3256,
+            "z_au": -0.0457
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.016267814788028908,
+            0.01628082539260816
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.6416,
+          "wavelength_nm": 267.11,
+          "oscillator_strength": 0.1511,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.439,
+            "y_au": -1.0389,
+            "z_au": 0.2373
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.15103447054483304,
+            0.15107673444615624
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.9239,
+          "wavelength_nm": 251.8,
+          "oscillator_strength": 0.0305,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.1207,
+            "y_au": 0.4288,
+            "z_au": 0.2326
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.030455080037439686,
+            0.030474568215429078
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1851.08456353,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1851.59914885,
+          "scf_done_count": 27
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": -0.0499060400449744,
+        "final_angle_deg": -0.04970467642777573,
+        "periodic_deviation_deg": 0.00020136361720801688,
+        "atoms_1based": [
+          5,
+          15,
+          16,
+          17
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D348_A709_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.8175,
+          "wavelength_nm": 440.05,
+          "oscillator_strength": 0.0002,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0353,
+            "y_au": -0.0361,
+            "z_au": -0.0022
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0001757951953644144,
+            0.00017681753736916133
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.0582,
+          "wavelength_nm": 305.52,
+          "oscillator_strength": 0.1198,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.8751,
+            "y_au": -0.2148,
+            "z_au": 0.627
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.11979422019807479,
+            0.11983131279620174
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.2021,
+          "wavelength_nm": 295.05,
+          "oscillator_strength": 0.0032,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0518,
+            "y_au": 0.1638,
+            "z_au": 0.036
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0031692155779200052,
+            0.003174471481675652
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.2501,
+          "wavelength_nm": 291.72,
+          "oscillator_strength": 0.0004,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0571,
+            "y_au": -0.013,
+            "z_au": 0.0264
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.00042865138765099653,
+            0.00043067111980784093
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.6103,
+          "wavelength_nm": 268.93,
+          "oscillator_strength": 0.1781,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.6975,
+            "y_au": 0.1317,
+            "z_au": 1.0359
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.17809279090313737,
+            0.17813878704325264
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1851.09414105,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1851.60906379,
+          "scf_done_count": 14
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 90.00005865094506,
+        "final_angle_deg": 90.00017637785197,
+        "periodic_deviation_deg": 0.00011772690692168908,
+        "atoms_1based": [
+          5,
+          15,
+          16,
+          17
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D348_A711_a000",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 3.1759,
+          "wavelength_nm": 390.39,
+          "oscillator_strength": 0.1132,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.9858,
+            "y_au": 0.4965,
+            "z_au": -0.4862
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.11317070392075147,
+            0.11320490093546512
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 4.4472,
+          "wavelength_nm": 278.79,
+          "oscillator_strength": 0.0515,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.227,
+            "y_au": 0.5914,
+            "z_au": 0.2669
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.05147057004612974,
+            0.05149537733526957
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.5146,
+          "wavelength_nm": 274.63,
+          "oscillator_strength": 0.1272,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.2016,
+            "y_au": -0.9624,
+            "z_au": -0.4279
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.12717248684164212,
+            0.12721051880879283
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.552,
+          "wavelength_nm": 272.37,
+          "oscillator_strength": 0.0068,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0169,
+            "y_au": -0.2125,
+            "z_au": -0.1255
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.006820231012417193,
+            0.006828296757856101
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.7953,
+          "wavelength_nm": 258.55,
+          "oscillator_strength": 0.0284,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.1481,
+            "y_au": -0.4198,
+            "z_au": -0.2079
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.028349507928382554,
+            0.028368327931347623
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1866.33967409,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1866.88209478,
+          "scf_done_count": 20
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 0.05008348153969609,
+        "final_angle_deg": 0.05010605782039236,
+        "periodic_deviation_deg": 2.2576280684916128e-05,
+        "atoms_1based": [
+          26,
+          12,
+          11,
+          3
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    },
+    {
+      "name": "D348_A711_a090",
+      "status": "NORMAL_TERMINATION",
+      "route_cam_b3lyp": true,
+      "n_states": 5,
+      "unique_s1_s5_block": true,
+      "printed_s1_s5_lines": 5,
+      "states": [
+        {
+          "state": 1,
+          "energy_eV": 2.7993,
+          "wavelength_nm": 442.91,
+          "oscillator_strength": 0.0002,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0402,
+            "y_au": -0.0417,
+            "z_au": -0.0051
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.00023126994778437115,
+            0.00023247155053273614
+          ]
+        },
+        {
+          "state": 2,
+          "energy_eV": 3.7364,
+          "wavelength_nm": 331.83,
+          "oscillator_strength": 0.1323,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.681,
+            "y_au": -0.1398,
+            "z_au": 0.9809
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.13230020881881896,
+            0.13233673571845997
+          ]
+        },
+        {
+          "state": 3,
+          "energy_eV": 4.1331,
+          "wavelength_nm": 299.98,
+          "oscillator_strength": 0.0004,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.0281,
+            "y_au": 0.0365,
+            "z_au": 0.0423
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0003949529816953451,
+            0.0003971274830345431
+          ]
+        },
+        {
+          "state": 4,
+          "energy_eV": 4.2913,
+          "wavelength_nm": 288.92,
+          "oscillator_strength": 0.002,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": -0.0533,
+            "y_au": 0.1278,
+            "z_au": -0.0049
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.0020163744682800333,
+            0.002020332520576953
+          ]
+        },
+        {
+          "state": 5,
+          "energy_eV": 4.5439,
+          "wavelength_nm": 272.86,
+          "oscillator_strength": 0.204,
+          "identity": "root index, not a tracked electronic state",
+          "transition_dipole_au": {
+            "x_au": 0.7852,
+            "y_au": 0.1955,
+            "z_au": 1.0851
+          },
+          "length_gauge_interval_compatible": true,
+          "length_gauge_f_interval_eV": [
+            0.20394181482952306,
+            0.20399229805582458
+          ]
+        }
+      ],
+      "scf": {
+        "method": "RCAM-B3LYP",
+        "energy_ha": -1866.356003,
+        "scf_done_count": 1
+      },
+      "training_eligible": false,
+      "dft": {
+        "scf": {
+          "method": "RB3LYP",
+          "energy_ha": -1866.89891978,
+          "scf_done_count": 14
+        },
+        "stationary": true,
+        "route_b3lyp_631gd": true,
+        "status": "ANGLE_HELD",
+        "input_angle_deg": 89.99995932849909,
+        "final_angle_deg": 89.99998559146738,
+        "periodic_deviation_deg": 2.6262968276569154e-05,
+        "atoms_1based": [
+          26,
+          12,
+          11,
+          3
+        ]
+      },
+      "dipole_checks_passed": 5,
+      "dipole_checks": 5
+    }
+  ],
+  "interactions": [
+    {
+      "panel": "P2",
+      "nominal_deg": 0,
+      "status": "ROOT_ORDER_INTERACTION",
+      "actual_final_angles_deg": {
+        "00": 3.7228591242109724e-05,
+        "10": 0.0007027629646914743,
+        "01": 0.0007397838321838134,
+        "11": 0.04976077590539939
+      },
+      "max_angle_spread_deg": 0.049723547314157276,
+      "I_E0_eV": -0.3352918984819553,
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": 0.4921000000000002,
+          "I_oscillator_strength": 0.021900000000000003
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.5017999999999994,
+          "I_oscillator_strength": -0.0713
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.28359999999999985,
+          "I_oscillator_strength": 0.1761
+        },
+        {
+          "state": 4,
+          "I_energy_eV": 0.2132999999999985,
+          "I_oscillator_strength": -0.0654
+        },
+        {
+          "state": 5,
+          "I_energy_eV": 0.3545999999999996,
+          "I_oscillator_strength": -0.05769999999999999
+        }
+      ],
+      "note": "Four-cell contrast across different formulas. Not a pure-electronic decomposition and not state-tracked.",
+      "training_eligible": false
+    },
+    {
+      "panel": "P2",
+      "nominal_deg": 90,
+      "status": "ROOT_ORDER_INTERACTION",
+      "actual_final_angles_deg": {
+        "00": 89.99985677235371,
+        "10": 89.99989637421798,
+        "01": 90.00001152204582,
+        "11": 90.00007057159326
+      },
+      "max_angle_spread_deg": 0.00021379923954611968,
+      "I_E0_eV": -0.003590814521885477,
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": 0.4325999999999999,
+          "I_oscillator_strength": 0.0018
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.4652000000000003,
+          "I_oscillator_strength": 0.0223
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.09300000000000086,
+          "I_oscillator_strength": 0.02890000000000001
+        },
+        {
+          "state": 4,
+          "I_energy_eV": 0.06820000000000004,
+          "I_oscillator_strength": -0.0681
+        },
+        {
+          "state": 5,
+          "I_energy_eV": 0.03360000000000074,
+          "I_oscillator_strength": 0.0021000000000000463
+        }
+      ],
+      "note": "Four-cell contrast across different formulas. Not a pure-electronic decomposition and not state-tracked.",
+      "training_eligible": false
+    },
+    {
+      "panel": "P3",
+      "nominal_deg": 0,
+      "status": "INCOMPLETE"
+    },
+    {
+      "panel": "P3",
+      "nominal_deg": 90,
+      "status": "ROOT_ORDER_INTERACTION",
+      "actual_final_angles_deg": {
+        "00": 90.00017637785197,
+        "10": 90.00012042333049,
+        "01": 89.99998559146738,
+        "11": 90.00006982486941
+      },
+      "max_angle_spread_deg": 0.00019078638459291142,
+      "I_E0_eV": 0.015398107141663786,
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": -0.0053000000000005265,
+          "I_oscillator_strength": 0.00019999999999999993
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.0034000000000000696,
+          "I_oscillator_strength": -0.002599999999999991
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.04640000000000022,
+          "I_oscillator_strength": 0.0018000000000000002
+        },
+        {
+          "state": 4,
+          "I_energy_eV": -0.06479999999999908,
+          "I_oscillator_strength": -0.00020000000000000004
+        },
+        {
+          "state": 5,
+          "I_energy_eV": -0.003100000000000769,
+          "I_oscillator_strength": 0.05150000000000002
+        }
+      ],
+      "note": "Four-cell contrast across different formulas. Not a pure-electronic decomposition and not state-tracked.",
+      "training_eligible": false
+    }
+  ]
+}

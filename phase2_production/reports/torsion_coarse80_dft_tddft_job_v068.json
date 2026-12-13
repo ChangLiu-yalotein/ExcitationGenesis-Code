@@ -1,0 +1,10 @@
+{
+  "schema": "eg-coarse80-dft-tddft-submit-v068",
+  "job_id": "43523447",
+  "array": "1-80",
+  "precondition": "80/80 PM6 ANGLE_HELD versus actual input dihedral, tolerance 0.2 deg",
+  "max_pm6_periodic_deviation_deg": 0.00034153734438291394,
+  "script": "phase2_production/slurm/torsion_coarse_dft_td_v068.sbatch",
+  "training_eligible": false,
+  "note": "Does not repeat 0 or 90 degree points. TDDFT starts only after the DFT angle gate."
+}

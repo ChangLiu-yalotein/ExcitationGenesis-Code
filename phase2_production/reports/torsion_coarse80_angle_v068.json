@@ -1,0 +1,1371 @@
+{
+  "schema": "eg-coarse80-angle-v068",
+  "training_eligible": false,
+  "angle_tolerance_deg": 0.2,
+  "comparison": "final optimized dihedral versus the actual input dihedral, not the nominal grid label",
+  "summary": {
+    "ANGLE_HELD": 80
+  },
+  "records": [
+    {
+      "name": "D191_A709_a030",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 30.05000015697785,
+      "final_angle_deg": 30.04989905025649,
+      "periodic_deviation_deg": 0.00010110672135965615,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a060",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000001474902,
+      "final_angle_deg": 60.000069727892765,
+      "periodic_deviation_deg": 6.971314374482063e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a120",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 120.00000000949964,
+      "final_angle_deg": 119.99996802424282,
+      "periodic_deviation_deg": 3.198525683956177e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a150",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 150.00000008339393,
+      "final_angle_deg": 149.99989547748947,
+      "periodic_deviation_deg": 0.00010460590445404705,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a180",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 179.95001908089648,
+      "final_angle_deg": 179.94993810225301,
+      "periodic_deviation_deg": 8.097864346723327e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a210",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -149.9499994959626,
+      "final_angle_deg": -149.94984124770448,
+      "periodic_deviation_deg": 0.00015824825811705523,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a240",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -120.000000247768,
+      "final_angle_deg": -119.99995518923465,
+      "periodic_deviation_deg": 4.505853334535459e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a270",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.99999992327305,
+      "final_angle_deg": -89.99993790627522,
+      "periodic_deviation_deg": 6.201699784469383e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a300",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.00000013237062,
+      "final_angle_deg": -60.000203612454015,
+      "periodic_deviation_deg": 0.00020348008339965418,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A709_a330",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.00000003635975,
+      "final_angle_deg": -30.000202999083083,
+      "periodic_deviation_deg": 0.00020296272333553134,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D191_A711_a030",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 30.050002983215883,
+      "final_angle_deg": 30.05010041825377,
+      "periodic_deviation_deg": 9.743503790105024e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a060",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000010199757,
+      "final_angle_deg": 60.000341639341954,
+      "periodic_deviation_deg": 0.00034153734438291394,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a120",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 119.99999971075233,
+      "final_angle_deg": 119.99993162648232,
+      "periodic_deviation_deg": 6.80842700262474e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a150",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 149.99999991779032,
+      "final_angle_deg": 149.99992519901235,
+      "periodic_deviation_deg": 7.47187779666092e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a180",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 179.95003188818546,
+      "final_angle_deg": 179.94993971349962,
+      "periodic_deviation_deg": 9.217468584665767e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a210",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -150.04996581711117,
+      "final_angle_deg": -150.050008983346,
+      "periodic_deviation_deg": 4.316623483191506e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a240",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -119.9499999515333,
+      "final_angle_deg": -119.94991649184469,
+      "periodic_deviation_deg": 8.34596885965766e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a270",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.99999987767465,
+      "final_angle_deg": -90.00010988101577,
+      "periodic_deviation_deg": 0.00011000334112054588,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a300",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.000000118224435,
+      "final_angle_deg": -60.00012769322279,
+      "periodic_deviation_deg": 0.00012757499834492592,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D191_A711_a330",
+      "atoms_1based": [
+        7,
+        9,
+        10,
+        11
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.04999982176241,
+      "final_angle_deg": -30.049928738844166,
+      "periodic_deviation_deg": 7.10829182537509e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A709_a030",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 30.05000025646951,
+      "final_angle_deg": 30.050122097739926,
+      "periodic_deviation_deg": 0.00012184127041336978,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a060",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 59.999999736687876,
+      "final_angle_deg": 60.00005955340523,
+      "periodic_deviation_deg": 5.9816717339344905e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a120",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 119.99999991367208,
+      "final_angle_deg": 119.99990945722944,
+      "periodic_deviation_deg": 9.045644264915609e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a150",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 149.99999991638006,
+      "final_angle_deg": 149.99990508694177,
+      "periodic_deviation_deg": 9.482943829652868e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a180",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -179.9500013042871,
+      "final_angle_deg": -179.9499961881194,
+      "periodic_deviation_deg": 5.116167699270591e-06,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a210",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -150.04999087585355,
+      "final_angle_deg": -150.04986351438015,
+      "periodic_deviation_deg": 0.00012736147340319803,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a240",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -120.00000007924179,
+      "final_angle_deg": -119.99984654594736,
+      "periodic_deviation_deg": 0.00015353329442291397,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a270",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -90.00000026358482,
+      "final_angle_deg": -89.99984900216133,
+      "periodic_deviation_deg": 0.00015126142349686234,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a300",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.00000020842358,
+      "final_angle_deg": -59.99996210453734,
+      "periodic_deviation_deg": 3.810388625424821e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A709_a330",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -29.999999867247972,
+      "final_angle_deg": -30.000199586334134,
+      "periodic_deviation_deg": 0.0001997190861686704,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D218_A711_a030",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 29.94999967226465,
+      "final_angle_deg": 29.949966584594144,
+      "periodic_deviation_deg": 3.3087670516351864e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a060",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000008665991,
+      "final_angle_deg": 60.000010470498765,
+      "periodic_deviation_deg": 1.0383838855432259e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a120",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 120.00000004689502,
+      "final_angle_deg": 120.00009411509468,
+      "periodic_deviation_deg": 9.406819964397073e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a150",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 149.94999999398044,
+      "final_angle_deg": 149.94987358577072,
+      "periodic_deviation_deg": 0.00012640820972364963,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a180",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 179.95000036435545,
+      "final_angle_deg": 179.94998324331854,
+      "periodic_deviation_deg": 1.712103690465483e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a210",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -149.99999995846125,
+      "final_angle_deg": -149.99977134583415,
+      "periodic_deviation_deg": 0.00022861262709739094,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a240",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -120.00000015003299,
+      "final_angle_deg": -119.99992967471026,
+      "periodic_deviation_deg": 7.047532272963508e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a270",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.99999990918701,
+      "final_angle_deg": -90.00003356623297,
+      "periodic_deviation_deg": 3.365704594671115e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a300",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.00000008402666,
+      "final_angle_deg": -60.0000812984705,
+      "periodic_deviation_deg": 8.12144438384621e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D218_A711_a330",
+      "atoms_1based": [
+        6,
+        16,
+        17,
+        18
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.050000801907224,
+      "final_angle_deg": -30.05000420164753,
+      "periodic_deviation_deg": 3.3997403079411015e-06,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 42
+    },
+    {
+      "name": "D330_A709_a030",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 30.049998275634216,
+      "final_angle_deg": 30.050114889088984,
+      "periodic_deviation_deg": 0.00011661345476454699,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a060",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000006002912,
+      "final_angle_deg": 59.999884167506146,
+      "periodic_deviation_deg": 0.00011589252298449537,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a120",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 120.00000010773134,
+      "final_angle_deg": 119.99998467247752,
+      "periodic_deviation_deg": 1.543525382885491e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a150",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 150.00000025946036,
+      "final_angle_deg": 149.9998737186103,
+      "periodic_deviation_deg": 0.00012654085006147398,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a180",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -179.95000023551145,
+      "final_angle_deg": -179.95002380919522,
+      "periodic_deviation_deg": 2.3573683762379005e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a210",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -149.94999927136982,
+      "final_angle_deg": -149.94987285290983,
+      "periodic_deviation_deg": 0.000126418459984734,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a240",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -120.00000013937839,
+      "final_angle_deg": -120.00010588780525,
+      "periodic_deviation_deg": 0.00010574842684718533,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a270",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.99999978170415,
+      "final_angle_deg": -90.00014283352921,
+      "periodic_deviation_deg": 0.00014305182506291203,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a300",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -59.99999992056156,
+      "final_angle_deg": -60.00007756737124,
+      "periodic_deviation_deg": 7.764680970012705e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A709_a330",
+      "atoms_1based": [
+        6,
+        8,
+        9,
+        10
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -29.99999996952585,
+      "final_angle_deg": -30.000104386174172,
+      "periodic_deviation_deg": 0.00010441664832683273,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D330_A711_a030",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 29.99999973046489,
+      "final_angle_deg": 30.00013076217387,
+      "periodic_deviation_deg": 0.00013103170897466043,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a060",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000015290084,
+      "final_angle_deg": 60.00006131426291,
+      "periodic_deviation_deg": 6.116136205491784e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a120",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 119.99999987041546,
+      "final_angle_deg": 120.0000106736483,
+      "periodic_deviation_deg": 1.0803232839862176e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a150",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 149.9499995444416,
+      "final_angle_deg": 149.94989410528217,
+      "periodic_deviation_deg": 0.00010543915942662352,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a180",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -179.9499988815494,
+      "final_angle_deg": -179.94990466620968,
+      "periodic_deviation_deg": 9.421533971476492e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a210",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -150.00000006879483,
+      "final_angle_deg": -149.99992737275295,
+      "periodic_deviation_deg": 7.269604188309131e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a240",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -120.00000017891257,
+      "final_angle_deg": -120.00000536353268,
+      "periodic_deviation_deg": 5.184620107456794e-06,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a270",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.9999998222824,
+      "final_angle_deg": -90.00012311934552,
+      "periodic_deviation_deg": 0.00012329706311220434,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a300",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.00000020758644,
+      "final_angle_deg": -60.00001774741646,
+      "periodic_deviation_deg": 1.7539830025725678e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D330_A711_a330",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.050000734942685,
+      "final_angle_deg": -30.05007181199853,
+      "periodic_deviation_deg": 7.107705584985524e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A709_a030",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 29.950000592057314,
+      "final_angle_deg": 29.949892125926468,
+      "periodic_deviation_deg": 0.00010846613085391255,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a060",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 59.99999991459546,
+      "final_angle_deg": 60.000073577740025,
+      "periodic_deviation_deg": 7.366314457613043e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a120",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 119.99999993078306,
+      "final_angle_deg": 119.99980943308158,
+      "periodic_deviation_deg": 0.00019049770148171774,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a150",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 150.0000000180524,
+      "final_angle_deg": 149.9999433710897,
+      "periodic_deviation_deg": 5.66469626903654e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a180",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -179.95000110527354,
+      "final_angle_deg": -179.9499528176536,
+      "periodic_deviation_deg": 4.82876199328075e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a210",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -149.94999922068288,
+      "final_angle_deg": -149.94991580643108,
+      "periodic_deviation_deg": 8.341425180447004e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a240",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -119.99999983868786,
+      "final_angle_deg": -120.00001849626656,
+      "periodic_deviation_deg": 1.8657578721104073e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a270",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -90.00000024600331,
+      "final_angle_deg": -90.00008653903353,
+      "periodic_deviation_deg": 8.62930302218956e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a300",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -59.9999997808016,
+      "final_angle_deg": -60.00005637525798,
+      "periodic_deviation_deg": 5.659445636752025e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A709_a330",
+      "atoms_1based": [
+        5,
+        15,
+        16,
+        17
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.000000065106857,
+      "final_angle_deg": -30.000148259594294,
+      "periodic_deviation_deg": 0.00014819448745129193,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 34
+    },
+    {
+      "name": "D348_A711_a030",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 30.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 30.050000177532375,
+      "final_angle_deg": 30.050030707236605,
+      "periodic_deviation_deg": 3.052970421890677e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a060",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 60.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 60.00000011244717,
+      "final_angle_deg": 60.000112991249516,
+      "periodic_deviation_deg": 0.0001128788023549987,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a120",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 120.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 119.99999988836545,
+      "final_angle_deg": 119.99991637189451,
+      "periodic_deviation_deg": 8.351647093718384e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a150",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 150.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": 149.9999998402235,
+      "final_angle_deg": 149.9998530359291,
+      "periodic_deviation_deg": 0.00014680429438840292,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a180",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 180.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -179.94999975140058,
+      "final_angle_deg": -179.95003333651917,
+      "periodic_deviation_deg": 3.358511858664315e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a210",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 210.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -150.05000040345485,
+      "final_angle_deg": -150.0499198016796,
+      "periodic_deviation_deg": 8.060177523816492e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a240",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 240.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -119.99999990549765,
+      "final_angle_deg": -120.00005245042992,
+      "periodic_deviation_deg": 5.254493225947954e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a270",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 270.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -89.99999978938224,
+      "final_angle_deg": -89.99999622080483,
+      "periodic_deviation_deg": 3.5685774264493375e-06,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a300",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 300.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -60.00000025142685,
+      "final_angle_deg": -60.00014767180844,
+      "periodic_deviation_deg": 0.00014742038160875381,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    },
+    {
+      "name": "D348_A711_a330",
+      "atoms_1based": [
+        26,
+        12,
+        11,
+        3
+      ],
+      "nominal_target_deg": 330.0,
+      "training_eligible": false,
+      "status": "ANGLE_HELD",
+      "input_angle_deg": -30.05000021338129,
+      "final_angle_deg": -30.050039334920342,
+      "periodic_deviation_deg": 3.9121539060715804e-05,
+      "angle_tolerance_deg": 0.2,
+      "n_atoms": 38
+    }
+  ]
+}

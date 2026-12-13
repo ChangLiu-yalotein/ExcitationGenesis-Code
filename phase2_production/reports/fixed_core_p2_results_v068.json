@@ -1,0 +1,678 @@
+{
+  "schema": "eg-fixed-core-p2-v068",
+  "training_eligible": false,
+  "reference": "D330_A709 constrained B3LYP geometry at 74.523 degrees; not a pure-electronic decomposition",
+  "records": [
+    {
+      "cell": "00",
+      "molecule_id": "D330_A709",
+      "core_indices_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        8
+      ],
+      "training_eligible": false,
+      "freeze_list_matches_record": true,
+      "status": "NORMAL_TERMINATION",
+      "dft_scf": {
+        "method": "RB3LYP",
+        "energy_ha": -1528.63916843,
+        "scf_done_count": 5
+      },
+      "route_b3lyp_631gd": true,
+      "core_internal_distance_change_vs_dft_input_A": 0.0,
+      "core_proper_rigid_max_vs_dft_input_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_dft_input_A": 1.89529924448224e-15,
+      "core_internal_distance_change_vs_reference_A": 0.0,
+      "core_proper_rigid_max_vs_reference_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_reference_A": 1.89529924448224e-15,
+      "n_core_atoms": 23,
+      "tddft": {
+        "status": "NORMAL_TERMINATION",
+        "n_states": 5,
+        "unique_s1_s5_block": true,
+        "states": [
+          {
+            "state": 1,
+            "energy_eV": 2.5242,
+            "wavelength_nm": 491.19,
+            "oscillator_strength": 0.0156,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.365,
+              "y_au": 0.3399,
+              "z_au": -0.0533
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.015554260299319384,
+              0.015564254387212402
+            ]
+          },
+          {
+            "state": 2,
+            "energy_eV": 4.1466,
+            "wavelength_nm": 299.0,
+            "oscillator_strength": 0.0392,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.1711,
+              "y_au": -0.5859,
+              "z_au": 0.1145
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.03917024105478031,
+              0.03918889302154323
+            ]
+          },
+          {
+            "state": 3,
+            "energy_eV": 4.1849,
+            "wavelength_nm": 296.27,
+            "oscillator_strength": 0.0756,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.6747,
+              "y_au": -0.459,
+              "z_au": -0.2679
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.07561682774223326,
+              0.07564737569759963
+            ]
+          },
+          {
+            "state": 4,
+            "energy_eV": 4.2586,
+            "wavelength_nm": 291.14,
+            "oscillator_strength": 0.0258,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.3131,
+              "y_au": 0.2637,
+              "z_au": 0.2831
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.02583575761685925,
+              0.025854307829942972
+            ]
+          },
+          {
+            "state": 5,
+            "energy_eV": 4.5832,
+            "wavelength_nm": 270.52,
+            "oscillator_strength": 0.1695,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.2658,
+              "y_au": 0.9403,
+              "z_au": -0.7447
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.16946031367841927,
+              0.16950782125428523
+            ]
+          }
+        ],
+        "scf": {
+          "method": "RCAM-B3LYP",
+          "energy_ha": -1528.10977277,
+          "scf_done_count": 1
+        },
+        "dipole_checks": 5,
+        "dipole_checks_passed": 5,
+        "route_cam_b3lyp": true
+      }
+    },
+    {
+      "cell": "01",
+      "molecule_id": "D330_A711",
+      "core_indices_1based": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        8
+      ],
+      "training_eligible": false,
+      "freeze_list_matches_record": true,
+      "status": "NORMAL_TERMINATION",
+      "dft_scf": {
+        "method": "RB3LYP",
+        "energy_ha": -1543.92819071,
+        "scf_done_count": 9
+      },
+      "route_b3lyp_631gd": true,
+      "core_internal_distance_change_vs_dft_input_A": 0.0,
+      "core_proper_rigid_max_vs_dft_input_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_dft_input_A": 1.89529924448224e-15,
+      "core_internal_distance_change_vs_reference_A": 0.0,
+      "core_proper_rigid_max_vs_reference_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_reference_A": 1.89529924448224e-15,
+      "n_core_atoms": 23,
+      "tddft": {
+        "status": "NORMAL_TERMINATION",
+        "n_states": 5,
+        "unique_s1_s5_block": true,
+        "states": [
+          {
+            "state": 1,
+            "energy_eV": 2.5833,
+            "wavelength_nm": 479.95,
+            "oscillator_strength": 0.0161,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.3684,
+              "y_au": 0.3451,
+              "z_au": 0.0061
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.01612449575188186,
+              0.01613422877347213
+            ]
+          },
+          {
+            "state": 2,
+            "energy_eV": 3.8927,
+            "wavelength_nm": 318.51,
+            "oscillator_strength": 0.1202,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.57,
+              "y_au": -0.5924,
+              "z_au": -0.7646
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.12018851581541336,
+              0.12022835922650231
+            ]
+          },
+          {
+            "state": 3,
+            "energy_eV": 4.1214,
+            "wavelength_nm": 300.83,
+            "oscillator_strength": 0.0396,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.3719,
+              "y_au": -0.4521,
+              "z_au": 0.2225
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.03959138068867247,
+              0.039613475117320766
+            ]
+          },
+          {
+            "state": 4,
+            "energy_eV": 4.3401,
+            "wavelength_nm": 285.67,
+            "oscillator_strength": 0.0082,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.048,
+              "y_au": 0.0423,
+              "z_au": -0.2695
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.008154132595319887,
+              0.008161972106517083
+            ]
+          },
+          {
+            "state": 5,
+            "energy_eV": 4.5697,
+            "wavelength_nm": 271.32,
+            "oscillator_strength": 0.174,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.311,
+              "y_au": 0.9881,
+              "z_au": -0.6935
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.17395531243492451,
+              0.17400373621637352
+            ]
+          }
+        ],
+        "scf": {
+          "method": "RCAM-B3LYP",
+          "energy_ha": -1543.37130476,
+          "scf_done_count": 1
+        },
+        "dipole_checks": 5,
+        "dipole_checks_passed": 5,
+        "route_cam_b3lyp": true
+      }
+    },
+    {
+      "cell": "10",
+      "molecule_id": "D191_A709",
+      "core_indices_1based": [
+        22,
+        23,
+        24,
+        25,
+        20,
+        21,
+        9,
+        7,
+        8,
+        1,
+        4,
+        5,
+        6,
+        26,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        10
+      ],
+      "training_eligible": false,
+      "freeze_list_matches_record": true,
+      "status": "NORMAL_TERMINATION",
+      "dft_scf": {
+        "method": "RB3LYP",
+        "energy_ha": -1543.92769445,
+        "scf_done_count": 5
+      },
+      "route_b3lyp_631gd": true,
+      "core_internal_distance_change_vs_dft_input_A": 0.0,
+      "core_proper_rigid_max_vs_dft_input_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_dft_input_A": 1.89529924448224e-15,
+      "core_internal_distance_change_vs_reference_A": 0.0,
+      "core_proper_rigid_max_vs_reference_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_reference_A": 1.89529924448224e-15,
+      "n_core_atoms": 23,
+      "tddft": {
+        "status": "NORMAL_TERMINATION",
+        "n_states": 5,
+        "unique_s1_s5_block": true,
+        "states": [
+          {
+            "state": 1,
+            "energy_eV": 2.4488,
+            "wavelength_nm": 506.31,
+            "oscillator_strength": 0.0153,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.3546,
+              "y_au": 0.3542,
+              "z_au": -0.0617
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.015294002785510775,
+              0.015303872689383812
+            ]
+          },
+          {
+            "state": 2,
+            "energy_eV": 3.909,
+            "wavelength_nm": 317.18,
+            "oscillator_strength": 0.0029,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.1577,
+              "y_au": -0.0666,
+              "z_au": -0.0231
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.0028551864051225375,
+              0.0028599981449575836
+            ]
+          },
+          {
+            "state": 3,
+            "energy_eV": 4.1723,
+            "wavelength_nm": 297.16,
+            "oscillator_strength": 0.0489,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.0218,
+              "y_au": 0.6911,
+              "z_au": 0.0012
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.048862821613040314,
+              0.0488785919103203
+            ]
+          },
+          {
+            "state": 4,
+            "energy_eV": 4.195,
+            "wavelength_nm": 295.55,
+            "oscillator_strength": 0.0836,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.7336,
+              "y_au": -0.3743,
+              "z_au": -0.3674
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.08356632962377475,
+              0.08359864702477803
+            ]
+          },
+          {
+            "state": 5,
+            "energy_eV": 4.5481,
+            "wavelength_nm": 272.61,
+            "oscillator_strength": 0.1784,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.2858,
+              "y_au": -1.0306,
+              "z_au": 0.6759
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.1783314813176187,
+              0.17837980182065913
+            ]
+          }
+        ],
+        "scf": {
+          "method": "RCAM-B3LYP",
+          "energy_ha": -1543.3708454,
+          "scf_done_count": 1
+        },
+        "dipole_checks": 5,
+        "dipole_checks_passed": 5,
+        "route_cam_b3lyp": true
+      }
+    },
+    {
+      "cell": "11",
+      "molecule_id": "D191_A711",
+      "core_indices_1based": [
+        23,
+        24,
+        25,
+        26,
+        21,
+        22,
+        9,
+        7,
+        8,
+        1,
+        4,
+        5,
+        6,
+        27,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        10
+      ],
+      "training_eligible": false,
+      "freeze_list_matches_record": true,
+      "status": "NORMAL_TERMINATION",
+      "dft_scf": {
+        "method": "RB3LYP",
+        "energy_ha": -1559.21627964,
+        "scf_done_count": 9
+      },
+      "route_b3lyp_631gd": true,
+      "core_internal_distance_change_vs_dft_input_A": 0.0,
+      "core_proper_rigid_max_vs_dft_input_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_dft_input_A": 1.89529924448224e-15,
+      "core_internal_distance_change_vs_reference_A": 0.0,
+      "core_proper_rigid_max_vs_reference_A": 3.2406343207394936e-15,
+      "core_proper_rigid_rms_vs_reference_A": 1.89529924448224e-15,
+      "n_core_atoms": 23,
+      "tddft": {
+        "status": "NORMAL_TERMINATION",
+        "n_states": 5,
+        "unique_s1_s5_block": true,
+        "states": [
+          {
+            "state": 1,
+            "energy_eV": 2.511,
+            "wavelength_nm": 493.76,
+            "oscillator_strength": 0.0156,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.3569,
+              "y_au": 0.3558,
+              "z_au": -0.0024
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.015619540739154699,
+              0.015628961327979144
+            ]
+          },
+          {
+            "state": 2,
+            "energy_eV": 3.8711,
+            "wavelength_nm": 320.28,
+            "oscillator_strength": 0.1146,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.5653,
+              "y_au": -0.5924,
+              "z_au": -0.7336
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.11461116544149128,
+              0.11465000088469925
+            ]
+          },
+          {
+            "state": 3,
+            "energy_eV": 4.0263,
+            "wavelength_nm": 307.94,
+            "oscillator_strength": 0.0047,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.004,
+              "y_au": 0.1132,
+              "z_au": 0.187
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.004711979511891074,
+              0.004718098029448206
+            ]
+          },
+          {
+            "state": 4,
+            "energy_eV": 4.155,
+            "wavelength_nm": 298.4,
+            "oscillator_strength": 0.0374,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": 0.374,
+              "y_au": -0.4244,
+              "z_au": 0.2182
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.037409537512757315,
+              0.03743113520848613
+            ]
+          },
+          {
+            "state": 5,
+            "energy_eV": 4.5398,
+            "wavelength_nm": 273.11,
+            "oscillator_strength": 0.1863,
+            "identity": "root index, not a tracked electronic state",
+            "transition_dipole_au": {
+              "x_au": -0.3413,
+              "y_au": 1.0749,
+              "z_au": -0.635
+            },
+            "length_gauge_interval_compatible": true,
+            "length_gauge_f_interval_eV": [
+              0.18628716595855652,
+              0.18633689807202797
+            ]
+          }
+        ],
+        "scf": {
+          "method": "RCAM-B3LYP",
+          "energy_ha": -1558.6319413,
+          "scf_done_count": 1
+        },
+        "dipole_checks": 5,
+        "dipole_checks_passed": 5,
+        "route_cam_b3lyp": true
+      }
+    }
+  ],
+  "pairwise_core": [
+    {
+      "cells": [
+        "00",
+        "01"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    },
+    {
+      "cells": [
+        "00",
+        "10"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    },
+    {
+      "cells": [
+        "00",
+        "11"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    },
+    {
+      "cells": [
+        "01",
+        "10"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    },
+    {
+      "cells": [
+        "01",
+        "11"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    },
+    {
+      "cells": [
+        "10",
+        "11"
+      ],
+      "internal_distance_change_A": 0.0,
+      "proper_rigid_max_A": 3.2406343207394936e-15,
+      "proper_rigid_rms_A": 1.89529924448224e-15
+    }
+  ],
+  "interaction": {
+    "panel": "P2",
+    "reference": "shared 74.523 degree core, not the 0/90 torsion grid",
+    "status": "ROOT_ORDER_INTERACTION",
+    "I_E0_eV": 0.011893824819708243,
+    "states": [
+      {
+        "state": 1,
+        "I_energy_eV": 0.0031000000000003247,
+        "I_oscillator_strength": -0.00020000000000000226
+      },
+      {
+        "state": 2,
+        "I_energy_eV": 0.21600000000000064,
+        "I_oscillator_strength": 0.03069999999999999
+      },
+      {
+        "state": 3,
+        "I_energy_eV": -0.08250000000000046,
+        "I_oscillator_strength": -0.008199999999999999
+      },
+      {
+        "state": 4,
+        "I_energy_eV": -0.12149999999999928,
+        "I_oscillator_strength": -0.02859999999999999
+      },
+      {
+        "state": 5,
+        "I_energy_eV": 0.005199999999999427,
+        "I_oscillator_strength": 0.003400000000000014
+      }
+    ],
+    "note": "Fixed-core four-cell contrast. Not a pure-electronic decomposition and not state-tracked.",
+    "training_eligible": false
+  }
+}
