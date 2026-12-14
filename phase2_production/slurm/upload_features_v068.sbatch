@@ -8,6 +8,9 @@
 #SBATCH --output=/home/h3/yali862c/ExcitationGenesis/phase2_production/logs/%x_%j.out
 #SBATCH --error=/home/h3/yali862c/ExcitationGenesis/phase2_production/logs/%x_%j.err
 set -euo pipefail
+# Retired by V0.7.6. New Genesis archives go to Quark through release_v0.7.6/upload_quark.py.
+echo "Baidu incremental upload is retired. Use release_v0.7.6/upload_quark.py." >&2
+exit 1
 ROOT=/home/h3/yali862c/ExcitationGenesis
 WS=/data/horse/ws/yali862c-eg_phase2_20261212
 SRC=${WS}/features_v068

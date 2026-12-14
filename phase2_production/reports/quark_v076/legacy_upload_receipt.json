@@ -1,0 +1,52 @@
+{
+  "backend": "quark",
+  "root": "HPC_molecule_backup/ExcitationGenesis",
+  "folders": {
+    "01_Chemical_Genome": "~1cbWBOGtKpXwBebQr83iDEI5C9drEHL3G9YNkWABaxQisTdYjxPNqckjPVA0UgJMUXX6mMiCSXNgmMn7dA4k0TA|SGBR1Rln6sI",
+    "02_PM6_Features": "~1GDbNxYrtpkcWI1FMHSBjOz_blYS1pVTiYViYO0z8vwt5PY-mSXTytjVI8UjpWfpKuQtbfLUcitDxRwosngV2nM|Y1eBZDVwZTc",
+    "03_DFT_Features": "~1TJxwa0Zi5MQjR9MXm66Ifx-a6YONtK08QQd-8I4CfrhdqN6MpLFmRnwO-UFBfQmBQY8ILfPCtjhNF7GNfVKaJM|r-hrzZG2WDc",
+    "04_TDDFT_Features": "~1oUrRU1REAhoDOmCzy8pLbHojG6kZpnKBnIPm1SiCJzRiB_eRtVLzjgzrhEc3_JqhiSmn1tfa9cVZVMOrC8a4IM|TLoJv0mO1Y8",
+    "05_Spatial_Features": "~1GE0HVli-HtYvgN7txCU9vRiFSYYq36JpRi34iNAkPb8zz6KqgtZx9H535IzmkRqZEqKPgizROCH41430mSLWqs|YPUzz2MiIxU",
+    "06_Mechanism_Studies": "~1ll9vdSvLLiIdO7nlaTrZWgLXKmVC7xBHaAhl-irbQPtLqyxV8AlqQgCQ2TeFJXAH10-7wazMDdNm7bhwsCTm9s|foBGqVji8iM",
+    "07_Edit_Response": "~1MbiqlhOlFo4kLeY-tcdBCD0-0XPYbQNghinlFHpQtwZLhi9qvoHB-9b7thUuE1bJQursalgKgFT62SjCkNNqeg|v_Q24MKB2OQ",
+    "08_Material_Validation": "~1MCndai798Ww2Fa19NoAJMPTlW6uPtfNfIA10WnA0H3ZyTpn-3KzeboE0yh_brpMkhWgynHelNkig46Bslqz2os|QmNfOnhFBjE",
+    "09_Manifests_QA": "~1LJWw1hcKqMUSl5fQi2gS2o3RLowBLZGA0uLR1UwW6XK-jvY2pGAJ33xtaf78ThLg-QEGSmPV_XVUdNhaOcBM70|xxCQNC4MDUc",
+    "10_Legacy_Features": "~14w4fKaP5fv48vlEsS269w0iNn-BGTgueREYCJBVe3hA-L2lmDx91fP44clCE8mqU4jfnzOCECzWkWr8coH82uI|8JU110zbQSk"
+  },
+  "legacy_parent": "~14w4fKaP5fv48vlEsS269w0iNn-BGTgueREYCJBVe3hA-L2lmDx91fP44clCE8mqU4jfnzOCECzWkWr8coH82uI|8JU110zbQSk",
+  "uploaded": [
+    {
+      "name": "eg_features_pilot_v06.tar",
+      "bytes": 10240,
+      "sha256": "cf7bfe76bd6eec79dec1353001e38aad0737015dd53c5856947d91e65b8483f3",
+      "remote_size": 10240,
+      "remote_fid": "~1nQexqL8UbNEhq6HWHw6Epo4eIAHqYOJJp3TYVxi0iNhAwTPjvmFAwnVxqNTQ9bEpGkOwNGrkiEFITu5fgJG9oo|iHD1OFTeHk0"
+    },
+    {
+      "name": "eg_features_v068.tar",
+      "bytes": 61440,
+      "sha256": "9740672cb327cd3f4ad6d2d91070b4ec986230d9f022be42c01736bd7e8f5830",
+      "remote_size": 61440,
+      "remote_fid": "~1yBjppcPmeXI9hoj3CIUdO38UIiA8oN-ell0fTzOOcjhP66Pf5H9k_lJnvMyRZUPcOgUPy18tJrZpEfuhmhkawY|vkkSVRDr_cA"
+    },
+    {
+      "name": "features_pilot_v06.sha256",
+      "bytes": 97,
+      "sha256": "8e39acd3435b7e6182069314d624d6c17d2b98d67aed8a1f23d91e9116301289",
+      "remote_size": 97,
+      "remote_fid": "~1UjtP8wr_Y_EAiIgZiAhkkmhOczMpbGLFIzEEgnjEB9luKf-MA9otM54AuMARFG2Epq9DeqP-iaEQY683QB3JZk|7UC9FLb6AU0"
+    },
+    {
+      "name": "features_v068.sha256",
+      "bytes": 153,
+      "sha256": "91908d110c37cdb4de71e7026feb1d6f29f96f2a307a4ca640762c82b3291675",
+      "remote_size": 153,
+      "remote_fid": "~1qR9wI45j7QsjAAZblAYduScLbDCfeaZOUAEKKbZKJxP-GeehHC9xAR3s-vb0NMzi24xBSjWyTVG-co8d2bq7Fs|Zo2O5MMb1kY"
+    }
+  ],
+  "kept_on_baidu": [
+    "v05_finished.tar",
+    "v05_backup_manifest.sha256",
+    "v05_closeout.json"
+  ]
+}

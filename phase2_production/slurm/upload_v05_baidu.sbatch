@@ -8,6 +8,9 @@
 #SBATCH --output=/home/h3/yali862c/ExcitationGenesis/phase2_production/logs/%x_%j.out
 #SBATCH --error=/home/h3/yali862c/ExcitationGenesis/phase2_production/logs/%x_%j.err
 set -euo pipefail
+# Retired by V0.7.6. New Genesis archives go to Quark through release_v0.7.6/upload_quark.py.
+echo "Baidu incremental upload is retired. Use release_v0.7.6/upload_quark.py." >&2
+exit 1
 export BAIDUPCS_GO_CONFIG_DIR=/home/h3/yali862c/.local/state/excitationnexus-baidu-auth/.config/BaiduPCS-Go
 BAIDU=/home/h3/yali862c/software/baidupcs-v4.0.2-test/BaiduPCS-Go-v4.0.2-linux-amd64/BaiduPCS-Go
 ROOT=/data/horse/ws/yali862c-eg_phase2_20261212

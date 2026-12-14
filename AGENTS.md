@@ -46,17 +46,21 @@ For every new conformer and electronic state, keep the SMILES, donor/acceptor or
 ## Storage
 
 - HOME `/home/h3/yali862c/ExcitationGenesis`: code, Slurm scripts, protocols, light indexes, QA reports.
-- Phase 2 workspace `/data/horse/ws/yali862c-eg_phase2_20261212`: CHK, FCHK, cubes, large databases, Gaussian logs, scratch.
+- Phase 2 workspace `/data/horse/ws/yali862c-eg_phase2_20261212`: CHK, FCHK, cubes, large databases, Gaussian logs, scratch. Extend this workspace before 2027-01-11.
 - Commit and push code and light reports to `ChangLiu-yalotein/ExcitationGenesis-Code` on `main`. Do not `git add -A` and do not force-push.
-- Large batches go to Baidu only through an already authorized uploader, with a manifest and SHA256. Do not delete workspace files before the remote check succeeds. If Baidu is not logged in, say so and keep the files on the workspace.
+- From V0.7.6, new selected archives go only to Quark, under `HPC_molecule_backup/ExcitationGenesis/`. Do not start another Baidu upload. Historical Baidu objects stay where they are.
+- Do not edit ExcitationNexus upload scripts or its data. Do not print or commit Quark tokens.
 
 ## Selected-feature archive policy
 
-This section overrides every earlier instruction to upload raw Gaussian assets.
+This section overrides every earlier instruction to upload raw Gaussian assets or to add new Baidu archives.
 
-- CHK, FCHK, WFN, WFX, RWF, LOG, and GJF stay on `/data/horse/ws/yali862c-eg_phase2_20261212`. They are not a Baidu payload.
-- Baidu receives only checked derived records: JSON now, and later NPZ, Parquet, or cubes that pass their own QA.
-- The client and credential already used by ExcitationNexus are reused. The credential file stays in its private directory and is never committed.
-- A raw archive that already reached `/HPC_molecule_backup/ExcitationGenesis/v05_closeout_20261213/v05_finished.tar` is left in place. It is not deleted from either side.
-- Feature code lives in `release_v0.6/package_policy.py` and `release_v0.6/extract_scalars.py`. The REST18387 scripts are not edited.
-- V0.6.2 feature checks live in `release_v0.6.2/package_policy.py`. They refuse raw Gaussian suffixes and refuse a training row that is not a certified hetero pair.
+- CHK, FCHK, WFN, WFX, RWF, LOG, and GJF stay on `/data/horse/ws/yali862c-eg_phase2_20261212`. They are not a cloud payload.
+- Quark receives checked derived records: structures, certified PM6/DFT/TDDFT features, NTO and electron-hole derivatives, required cubes, K234, edit-response pairs, mechanism results, and QA manifests.
+- Use `release_v0.7.6/upload_quark.py`. It reuses `/home/h3/yali862c/.local/share/quarkclouddrive_official/skills/quarkclouddrive/scripts/quark-drive.cjs` and the saved config. Do not log in again or refresh the token.
+- The Quark tree is `01_Chemical_Genome` through `10_Legacy_Features`, beside the existing ExcitationNexus backup, not inside it.
+- Leave `v05_finished.tar` (13.78 GB), `v05_backup_manifest.sha256`, and `v05_closeout.json` on Baidu. Do not download that raw archive just to copy it.
+- Copy only the existing small selected-feature packs and their SHA256 files to `10_Legacy_Features`.
+- A remote size match and a local SHA256 are both required before an upload is called successful. Do not delete workspace files after upload.
+- Feature gates remain `release_v0.6/package_policy.py` and `release_v0.6.2/package_policy.py`. The REST18387 scripts are not edited.
+- The old `phase2_production/slurm/upload_*.sbatch` scripts now exit before contacting Baidu.
