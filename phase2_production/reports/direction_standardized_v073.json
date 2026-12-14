@@ -1,0 +1,293 @@
+{
+  "schema": "eg-direction-standardized-v073",
+  "training_eligible": false,
+  "state_identity": "ROOT_ORDER_NOT_STATE_TRACKING",
+  "cell_order": {
+    "00": "unedited donor, unedited acceptor",
+    "10": "F_to_OMe donor, unedited acceptor",
+    "01": "unedited donor, A709_to_A711",
+    "11": "both edited"
+  },
+  "panels": {
+    "P2": "D330_to_D191",
+    "P3": "D348_to_D218"
+  },
+  "historical_sign_note": "A historical atlas example used the opposite donor direction, which changes the sign of I. Original records were not overwritten.",
+  "quartets": [
+    {
+      "panel": "P2",
+      "nominal_angle_deg": 90,
+      "edit_direction": "F_to_OMe",
+      "I_definition": "y11-y10-y01+y00",
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": 0.4325999999999999,
+          "endpoints_eV": {
+            "00": 2.4942,
+            "10": 2.4222,
+            "01": 2.5188,
+            "11": 2.8794
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.4652000000000003,
+          "endpoints_eV": {
+            "00": 4.1337,
+            "10": 3.8729,
+            "01": 3.8439,
+            "11": 4.0483
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.09300000000000086,
+          "endpoints_eV": {
+            "00": 4.1909,
+            "10": 4.1739,
+            "01": 4.0916,
+            "11": 4.1676
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 4,
+          "I_energy_eV": 0.06820000000000004,
+          "endpoints_eV": {
+            "00": 4.221,
+            "10": 4.1805,
+            "01": 4.2962,
+            "11": 4.3239
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 5,
+          "I_energy_eV": 0.03360000000000074,
+          "endpoints_eV": {
+            "00": 4.5774,
+            "10": 4.5538,
+            "01": 4.5447,
+            "11": 4.5547
+          },
+          "identity": "root index, not a tracked electronic state"
+        }
+      ],
+      "I_S1_plus_S2_eV": 0.8978000000000002
+    },
+    {
+      "panel": "P2",
+      "nominal_angle_deg": 270,
+      "edit_direction": "F_to_OMe",
+      "I_definition": "y11-y10-y01+y00",
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": 0.43279999999999985,
+          "endpoints_eV": {
+            "00": 2.4937,
+            "10": 2.422,
+            "01": 2.5187,
+            "11": 2.8798
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.46470000000000056,
+          "endpoints_eV": {
+            "00": 4.1332,
+            "10": 3.8726,
+            "01": 3.8444,
+            "11": 4.0485
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.09260000000000002,
+          "endpoints_eV": {
+            "00": 4.191,
+            "10": 4.1738,
+            "01": 4.0918,
+            "11": 4.1672
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 4,
+          "I_energy_eV": 0.06960000000000033,
+          "endpoints_eV": {
+            "00": 4.2211,
+            "10": 4.1803,
+            "01": 4.2962,
+            "11": 4.325
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 5,
+          "I_energy_eV": 0.032699999999999285,
+          "endpoints_eV": {
+            "00": 4.5769,
+            "10": 4.5537,
+            "01": 4.5448,
+            "11": 4.5543
+          },
+          "identity": "root index, not a tracked electronic state"
+        }
+      ],
+      "I_S1_plus_S2_eV": 0.8975000000000004
+    },
+    {
+      "panel": "P3",
+      "nominal_angle_deg": 90,
+      "edit_direction": "F_to_OMe",
+      "I_definition": "y11-y10-y01+y00",
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": -0.0053000000000005265,
+          "endpoints_eV": {
+            "00": 2.8175,
+            "10": 2.6779,
+            "01": 2.7993,
+            "11": 2.6544
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.0034000000000000696,
+          "endpoints_eV": {
+            "00": 4.0582,
+            "10": 4.026,
+            "01": 3.7364,
+            "11": 3.7076
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.04640000000000022,
+          "endpoints_eV": {
+            "00": 4.2021,
+            "10": 4.1503,
+            "01": 4.1331,
+            "11": 4.1277
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 4,
+          "I_energy_eV": -0.06479999999999908,
+          "endpoints_eV": {
+            "00": 4.2501,
+            "10": 4.2014,
+            "01": 4.2913,
+            "11": 4.1778
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 5,
+          "I_energy_eV": -0.003100000000000769,
+          "endpoints_eV": {
+            "00": 4.6103,
+            "10": 4.5982,
+            "01": 4.5439,
+            "11": 4.5287
+          },
+          "identity": "root index, not a tracked electronic state"
+        }
+      ],
+      "I_S1_plus_S2_eV": -0.0019000000000004569
+    },
+    {
+      "panel": "P3",
+      "nominal_angle_deg": 270,
+      "edit_direction": "F_to_OMe",
+      "I_definition": "y11-y10-y01+y00",
+      "states": [
+        {
+          "state": 1,
+          "I_energy_eV": -0.006800000000000139,
+          "endpoints_eV": {
+            "00": 2.8148,
+            "10": 2.6792,
+            "01": 2.7968,
+            "11": 2.6544
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 2,
+          "I_energy_eV": 0.004300000000000637,
+          "endpoints_eV": {
+            "00": 4.0596,
+            "10": 4.0257,
+            "01": 3.7373,
+            "11": 3.7077
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 3,
+          "I_energy_eV": 0.046499999999999986,
+          "endpoints_eV": {
+            "00": 4.2006,
+            "10": 4.151,
+            "01": 4.1308,
+            "11": 4.1277
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 4,
+          "I_energy_eV": -0.06709999999999905,
+          "endpoints_eV": {
+            "00": 4.2477,
+            "10": 4.2025,
+            "01": 4.2901,
+            "11": 4.1778
+          },
+          "identity": "root index, not a tracked electronic state"
+        },
+        {
+          "state": 5,
+          "I_energy_eV": -0.0034999999999998366,
+          "endpoints_eV": {
+            "00": 4.6104,
+            "10": 4.5985,
+            "01": 4.5441,
+            "11": 4.5287
+          },
+          "identity": "root index, not a tracked electronic state"
+        }
+      ],
+      "I_S1_plus_S2_eV": -0.0024999999999995026
+    }
+  ],
+  "d191_a711_s1_eV": {
+    "fixed_core_74.523": 2.511,
+    "torsion_90": 2.8794,
+    "difference_eV": 0.36839999999999984,
+    "sources": [
+      "fixed_core_p2_results_v068.json",
+      "torsion_v070_after_43523447.json"
+    ],
+    "note": "Different geometry constraints. Not a continuous state path."
+  },
+  "fixed_core_file_present": true,
+  "fixed_core_top_keys": [
+    "schema",
+    "training_eligible",
+    "reference",
+    "records",
+    "pairwise_core",
+    "interaction"
+  ]
+}

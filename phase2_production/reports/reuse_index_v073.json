@@ -1,0 +1,25 @@
+{
+  "schema": "eg-reuse-index-v073",
+  "training_eligible": false,
+  "EGV03_039": {
+    "v05_dft": "INPUT_NEVER_WRITTEN",
+    "v06_dft": "NORMAL_TERMINATION stationary point",
+    "v06_tddft": "NORMAL_TERMINATION",
+    "geometry_inheritance": "lineage VERIFIED",
+    "action": "DO_NOT_RECOMPUTE"
+  },
+  "EGV03_048": {
+    "v05_dft": "INPUT_NEVER_WRITTEN",
+    "v06_dft": "NORMAL_TERMINATION stationary point",
+    "v06_tddft": "NORMAL_TERMINATION",
+    "geometry_inheritance": "lineage VERIFIED",
+    "action": "DO_NOT_RECOMPUTE"
+  },
+  "EGV04B_004": {
+    "dft": "link 9999 at step 432/432",
+    "checkpoint": "quantum_v05/dft/EGV04B_004/EGV04B_004_dft.chk",
+    "tddft": "NOT_STARTED",
+    "action": "LIMITED_RECOVERY_NOT_SUBMITTED"
+  },
+  "production_1000": "BLOCKED until an all-attempt graph index exists"
+}
