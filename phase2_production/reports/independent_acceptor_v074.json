@@ -1,0 +1,13 @@
+{
+  "schema": "eg-independent-acceptor-v074",
+  "certified_same_site_acceptor_pairs": 1,
+  "pair": "A709/A711",
+  "complete_historical_quartets": 2,
+  "quartets": [
+    "P2 D330/D191 with A709/A711",
+    "P3 D348/D218 with A709/A711"
+  ],
+  "new_gaussian_submitted": false,
+  "reason": "The current atlas does not yet certify 6-10 acceptor edits with different scaffolds and closed same-protocol quartets. No substitute panel was submitted.",
+  "training_eligible": false
+}

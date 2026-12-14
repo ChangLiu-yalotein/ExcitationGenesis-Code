@@ -1,0 +1,60 @@
+{
+  "schema": "eg-nto-s1-partial-v074",
+  "id": "D191_A711_a090",
+  "source": "Multiwfn 18/6 on the CAM-B3LYP log, before the second-state path was rejected",
+  "job": 43563971,
+  "parsed": {
+    "state": 1,
+    "reported_top_weight_count": 10,
+    "raw_top_weights": [
+      0.998845,
+      0.001103,
+      9.2e-05,
+      5.5e-05,
+      4.3e-05,
+      2.2e-05,
+      1.2e-05,
+      9e-06,
+      7e-06,
+      6e-06
+    ],
+    "reported_top_weight_sum": 1.0001939999999998,
+    "reported_all_weight_sum": 1.000194,
+    "reported_sum_difference": 2.220446049250313e-16,
+    "consistent_at_reported_precision": true,
+    "unreported_tail_weight": "unresolved_below_print_precision",
+    "top1_coverage": 0.9986512616552389,
+    "coverage_of_reported_all_sum": [
+      0.9986512616552389,
+      0.9997540477147433,
+      0.9998460298702052,
+      0.9999010192022747,
+      0.9999440108618928,
+      0.9999660065947206,
+      0.999978004267172,
+      0.9999870025215105,
+      0.999994001163774,
+      0.9999999999999998
+    ],
+    "topk_coverage_of_reported_all_sum": 0.9999999999999998,
+    "top_coverage_of_reported_sum": 0.9986512616552389,
+    "normalized_top_weights": [
+      0.9986512616552389,
+      0.0011027860595044562,
+      9.19821554618404e-05,
+      5.4989332069578505e-05,
+      4.2991659618034105e-05,
+      2.19957328278314e-05,
+      1.19976724515444e-05,
+      8.9982543386583e-06,
+      6.9986422634009e-06,
+      5.9988362257722e-06
+    ],
+    "excitation_coefficient_square_sum": 0.500117,
+    "deexcitation_coefficient_square_sum": -0.000118,
+    "normalization_status": "TDDFT_DEEXCITATION_PRESENT_SUM_NOT_FORCED_TO_ONE"
+  },
+  "hole_electron": "NOT_COMPUTED",
+  "training_eligible": false,
+  "note": "Only state 1 finished. Returning from NTO reloads the fchk and clears the excitation cache, so each later state must be given the log path again."
+}

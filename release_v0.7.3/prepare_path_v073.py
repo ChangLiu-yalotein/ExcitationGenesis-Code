@@ -100,6 +100,9 @@ def source_for(mode, cell):
 
 def main():
     mode, cell, out = sys.argv[1:]
+    if mode in {"forward85", "reverse80", "forward90", "reverse74523"}:
+        continue_hop(mode, cell, Path(out))
+        return
     if mode not in JOBS or cell not in CELLS:
         raise SystemExit("usage: prepare_path_v073.py forward80|reverse85 CELL OUT")
     target, _kind, _tag = JOBS[mode]
@@ -143,6 +146,59 @@ def main():
         "note": "First hop only. The next angle must start from this optimized geometry, not from the original seed.",
     }
     (work / "record.json").write_text(json.dumps(record, indent=2) + "\n")
+    print(work / f"{name}_dft.gjf")
+
+
+def continue_hop(mode, cell, work: Path):
+    previous, target = {
+        "forward85": ("forward80", 85.0),
+        "reverse80": ("reverse85", 80.0),
+        "forward90": ("forward85", 90.0),
+        "reverse74523": ("reverse80", 74.52313083991307),
+    }[mode]
+    molecule = CELLS[cell]
+    source = WS / "mechanism_v073" / previous / cell
+    record = json.loads((source / "record.json").read_text())
+    if record["molecule_id"] != molecule:
+        raise ValueError("continuation cell does not match the previous record")
+    ids = [int(i) for i in record["gaussian_torsion_indices_1based"]]
+    log = source / f"{molecule}_{previous}_dft.log"
+    last = final_opt(text(log))
+    rotated, original = rotate_side(last["xyz"], last["z"], ids, target)
+    if work.exists():
+        raise SystemExit(f"refusing to overwrite {work}")
+    name = f"{molecule}_{mode}"
+    work.mkdir(parents=True)
+    chk = (work / f"{name}_dft.chk").resolve()
+    lines = [
+        "%mem=16GB",
+        "%nprocshared=16",
+        f"%chk={chk}",
+        "#p B3LYP/6-31G(d) Opt=ModRedundant SCF=Converge=8 NoSymm",
+        "",
+        f"{molecule} {mode} continuation from {previous}; freeze the rotated homologous dihedral",
+        "",
+        "0 1",
+    ]
+    for atomic_number, coord in zip(last["z"], rotated):
+        x, y, z = coord
+        lines.append(f"{SYMBOL[int(atomic_number)]:2s}  {x:16.10f}  {y:16.10f}  {z:16.10f}")
+    lines.extend(["", "D " + " ".join(str(i) for i in ids) + " F", ""])
+    (work / f"{name}_dft.gjf").write_text("\n".join(lines) + "\n")
+    (work / "record.json").write_text(json.dumps({
+        "experiment": "P2_bidirectional_dihedral_continuation",
+        "mode": mode,
+        "cell": cell,
+        "molecule_id": molecule,
+        "edit_direction": "F_to_OMe",
+        "source_log": str(log),
+        "source_final_angle_degrees": original,
+        "target_dihedral_degrees": target,
+        "gaussian_torsion_indices_1based": ids,
+        "rotation_fragment": "distance-separated side used by the completed previous hop; historical binding indices differ and were not substituted",
+        "core_frozen": False,
+        "training_eligible": False,
+    }, indent=2) + "\n")
     print(work / f"{name}_dft.gjf")
 
 

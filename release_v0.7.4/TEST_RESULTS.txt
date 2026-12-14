@@ -1,0 +1,10 @@
+test_bad_orbital_index (__main__.T.test_bad_orbital_index) ... ok
+test_bad_shape (__main__.T.test_bad_shape) ... ok
+test_duplicate (__main__.T.test_duplicate) ... ok
+test_export (__main__.T.test_export) ... ok
+test_missing_y_not_exact (__main__.T.test_missing_y_not_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.013s
+
+OK

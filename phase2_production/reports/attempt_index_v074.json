@@ -1,0 +1,15 @@
+{
+  "schema": "eg-attempt-index-v074",
+  "training_eligible": false,
+  "gaussian_submitted": false,
+  "joined_gjf_directories": 1143,
+  "unjoined_gjf_directories": 0,
+  "atom_identity_molecules": 506,
+  "provenance_molecules": 20,
+  "mechanism_molecules": 8,
+  "attempted_enumeration_ids": 522,
+  "unique_hashes": 514,
+  "bad_identity": [],
+  "complete": true,
+  "unjoined_sample": []
+}

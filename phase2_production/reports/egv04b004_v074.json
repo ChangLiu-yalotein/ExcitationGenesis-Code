@@ -1,0 +1,13 @@
+{
+  "id": "EGV04B_004",
+  "dft_log": "/data/horse/ws/yali862c-eg_phase2_20261212/quantum_v05/dft/EGV04B_004/EGV04B_004_dft.log",
+  "normal_termination": false,
+  "last_step": 432,
+  "stop": "Number of steps exceeded, NStep=432",
+  "maximum_force": 0.018834,
+  "force_threshold": 0.00045,
+  "link": "l9999",
+  "tddft_outputs": "scratch only",
+  "restart_submitted": false,
+  "reason": "The geometry is not stationary and the force is still about 40 times the threshold. Restarting the same optimization without a changed coordinate treatment is not a limited recovery."
+}

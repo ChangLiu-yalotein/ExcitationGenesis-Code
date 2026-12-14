@@ -1,0 +1,353 @@
+{
+  "schema": "eg-wave-pilot-v074",
+  "job": 43563824,
+  "job_state": "FAILED_AFTER_PILOT",
+  "records": [
+    {
+      "id": "D191_A711_a090/b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "D191_A711 DFT from angle-held PM6 90.0",
+        "FOpt      RB3LYP                                                      6-31G(d)"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 439,
+        "n_alpha": 98,
+        "n_beta": 98,
+        "n_alpha_mo": 439
+      },
+      "alpha_mo_coefficients": [
+        192721
+      ],
+      "alpha_orbital_energies": [
+        439
+      ],
+      "total_scf_density": [
+        96580
+      ],
+      "shell_to_atom": [
+        139
+      ],
+      "ao_to_atom": [
+        439
+      ],
+      "ao_to_shell": [
+        439
+      ],
+      "printed_xy": [],
+      "training_eligible": false
+    },
+    {
+      "id": "D191_A711_a090/cam_b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "D191_A711 DFT from angle-held PM6 90.0",
+        "SP        RCAM-B3LYP TD-FC                                            Gen"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 439,
+        "n_alpha": 98,
+        "n_beta": 98,
+        "n_alpha_mo": 439
+      },
+      "alpha_mo_coefficients": [
+        192721
+      ],
+      "alpha_orbital_energies": [
+        439
+      ],
+      "total_scf_density": [
+        96580
+      ],
+      "shell_to_atom": [
+        139
+      ],
+      "ao_to_atom": [
+        439
+      ],
+      "ao_to_shell": [
+        439
+      ],
+      "printed_xy": [
+        {
+          "root": 1,
+          "energy_eV": 2.8794,
+          "X": 2064,
+          "Y": 978,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 2,
+          "energy_eV": 4.0483,
+          "X": 7707,
+          "Y": 6521,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.1676,
+          "X": 7623,
+          "Y": 6238,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.3239,
+          "X": 1755,
+          "Y": 595,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.5547,
+          "X": 8156,
+          "Y": 6538,
+          "pairs": 33418,
+          "exact_xy": false
+        }
+      ],
+      "training_eligible": false
+    },
+    {
+      "id": "D191_A711_fixed74523/b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "P2 fixed core DFT from the shared-reference PM6 geometry",
+        "FOpt      RB3LYP                                                      6-31G(d)"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 439,
+        "n_alpha": 98,
+        "n_beta": 98,
+        "n_alpha_mo": 439
+      },
+      "alpha_mo_coefficients": [
+        192721
+      ],
+      "alpha_orbital_energies": [
+        439
+      ],
+      "total_scf_density": [
+        96580
+      ],
+      "shell_to_atom": [
+        139
+      ],
+      "ao_to_atom": [
+        439
+      ],
+      "ao_to_shell": [
+        439
+      ],
+      "printed_xy": [],
+      "training_eligible": false
+    },
+    {
+      "id": "D191_A711_fixed74523/cam_b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "P2 fixed core DFT from the shared-reference PM6 geometry",
+        "SP        RCAM-B3LYP TD-FC                                            Gen"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 439,
+        "n_alpha": 98,
+        "n_beta": 98,
+        "n_alpha_mo": 439
+      },
+      "alpha_mo_coefficients": [
+        192721
+      ],
+      "alpha_orbital_energies": [
+        439
+      ],
+      "total_scf_density": [
+        96580
+      ],
+      "shell_to_atom": [
+        139
+      ],
+      "ao_to_atom": [
+        439
+      ],
+      "ao_to_shell": [
+        439
+      ],
+      "printed_xy": [
+        {
+          "root": 1,
+          "energy_eV": 2.511,
+          "X": 3191,
+          "Y": 2219,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.8711,
+          "X": 7534,
+          "Y": 6452,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.0263,
+          "X": 2882,
+          "Y": 1431,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.155,
+          "X": 7491,
+          "Y": 6054,
+          "pairs": 33418,
+          "exact_xy": false
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.5398,
+          "X": 7689,
+          "Y": 6031,
+          "pairs": 33418,
+          "exact_xy": false
+        }
+      ],
+      "training_eligible": false
+    },
+    {
+      "id": "D218_A711_a090/b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "D218_A711 DFT from angle-held PM6 90.0",
+        "FOpt      RB3LYP                                                      6-31G(d)"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 443,
+        "n_alpha": 102,
+        "n_beta": 102,
+        "n_alpha_mo": 443
+      },
+      "alpha_mo_coefficients": [
+        196249
+      ],
+      "alpha_orbital_energies": [
+        443
+      ],
+      "total_scf_density": [
+        98346
+      ],
+      "shell_to_atom": [
+        140
+      ],
+      "ao_to_atom": [
+        443
+      ],
+      "ao_to_shell": [
+        443
+      ],
+      "printed_xy": [],
+      "training_eligible": false
+    },
+    {
+      "id": "D218_A711_a090/cam_b3lyp",
+      "status": "RAW_ARRAYS_EXTRACTED_NOT_SCIENCE_CERTIFIED",
+      "nto": "NOT_COMPUTED",
+      "full_xy": "NOT_CERTIFIED",
+      "titles": [
+        "D218_A711 DFT from angle-held PM6 90.0",
+        "SP        RCAM-B3LYP TD-FC                                            Gen"
+      ],
+      "dimensions": {
+        "n_atoms": 42,
+        "n_basis": 443,
+        "n_alpha": 102,
+        "n_beta": 102,
+        "n_alpha_mo": 443
+      },
+      "alpha_mo_coefficients": [
+        196249
+      ],
+      "alpha_orbital_energies": [
+        443
+      ],
+      "total_scf_density": [
+        98346
+      ],
+      "shell_to_atom": [
+        140
+      ],
+      "ao_to_atom": [
+        443
+      ],
+      "ao_to_shell": [
+        443
+      ],
+      "printed_xy": [
+        {
+          "root": 1,
+          "energy_eV": 2.6544,
+          "X": 1945,
+          "Y": 893,
+          "pairs": 34782,
+          "exact_xy": false
+        },
+        {
+          "root": 2,
+          "energy_eV": 3.7076,
+          "X": 7888,
+          "Y": 6767,
+          "pairs": 34782,
+          "exact_xy": false
+        },
+        {
+          "root": 3,
+          "energy_eV": 4.1277,
+          "X": 5125,
+          "Y": 3501,
+          "pairs": 34782,
+          "exact_xy": false
+        },
+        {
+          "root": 4,
+          "energy_eV": 4.1778,
+          "X": 6878,
+          "Y": 5355,
+          "pairs": 34782,
+          "exact_xy": false
+        },
+        {
+          "root": 5,
+          "energy_eV": 4.5287,
+          "X": 7611,
+          "Y": 6102,
+          "pairs": 34782,
+          "exact_xy": false
+        }
+      ],
+      "training_eligible": false
+    }
+  ],
+  "note": "270 degree files live under mechanism_v068. The first job stopped before them. NTO and hole-electron were not computed."
+}
