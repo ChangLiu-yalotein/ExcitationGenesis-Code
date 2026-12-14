@@ -157,7 +157,15 @@ def continue_hop(mode, cell, work: Path):
         "reverse74523": ("reverse80", 74.52313083991307),
     }[mode]
     molecule = CELLS[cell]
-    source = WS / "mechanism_v073" / previous / cell
+    # Hop 1 wrote mechanism_v073. Hop 2 wrote mechanism_v074.
+    # Hop 3 must read the hop that actually produced its parent geometry.
+    source_version = {
+        "forward85": "mechanism_v073",
+        "reverse80": "mechanism_v073",
+        "forward90": "mechanism_v074",
+        "reverse74523": "mechanism_v074",
+    }[mode]
+    source = WS / source_version / previous / cell
     record = json.loads((source / "record.json").read_text())
     if record["molecule_id"] != molecule:
         raise ValueError("continuation cell does not match the previous record")
