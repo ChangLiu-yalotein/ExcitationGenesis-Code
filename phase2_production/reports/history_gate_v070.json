@@ -1,0 +1,31 @@
+{
+  "schema": "eg-history-gate-v070",
+  "training_eligible": false,
+  "gaussian_submitted": false,
+  "summary_exists": true,
+  "summary_keys": [
+    "after_status",
+    "before_status",
+    "candidate_failures",
+    "candidate_rows",
+    "complete_connectivity_scope",
+    "connectivity_covered_ids",
+    "edit_groups",
+    "expected_id_count",
+    "history_status",
+    "multi_partner_groups",
+    "note",
+    "out_of_scope_sources",
+    "rdkit_version",
+    "schema",
+    "source_errors",
+    "source_path_count",
+    "unique_candidate_products",
+    "valid_candidate_rows"
+  ],
+  "complete_connectivity_scope": true,
+  "expected_id_count": 76992,
+  "connectivity_covered_ids": 76992,
+  "decision": "BLOCKED",
+  "reason": "V069 select_production.py is installed, but no verified all-attempt Genesis graph-hash list exists. The unfiltered v068 shortlist must not be submitted."
+}

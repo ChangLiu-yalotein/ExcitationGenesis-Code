@@ -1,0 +1,31 @@
+{
+  "schema": "eg-history-match-v068",
+  "rdkit_version": "2025.09.3",
+  "expected_id_count": 76992,
+  "source_path_count": 76992,
+  "history_status": {
+    "RECORDED_GRAPH_CONSISTENT": 54671,
+    "STEREO_VARIANTS_OR_UNSPECIFIED": 22321
+  },
+  "connectivity_covered_ids": 76992,
+  "complete_connectivity_scope": true,
+  "source_errors": [],
+  "out_of_scope_sources": [],
+  "candidate_rows": 52097,
+  "valid_candidate_rows": 52097,
+  "unique_candidate_products": 52097,
+  "candidate_failures": [],
+  "before_status": {
+    "NO_MATCH_IN_COMPLETE_ID_SCOPE": 44238,
+    "RECORDED_EXACT_GRAPH_MATCH": 5456,
+    "CONNECTIVITY_MATCH_STEREO_UNRESOLVED_OR_DIFFERENT": 2403
+  },
+  "after_status": {
+    "NO_MATCH_IN_COMPLETE_ID_SCOPE": 51866,
+    "RECORDED_EXACT_GRAPH_MATCH": 165,
+    "CONNECTIVITY_MATCH_STEREO_UNRESOLVED_OR_DIFFERENT": 66
+  },
+  "edit_groups": 6515,
+  "multi_partner_groups": 6515,
+  "note": "Historical overlap is only relative to the supplied ID scope and recorded graphs. No chemical-edit semantics, Gaussian identity, protocol compatibility, training eligibility, or global novelty is certified. Grouping cannot recover already discarded generation paths."
+}

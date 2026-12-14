@@ -1,0 +1,1078 @@
+{
+  "schema": "eg-mechanism-analysis-v070",
+  "training_eligible": false,
+  "torsion_grid": {
+    "admitted": 96,
+    "interactions": [
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 0,
+        "actual_final_angles_deg": {
+          "00": 3.7228591242109724e-05,
+          "10": 0.0007027629646914743,
+          "01": 0.0007397838321838134,
+          "11": 0.04976077590539939
+        },
+        "I_E0_eV": -0.3352918984819553,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.4921000000000002,
+            "I_oscillator_strength": 0.021900000000000003
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.5017999999999994,
+            "I_oscillator_strength": -0.0713
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.28359999999999985,
+            "I_oscillator_strength": 0.1761
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.2132999999999985,
+            "I_oscillator_strength": -0.0654
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.3545999999999996,
+            "I_oscillator_strength": -0.05769999999999999
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.049723547314157276
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 30,
+        "actual_final_angles_deg": {
+          "00": 30.050288998955047,
+          "10": 30.05003207585712,
+          "01": 30.000232499535667,
+          "11": 30.050144279235987
+        },
+        "I_E0_eV": -0.001889558661787305,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.2812999999999999,
+            "I_oscillator_strength": -0.0032999999999999974
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.37260000000000026,
+            "I_oscillator_strength": 0.029799999999999986
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.07739999999999991,
+            "I_oscillator_strength": -0.0675
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.08470000000000066,
+            "I_oscillator_strength": 0.05429999999999999
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.035799999999999166,
+            "I_oscillator_strength": 0.025100000000000025
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.050056499419380174
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 60,
+        "actual_final_angles_deg": {
+          "00": 59.99974609554849,
+          "10": 60.000189476845975,
+          "01": 60.00013309206869,
+          "11": 60.00051468505044
+        },
+        "I_E0_eV": 0.027642686713079456,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.3028999999999997,
+            "I_oscillator_strength": 0.0023
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.4579,
+            "I_oscillator_strength": 0.037799999999999986
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.04260000000000019,
+            "I_oscillator_strength": -0.04300000000000001
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.009499999999999176,
+            "I_oscillator_strength": -0.0019999999999999983
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.02910000000000057,
+            "I_oscillator_strength": -0.012899999999999995
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0007685895019520217
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 90,
+        "actual_final_angles_deg": {
+          "00": 89.99985677235371,
+          "10": 89.99989637421798,
+          "01": 90.00001152204582,
+          "11": 90.00007057159326
+        },
+        "I_E0_eV": -0.003590814521885477,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.4325999999999999,
+            "I_oscillator_strength": 0.0018
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.4652000000000003,
+            "I_oscillator_strength": 0.0223
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.09300000000000086,
+            "I_oscillator_strength": 0.02890000000000001
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.06820000000000004,
+            "I_oscillator_strength": -0.0681
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.03360000000000074,
+            "I_oscillator_strength": 0.0021000000000000463
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00021379923954611968
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 120,
+        "actual_final_angles_deg": {
+          "00": 119.99981166287533,
+          "10": 119.99991693926715,
+          "01": 119.99994991334937,
+          "11": 119.99987973960377
+        },
+        "I_E0_eV": -0.016963033958745655,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.38060000000000027,
+            "I_oscillator_strength": -0.0125
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.5075999999999996,
+            "I_oscillator_strength": 0.016999999999999998
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.05430000000000046,
+            "I_oscillator_strength": 0.005600000000000001
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.020199999999999996,
+            "I_oscillator_strength": -0.03159999999999999
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.017099999999999227,
+            "I_oscillator_strength": 0.0011000000000000176
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0001382504740377044
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 150,
+        "actual_final_angles_deg": {
+          "00": 149.9997136703119,
+          "10": 149.9997747051054,
+          "01": 149.94976600022932,
+          "11": 149.9998070680593
+        },
+        "I_E0_eV": -0.11522090066864621,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.4045000000000005,
+            "I_oscillator_strength": -0.014900000000000004
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.5017000000000005,
+            "I_oscillator_strength": 0.031
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.08970000000000056,
+            "I_oscillator_strength": -0.031000000000000007
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.12569999999999926,
+            "I_oscillator_strength": -0.0038999999999999972
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.039699999999999847,
+            "I_oscillator_strength": -0.0286
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.05004106782999429
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 180,
+        "actual_final_angles_deg": {
+          "00": -179.94990369481704,
+          "10": 179.94978954401404,
+          "01": -179.949758989596,
+          "11": 179.94981314179816
+        },
+        "I_E0_eV": -0.033024010466760956,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.1378999999999997,
+            "I_oscillator_strength": 0.006299999999999972
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.06689999999999952,
+            "I_oscillator_strength": -0.0054
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.06660000000000021,
+            "I_oscillator_strength": -0.1176
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.0801999999999996,
+            "I_oscillator_strength": 0.1225
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.05999999999999961,
+            "I_oscillator_strength": -0.0032000000000000084
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 359.8997168366152
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 210,
+        "actual_final_angles_deg": {
+          "00": -149.94975189187423,
+          "10": -149.94970414208436,
+          "01": -149.9998457145258,
+          "11": -150.0499094357408
+        },
+        "I_E0_eV": -0.07085736132285092,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.21869999999999967,
+            "I_oscillator_strength": -0.002599999999999991
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.3437999999999999,
+            "I_oscillator_strength": -0.02189999999999999
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.022499999999999964,
+            "I_oscillator_strength": 0.005400000000000002
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.029299999999999216,
+            "I_oscillator_strength": -0.016899999999999995
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.03640000000000043,
+            "I_oscillator_strength": 0.09219999999999999
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.10020529365644393
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 240,
+        "actual_final_angles_deg": {
+          "00": -120.0000531259606,
+          "10": -119.99994385632921,
+          "01": -119.99996349809665,
+          "11": -119.94978651863556
+        },
+        "I_E0_eV": 0.0014936329826014116,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.25729999999999986,
+            "I_oscillator_strength": -0.013700000000000004
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.49970000000000026,
+            "I_oscillator_strength": 0.0109
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.04049999999999976,
+            "I_oscillator_strength": 0.012699999999999996
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.06270000000000042,
+            "I_oscillator_strength": -0.030600000000000002
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.019400000000000084,
+            "I_oscillator_strength": 0.007499999999999979
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0502666073250424
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 270,
+        "actual_final_angles_deg": {
+          "00": -90.00021935047664,
+          "10": -89.99999456223473,
+          "01": -90.00009941176789,
+          "11": -90.00018152662612
+        },
+        "I_E0_eV": -0.0035010169522138312,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.43279999999999985,
+            "I_oscillator_strength": 0.0018999999999999998
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.46470000000000056,
+            "I_oscillator_strength": 0.022400000000000017
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.09260000000000002,
+            "I_oscillator_strength": 0.028200000000000003
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.06960000000000033,
+            "I_oscillator_strength": -0.0674
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.032699999999999285,
+            "I_oscillator_strength": 0.0007999999999999952
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0002247882419084135
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 300,
+        "actual_final_angles_deg": {
+          "00": -59.999907274834676,
+          "10": -60.000263319413534,
+          "01": -60.0000249160255,
+          "11": -60.000248067456454
+        },
+        "I_E0_eV": 0.027835343338665552,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.3019999999999996,
+            "I_oscillator_strength": 0.0023
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.45710000000000006,
+            "I_oscillator_strength": 0.03789999999999999
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.042300000000000004,
+            "I_oscillator_strength": -0.043300000000000005
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.008700000000000152,
+            "I_oscillator_strength": -0.0018999999999999954
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.028100000000000236,
+            "I_oscillator_strength": -0.013900000000000023
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00035604457885796137
+      },
+      {
+        "panel": "P2",
+        "nominal_angle_deg": 330,
+        "actual_final_angles_deg": {
+          "00": -30.00023913986019,
+          "10": -30.000293955057792,
+          "01": -30.050072109096824,
+          "11": -30.04997910876512
+        },
+        "I_E0_eV": 0.3253910355924745,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.17189999999999994,
+            "I_oscillator_strength": 0.0748
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.28279999999999994,
+            "I_oscillator_strength": -0.0533
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.33499999999999996,
+            "I_oscillator_strength": 0.0329
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.14459999999999962,
+            "I_oscillator_strength": 0.009999999999999981
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.07340000000000035,
+            "I_oscillator_strength": -0.0764
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.04983296923663261
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 0,
+        "actual_final_angles_deg": {
+          "00": -0.04970467642777573,
+          "10": -0.04980875195719119,
+          "01": 0.05010605782039236,
+          "11": -0.049743134967765286
+        },
+        "I_E0_eV": 0.021545159295783378,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.2391000000000001,
+            "I_oscillator_strength": 0.004400000000000015
+          },
+          {
+            "state": 2,
+            "I_energy_eV": -0.00039999999999906777,
+            "I_oscillator_strength": -0.021099999999999997
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.04260000000000019,
+            "I_oscillator_strength": -0.015900000000000008
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.045600000000001195,
+            "I_oscillator_strength": 0.03180000000000001
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.16019999999999968,
+            "I_oscillator_strength": 0.0075
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.09991480977758355
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 30,
+        "actual_final_angles_deg": {
+          "00": 29.950022618108214,
+          "10": 30.050315483780928,
+          "01": 30.050109013102652,
+          "11": 29.9500042319509
+        },
+        "I_E0_eV": 0.2881911658041645,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.10970000000000013,
+            "I_oscillator_strength": 0.0661
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.6368000000000009,
+            "I_oscillator_strength": -0.0575
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.04180000000000028,
+            "I_oscillator_strength": -0.2708
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.029499999999999638,
+            "I_oscillator_strength": 0.1829
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.3661000000000003,
+            "I_oscillator_strength": -0.0010000000000000009
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.10031125183002843
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 60,
+        "actual_final_angles_deg": {
+          "00": 59.99999042959679,
+          "10": 60.0002066692895,
+          "01": 60.000231347378,
+          "11": 60.000087385038405
+        },
+        "I_E0_eV": 0.018864021396439057,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.009600000000000275,
+            "I_oscillator_strength": -0.0025000000000000022
+          },
+          {
+            "state": 2,
+            "I_energy_eV": -0.004100000000000215,
+            "I_oscillator_strength": -0.0012000000000000066
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.035199999999999676,
+            "I_oscillator_strength": 0.0126
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.04159999999999986,
+            "I_oscillator_strength": -0.011799999999999998
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.0036000000000004917,
+            "I_oscillator_strength": -0.007800000000000001
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00024091778120549634
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 90,
+        "actual_final_angles_deg": {
+          "00": 90.00017637785197,
+          "10": 90.00012042333049,
+          "01": 89.99998559146738,
+          "11": 90.00006982486941
+        },
+        "I_E0_eV": 0.015398107141663786,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.0053000000000005265,
+            "I_oscillator_strength": 0.00019999999999999993
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.0034000000000000696,
+            "I_oscillator_strength": -0.002599999999999991
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.04640000000000022,
+            "I_oscillator_strength": 0.0018000000000000002
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.06479999999999908,
+            "I_oscillator_strength": -0.00020000000000000004
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.003100000000000769,
+            "I_oscillator_strength": 0.05150000000000002
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00019078638459291142
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 120,
+        "actual_final_angles_deg": {
+          "00": 119.99960273618017,
+          "10": 119.9997946198637,
+          "01": 119.99996212366965,
+          "11": 120.00005331037842
+        },
+        "I_E0_eV": 0.05414249520981684,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.08360000000000012,
+            "I_oscillator_strength": 0.007000000000000003
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.0656999999999992,
+            "I_oscillator_strength": -0.0281
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.052200000000000024,
+            "I_oscillator_strength": 0.022799999999999997
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.004999999999999893,
+            "I_oscillator_strength": 0.0006999999999999992
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.015099999999999447,
+            "I_oscillator_strength": -0.10560000000000003
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0004505741982541167
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 150,
+        "actual_final_angles_deg": {
+          "00": 149.999778140837,
+          "10": 149.99982123952813,
+          "01": 149.99971719207883,
+          "11": 149.94978350447
+        },
+        "I_E0_eV": -0.01313983419095166,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.26510000000000034,
+            "I_oscillator_strength": -0.021199999999999997
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.18310000000000048,
+            "I_oscillator_strength": 0.0033999999999999933
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.12040000000000006,
+            "I_oscillator_strength": -0.007000000000000006
+          },
+          {
+            "state": 4,
+            "I_energy_eV": 0.12650000000000006,
+            "I_oscillator_strength": 0.0106
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.035700000000001175,
+            "I_oscillator_strength": 0.0519
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.05003773505814024
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 180,
+        "actual_final_angles_deg": {
+          "00": -179.94986294013003,
+          "10": -179.95014157410887,
+          "01": -179.9498989946045,
+          "11": 179.95007417326522
+        },
+        "I_E0_eV": 0.0038599351391894743,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.005399999999999849,
+            "I_oscillator_strength": 0.0012999999999999956
+          },
+          {
+            "state": 2,
+            "I_energy_eV": -0.01690000000000058,
+            "I_oscillator_strength": -0.0014
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.13750000000000018,
+            "I_oscillator_strength": -0.092
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.09460000000000068,
+            "I_oscillator_strength": 0.09060000000000001
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.0259999999999998,
+            "I_oscillator_strength": 0.0019000000000000024
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 359.9002157473741
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 210,
+        "actual_final_angles_deg": {
+          "00": -149.94997250132005,
+          "10": -150.04977671836522,
+          "01": -150.04986608662452,
+          "11": -149.99971657824202
+        },
+        "I_E0_eV": 0.05268042743409751,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.3573999999999993,
+            "I_oscillator_strength": -0.0499
+          },
+          {
+            "state": 2,
+            "I_energy_eV": -0.1053999999999995,
+            "I_oscillator_strength": 0.0494
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.27059999999999995,
+            "I_oscillator_strength": -0.04619999999999999
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.2234999999999996,
+            "I_oscillator_strength": -0.09179999999999999
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.15059999999999985,
+            "I_oscillator_strength": 0.1459
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.09989358530447134
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 240,
+        "actual_final_angles_deg": {
+          "00": -119.999897409512,
+          "10": -119.99977495325757,
+          "01": -119.99992044467537,
+          "11": -120.00003679816386
+        },
+        "I_E0_eV": -0.021545159273955505,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.08139999999999992,
+            "I_oscillator_strength": -0.009800000000000003
+          },
+          {
+            "state": 2,
+            "I_energy_eV": -0.05439999999999934,
+            "I_oscillator_strength": 0.02499999999999998
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.04319999999999968,
+            "I_oscillator_strength": 0.0006000000000000003
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.05550000000000033,
+            "I_oscillator_strength": -0.0314
+          },
+          {
+            "state": 5,
+            "I_energy_eV": 0.032099999999999795,
+            "I_oscillator_strength": 0.1601
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0002618449062907757
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 270,
+        "actual_final_angles_deg": {
+          "00": -90.00016211454744,
+          "10": -89.99999364045807,
+          "01": -90.00003827815482,
+          "11": -90.00007882694992
+        },
+        "I_E0_eV": 0.015408175357151777,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.006800000000000139,
+            "I_oscillator_strength": 0.00019999999999999993
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.004300000000000637,
+            "I_oscillator_strength": -0.002600000000000005
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.046499999999999986,
+            "I_oscillator_strength": 0.0017
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.06709999999999905,
+            "I_oscillator_strength": -0.00020000000000000004
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.0034999999999998366,
+            "I_oscillator_strength": 0.044800000000000006
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00016847408936371266
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 300,
+        "actual_final_angles_deg": {
+          "00": -60.00005785352679,
+          "10": -60.00003031575015,
+          "01": -60.00021918904539,
+          "11": -60.00012042766971
+        },
+        "I_E0_eV": 0.0040085093132802285,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": 0.0017000000000000348,
+            "I_oscillator_strength": 0.010099999999999994
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.013000000000000789,
+            "I_oscillator_strength": -0.016100000000000003
+          },
+          {
+            "state": 3,
+            "I_energy_eV": 0.06529999999999969,
+            "I_oscillator_strength": -0.0017999999999999986
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.01609999999999978,
+            "I_oscillator_strength": 0.0046
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.01860000000000106,
+            "I_oscillator_strength": -0.0627
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.00018887329523664675
+      },
+      {
+        "panel": "P3",
+        "nominal_angle_deg": 330,
+        "actual_final_angles_deg": {
+          "00": -30.000292418285028,
+          "10": -30.000253826406556,
+          "01": -30.050114861277326,
+          "11": -30.050141130784816
+        },
+        "I_E0_eV": 0.23876059421309037,
+        "states": [
+          {
+            "state": 1,
+            "I_energy_eV": -0.23570000000000002,
+            "I_oscillator_strength": -0.08430000000000001
+          },
+          {
+            "state": 2,
+            "I_energy_eV": 0.12339999999999929,
+            "I_oscillator_strength": 0.0439
+          },
+          {
+            "state": 3,
+            "I_energy_eV": -0.32149999999999945,
+            "I_oscillator_strength": -0.1003
+          },
+          {
+            "state": 4,
+            "I_energy_eV": -0.2709999999999999,
+            "I_oscillator_strength": -0.030099999999999995
+          },
+          {
+            "state": 5,
+            "I_energy_eV": -0.19839999999999947,
+            "I_oscillator_strength": 0.048600000000000004
+          }
+        ],
+        "training_eligible": false,
+        "note": "Emitted only after all four endpoints passed termination, angle, uniqueness, and length-gauge checks. Root order is not state tracking.",
+        "max_angle_spread_deg": 0.0498873043782595
+      }
+    ]
+  },
+  "same_angle_74523": {
+    "reference_dihedral_deg": 74.52313083991307,
+    "I_fixed_E0_eV": 0.011893824819708243,
+    "I_fixed_S1_eV": 0.0031000000000003247,
+    "I_fixed_f_S1": -0.00020000000000000226,
+    "I_dihedral_relaxed_E0_eV": 0.013361606994294561,
+    "I_dihedral_relaxed_S1_eV": 0.002000000000000224,
+    "I_dihedral_relaxed_f_S1": 0.00010000000000000113,
+    "delta_I_S1_eV": -0.001100000000000101,
+    "note": "Both arms use the same reference dihedral. Relaxation releases Cartesian core constraints but keeps that dihedral. Not a pure-electronic split. D330 did not move because its fixed-core geometry was already the dihedral-constrained stationary point."
+  },
+  "exact_zero": {
+    "P2_near": {
+      "angles_deg": {
+        "00": 3.7228591242109724e-05,
+        "10": 0.0007027629646914743,
+        "01": 0.0007397838321838134,
+        "11": 0.04976077590539939
+      },
+      "spread_deg": 0.049723547314157276,
+      "I_E0_eV": -0.3352918984819553,
+      "I_S1_eV": 0.4921000000000002,
+      "I_f_S1": 0.021900000000000003
+    },
+    "P2_with_exact_11": {
+      "angles_deg": {
+        "00": 3.7228591242109724e-05,
+        "10": 0.0007027629646914743,
+        "01": 0.0007397838321838134,
+        "11": -0.0001460201730451406
+      },
+      "spread_deg": 0.000885804005228954,
+      "I_E0_eV": -0.3356943548860727,
+      "I_S1_eV": 0.49170000000000025,
+      "I_f_S1": 0.021900000000000003
+    },
+    "P3_near": {
+      "angles_deg": {
+        "00": -0.04970467642777573,
+        "10": -0.04980875195719119,
+        "01": 0.05010605782039236,
+        "11": -0.049743134967765286
+      },
+      "spread_deg": 0.09991480977758355,
+      "I_E0_eV": 0.021545159295783378,
+      "I_S1_eV": 0.2391000000000001,
+      "I_f_S1": 0.004400000000000015
+    },
+    "P3_exact": {
+      "angles_deg": {
+        "00": 5.7896609124381085e-05,
+        "10": -1.82831553110606e-05,
+        "01": -5.2413974928686895e-05,
+        "11": -1.0840941669854875e-05
+      },
+      "spread_deg": 0.00011031058405306797,
+      "I_E0_eV": 0.021080388803966343,
+      "I_S1_eV": 0.23899999999999988,
+      "I_f_S1": 0.004400000000000015
+    },
+    "endpoint_shift_S1_eV": {
+      "D191_A711_a000_repair": -0.00039999999999995595,
+      "D348_A709_a000": 9.999999999976694e-05,
+      "D218_A709_a000": -0.00019999999999997797,
+      "D348_A711_a000": 0.00019999999999997797,
+      "D218_A711_a000": -0.00019999999999997797
+    }
+  },
+  "failures": {
+    "43509015_15": {
+      "molecule": "EGV03_039",
+      "stage": "DFT input was never written",
+      "reason": "The v05 extractor looked for Standard orientation. This PM6 log has only Input orientation, so a distance-matrix line beginning with element S was parsed as an atomic number."
+    },
+    "43509015_24": {
+      "molecule": "EGV03_048",
+      "stage": "DFT input was never written",
+      "reason": "Same Input-orientation parser failure as EGV03_039."
+    },
+    "43509015_80": {
+      "molecule": "EGV04B_004",
+      "stage": "B3LYP optimization did not reach a stationary point",
+      "reason": "The optimizer stopped at step 432 of 432. Link 9999 then reported error termination. The 42 MB checkpoint remains. TDDFT was not started."
+    }
+  }
+}

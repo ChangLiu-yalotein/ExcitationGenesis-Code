@@ -1,0 +1,7008 @@
+{
+  "schema": "eg-production-1000-v068",
+  "count": 1000,
+  "training_eligible": false,
+  "note": "First 1000 candidate IDs stratified by edit operation from multi-partner groups when available. Historical graph overlap does not certify quantum-protocol reuse.",
+  "records": [
+    {
+      "candidate_id": "c53cf393f05643fd1e8b3fb1",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "11558b4a84f0536b1ca8b3d6",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4444b149a310e200f7538a74",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "29e3ac57ad0f3e2608342b61",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28ccd04d0e940f4d81cc5f58",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c6a58b20acdbc08b7806dbea",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ce7ffb95a44bc3e53f45121d",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "57270106d05e177efb08c645",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0f7d8340e956d3a4f285eb8a",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "397e1f71147a736220e8b585",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b76c9859293209bb568d4af5",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a7b6a7e8691643827648ae47",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5a6c5bf40fc86444d133f0fc",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f9fe59080cc3048eccf03ef9",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "62fe89b83893e2ee9b47f5e8",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0855f085799ac7aa635e2008",
+      "op": "bridge",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "41d270108e2f3ebb7cc6bbcf",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3ea32dc3507bc61b25b81995",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "512ff63b09ca97acefa31696",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "eb9471fdc68c1a8cdc2903f5",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "048af6bc94f0dbc523681663",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "78b164d1795b0bb55207b79f",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8cc7f8dae8e7754480cfff3b",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5a89a88e138bb76dbc1ea6a3",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cb0cc630e87d62f4895950e8",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e5fc9ad515c9804946b75320",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "34ab0cdbdd547db7f69c2fd6",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f60385bdafe69a26f0ccab47",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fd03f956b616fa702a690768",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9b7b168f78636ebe5b09bfd3",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bcdc79a0e5567351f3f73ff6",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ab360e841e54616f20470a0d",
+      "op": "hetero",
+      "parent": "A:19",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "be0b3578a13c68d9ffbb116b",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3a745d222c925cf0507aeea7",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fec496f01a8f1ee86f442945",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d9cf9c1a722cf09dcb1257ae",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f889bd7fbbb48f710dc34870",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1e5af3975708729a7fd59c24",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f5238d56904e89e9c8b2e4d2",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "94ff78d296823ab24f31fd2c",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b8df660189c909b3f4a02970",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1707acda6f59f882d6153fa9",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b938ed52f06a3d2c773dafa4",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "90e499d17d5b2b652f433815",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28ab1f7118cc9b60e74460e8",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6e1a662c65867e96680c35bf",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9f6e929b77c928d5e6090bc3",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "55e05334519ba50211adfdda",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6af7300c368d9545c32ad391",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "de10ab27d7e9a298e0411c1f",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7b1f4264c5f60784f61f59ee",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da62f8ae1ba01fe5a8845cae",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "451809386dd58174a55bdabb",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9013ca65aa6a2d416051c0aa",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e36041c2f06cd215553ae749",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e2c31c4afa3f1e12396219cf",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1e0cf988d668ae17835e4e8f",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "413120d4a2ede024a121c594",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f8359950c22054adf6dfd899",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "574c3418ebd86d507b9dd86b",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "417be68cc84db527426818bc",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6ac7a29d156caa0464ae0136",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "243b666c8f20e3fa86d24f83",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dd30a4f160d946ae1d85c505",
+      "op": "swap",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "04ab7d0cc554dc11839c7bb8",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1264ad99eea7b592a1fe0c27",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d655455d23d5ea1a193e8ad8",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "03e62d380c56de62fe3dc7e7",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f12755e170bafe94bbc3e8c",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0fe9f3692c3ba47964a45f9e",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4fb42b46cadb109e390eac2f",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5aa7ed6cda339691ffbe79a0",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9f257f330ffbb37ec5e6b836",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bb4fc8559d689ea1ff40164e",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "18af1f97785757e8c266a824",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ba1e766c3a94735618aeadf0",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e4a4b84472adca5c3bf5c9b",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "823eb5ac6836348f9438b144",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7ffc9fe45aae6358466ed1d3",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6ab3f0efbbd9cff2d0202d77",
+      "op": "bridge",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a954f75a125c97a1af9f0d63",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "90f91f753378fea9d353b24d",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "53970ceb2fd60321dd53d04c",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ad41992169c76ad8024ea25b",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bbe5bcb778de52a9e97e9072",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "12f9f653b7a37df1511aa2af",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f906df000c2388af7f97b303",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "248b04939cbb4c97c92755ea",
+      "op": "delete",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "52af3004bee233d37023438d",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6cc9aba4871e428540234235",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "16de339d6b092f0c2df02ca3",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8ff63a1ad3616e90be4668fa",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c491a5f8fbc578b91e67e09c",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "40ba8461a2f8b2a0e7e33fb8",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3786f88f434f79fdcda0696e",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "73c32eded8a4b78c670310ff",
+      "op": "hetero",
+      "parent": "A:256",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "076c489ed6e4a789045a0c9d",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7e0f62700088ad8beed8585e",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "74a587c526aae20f01e074a9",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "211d4fa19dbbc36c0c5929e9",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28560ee957c3d798c7ec04e6",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0f2ec1bb28b208d27610bddc",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9421593e6f2617968cc708c1",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3e873b16e15f9a66e57ae5c4",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d6241a320ff25d246d9e75bb",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c9d627f6ac55eb30597271d3",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f46c1003403477c4b15d1dce",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e7d8fef275f7e779528bb56e",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4223a5513be806d920baff61",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f7f7f2a18b640858c08b458d",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "571d8eeb659d8040d74d9d88",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "50815e08dea81e40e955dc40",
+      "op": "replace",
+      "parent": "A:110",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "285f420b38b49fc5f6844911",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5272e8cb93109a49253479ec",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "23f451d0b065e4e18209cef4",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9158439b8ed511b4e332c769",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "39560f057df68d0dc5aecd47",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "62e7d7de00fddcea0c29a534",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "48650df34dcd434ac163b9ff",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "89b986b77fdc80077d58d30d",
+      "op": "sidechain",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "37554dbe26f833ebb81ebe58",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "36020ea5baa39eb1f7774063",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "29448863fad6291e55e119ad",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "627ae76bbfe1d4b143295d60",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dc544107ab0f66aca4b8eb99",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2b2e2451817c8776214beb72",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f8ec1282d2ed55bd66598541",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7f7aac056615d5e23a4226bb",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d792bf24fac686461d57f8bf",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "955b7917e8d0f87772c85ca2",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1d0e7295136249406d9b3f55",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "253f4e4e33609c41c23f3227",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0c48fe45eb22f487a7dcdeb0",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f4ec64a96375c638590df419",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "23a94115af60253d3c9b3ca5",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "68ad078a88e2e265ba7cd38d",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d05d01b568da0f1744036873",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e1022ac714888a0d6a4f20ec",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ac27789c64ba728bec23abae",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a7218a0b06e825a6d750376b",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8cc1829d7f7bb7361d2a3565",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "baf2377e12d9e0e9bc90f382",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "47105e99139f87648b4754ab",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "601d0cf238f2c5d0487876c5",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fc25234a68d33c2b9e767ee6",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "740081e81d6c7265aa7f805f",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0a5142bb9bda705a8af24c6f",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "87434db3355df3f394f2bb53",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "66e6413be547a53d3df9e657",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "42633531665d9d817f35889b",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "62f610ae05e011a282e34ceb",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bc64b884bfd00d68b120f92d",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0fd1be3a97429087b6004774",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5ae89509945914598cc95382",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5c62bdb5e997a1453cef0515",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "72e6774f327b6cef7c0bb50e",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8ece6a2dc0277e03c02937f2",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "88e386a10606e017a600903b",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "98bf263ecc1827e3a1db8fb9",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "78a3fa831b588603d7a3c078",
+      "op": "hetero",
+      "parent": "A:266",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "371a41c11e0e7268a68cbdf1",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "320e725a0688e5b2c6ac31d0",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "be4d8315ecc0294cd2e4b5ab",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "894fda5fbcb6fd3e4e83cce3",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6446fba5cceccb1b649ae0ef",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "43365602f7f12c86d8b4dda3",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9ab53857e2d13bb2a2f8e273",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1203f0f8f67416db0b2be727",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bb6928aacf6ed42503043af9",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "72eb471528bce17dfdab6428",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9daf1540f109beb34b8b244c",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9854757aa1b581ee8b0e56c2",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28e102d60ad1bdb18c2a3fa8",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e9ee634b510e2e0463b4775b",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c3b61b869db91c51b89140fe",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "318bbd2dab862b2c40ddf973",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "56f4c10dfa8768f38ccacae3",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "33625de516246cab054e8718",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bd99b58b12cb7b788d425020",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2bcb3163cc57346345f16a53",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c18b95401da7b90c07695e79",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8e81a80b08912591404d1f41",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3d61768c2d39cbc1a947160b",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e115e940dcdfbc2193a83254",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "70bd2459f6ab3a1a4c8a3d10",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c90620943f221e3dd6ab7441",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c3b9a7b3414aab8996e2e4d2",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a410c5e771ecd93a60d06814",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "239c5d3bb0708e36a09b9d78",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9843662cae9fa2bf46a6e296",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "feafc541b263ddecc67f126e",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a9b58ff87953f50efe7af5f4",
+      "op": "swap",
+      "parent": "A:140",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "84a735a950d8f4ea8b48da8c",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bdbffd6dd3f97a41783aa8f6",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9fee21750abe56282175daea",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c1d90110ed82747163824c54",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f7b2b9fa79101a4bbd9a503c",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "252592291eabc06ba049e1fb",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d8b9cbcda202ffe6900d81d0",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4f1edd6b62e336c5eb67f188",
+      "op": "add",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "54b362746595dadd6c6b420f",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "29df32fb676945fd5cc352fe",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1c05ff1ea47dabdc5be2d812",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a0fc6079a81bb1330b6e478c",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6867c073daab9655c9f17c97",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fa67b4d2322fa1b358101f6e",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "34c70dd9b4a6d0cd894f9b82",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f3416c925fdf139132e04b97",
+      "op": "bridge",
+      "parent": "A:12",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "acd0e02ecaf21edd9663e5d8",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a7814e0e7a4e9bb53d550fcb",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e632ae33523cced5fc13cb3",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f5f1771b562ef25497ca0411",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "00569c49a0d6b48cba256d9f",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a040b1906dd1c7c874339af8",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "312b16f8792a822eddbd414a",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "334e8abc50192a2e9f575613",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ad8499796f98d6a9a93bcc53",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9ae7b1a4af69faa62f4cd0a9",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0a7779eb721e83afbbb0bb9c",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "65e680964c0047b58c0840c7",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dd0d390e8e0f85f400047542",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6394ac35970abf85f18e42d6",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "271b1c56890d4f888e3ac165",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "291b0ce3f87b38eb2bb7cf07",
+      "op": "hetero",
+      "parent": "A:28",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "eabc1e20d94e30707bb42377",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cbdc6bdbd523a4d5a3260648",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "00622ded634e8a3e0e9a0e25",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b39cba08dcd0f97a4d5a1fe3",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "92d1540bfa036b8ceac00ff9",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4ea44a29af5da721abcb5d80",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f9160c731f6510016668622c",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f42a58e47d8dc47e26cf1c3e",
+      "op": "move",
+      "parent": "A:1",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3c0c380950f8303da47f1c42",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7a8e5e70165e9b0877f339d1",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "84de67a2478b335f8b971d08",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1ad9171c9d4c521ab1554211",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "46af2b14547bb20f5dd5b82f",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3e123ebe5c2adf9dca6f8185",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a9a9a1721d5bbab53bce6e0b",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d0f052fef25010de6696ca9b",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b2ea3d3edd3711910d889dfc",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "86c44b655783faa8934d96d6",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "aff65f91600d29674dce8044",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a8a7648cf3464c91acc0ecb5",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0278c147cd822b916f1cb0e2",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bb4f72eb58b011e2d73c5c28",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "544e6dbc9dcea3af91a417c8",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da1ab87594117466fce8d1d5",
+      "op": "sidechain",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d6ba292c8296920e50815764",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "349f7c79695c51bacc33f44a",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8e71e5fb0c026a766c8a9303",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d8a8f0616ee9a018c9c48d6a",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "09fee0d6a3db563690593d52",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ca1ecb043574026b5f3a6455",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7e904f40c8fc2016726edadf",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "601b7c6d82482b31604a9c34",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "125c2224501270989cfeb813",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "74c227153db5c4304e03dab4",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3615524e56a68972023afa4c",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a706b01fc26d4b4a49f81696",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4a0f4da747d25415384f549c",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "655a4b1307044fcbb68d5206",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6ba8586b4aefb4d7e24e4c69",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1ba712145808f76b4966ea75",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9116e9e29543acc975dec77e",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2ae4abb49e42c4c5deccb0f4",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d02df4df23409496052b6a90",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "88de9f83ca9a6cd003e9a0c2",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f8b525813919a88c26d46b37",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c079e0a3bb2acd570713ea4a",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1d9e9e1c5923cd27a9c5cec8",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5967e99ca5167aa64c2c84da",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3b9ec43dc0a8b689bf89b40a",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7932cfe0d8538e31bfcfc127",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5f8015eb5b0b8e08507411b0",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2a911c0882da68c0e43867f1",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "08c052c2651bf7a2b21a9f8f",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f6942f3c52cd4acc0985a3ac",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0f19ea477cd345d341d189a8",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28471cd618be1d5ee9a8b93c",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f05a4552629a92c5f987a95b",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "82b749be68c816df886e4f13",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "37756ca0c798279c5e41005f",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4b671771d1c4af5c6a53666e",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "57ab120bb79978a15db06c25",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1a5a7ca63f2156ce6ebca534",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "382d5329b22d7e67c93b782a",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5e6450e6bb4633ea5c3120a3",
+      "op": "hetero",
+      "parent": "A:348",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bae3ddd0c82c05c435f08a7e",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d52242beff5b7fed044d7002",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "47bd408752fb4faeefe9132d",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d206c2156dcec59ad6583887",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e4fbe161a6d0e7e756591597",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d9e7904e2779c96ace6b7f10",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "726772ed8c15fb77e6298ab4",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8919d4c20bff2d73a8043013",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "70a4b1f3d098bb0982fdae55",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "46114f10807a63ce7689a088",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "130ea1a807a413457724fcb4",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "38d3e20ebfe6609ac05636f8",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0c4a85c0e7ed4f676ee0276a",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a6d4e4b8f3731ab6f9a24b49",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "10ce96e2ee0b63d2f722ff8c",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9f3606f893ddd46258119f61",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dc29329e83154bc544fe1a3e",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1356db5312830c97e55ab1ca",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9f007897cdbef3d24107a895",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "445fbc2a90f5a67258f4d29a",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e6a8fe675e63ff8dc139203",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5252acdde2918258690b037d",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f2dcd49737e61ed6c9d660d3",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "455c01b18a3e0a4031034814",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "97a65a56b28055270bc1fe08",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "35e3472c61e605be95314e6f",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c981bc19ce5d2271c8c29bad",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5dbf1ea232323df1bd78f05d",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "72d0407e4d15991c1c65dbac",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "77713b9ddae8d991d60927ca",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e32616c635dadcc793ea16ca",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2397e4fe11792b9c750101ab",
+      "op": "swap",
+      "parent": "A:141",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7c3e2da0eb8799a27e4bb375",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b9474c8984e1636b1c59fa1c",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "88bc376509b917f1795b808e",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "adf0573212452134aa53685b",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "aebc9254a53d98bf2829ce10",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "265e96192b1392dbd4986c80",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4dd3ae29b5cfef87d70a681f",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d20587a000c70e105d0a5b9e",
+      "op": "add",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "df547571f0a20666a41f91c4",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "39693d4c5a433c4329b3c3f8",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1dcc04a38999940bbd274170",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "85618d44fde66c31b2e622c4",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5db04caf9a31b04d8628d63a",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "927a58c1a26700da53939f39",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f57bb86f74e7f0d5c1d9503",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "717ef898548a3185ee66a5ae",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a4a854735f547b5aabef1e6b",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "95ba81f8e3270be29b90c090",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3183d291c15e10e0e21511b6",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "64eac19bfdce12ceac8f7baa",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fe94384daed97ea32a84c854",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bab68b3ea01ef5afb324a82f",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d1eeb9523d401478c74f7f4d",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c3922ca06b013f4c2c0f2abd",
+      "op": "delete",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "800034043f4d0b0e74fff09e",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d7cb1e2ce929e190afbb6bcd",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "53ad4fbe003b996ce12f0a88",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "625413dbe6fb8584426fa1bf",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c7d8a1c40052aca119fc1db7",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4f334812ac852162056abd1b",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c4a1037e59079b5d9d48be94",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6604d13b4466a4e1dc101eb5",
+      "op": "hetero",
+      "parent": "A:376",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6f591fcae54fc56efa70a157",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "752195a293581f7f89511bcd",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d3e3d11c557f77826f30202a",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fc58ca1f2fdf099855a89c16",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e3a589303f7f0895344d094e",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8cd8e5105209a2d7a8b72685",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "838d2dfba2dd1c8f1bb0875d",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6109616d9e2f556ee29b9f5e",
+      "op": "move",
+      "parent": "A:100",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "398da252d43407792ee609d7",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ecd1919f71c27491195038a2",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "91dc196c9da6cf519b399098",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "64b542ca203bce94e73541b1",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f0bd2cfb09567e2da5179284",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "66cfb90e4989f4c196a673f1",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e5daf07eb80513b21d858cf5",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fa9af3adbc53784b1fec9ba2",
+      "op": "replace",
+      "parent": "A:111",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b5bc3c0d983262699fc62b86",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4d9fe6ea35c73200165b4df2",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "449a95213e7c58a6afc95918",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "144ad61aa43f0d50401371f6",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "05dd852996a922d7b7dd7398",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fd52d12a958248a08ad9c1a9",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e5809e8f2a0d30730ef11b17",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6c10faee8ed8ef61e206a611",
+      "op": "sidechain",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "547446b205cf5e0f404485af",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9a1b4dd926213b89ddcc3914",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7106555ece00b195622698e1",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "570809fc096d3adeeca6fe41",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "51217bf63d033a38a2bbfbbd",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "60f529a469a9033ae949f28b",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3b6896e8df260e9b9f2487c1",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9e203c007b196b81328a5e92",
+      "op": "swap",
+      "parent": "A:22",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0d15a4cb789fdb8d8c00924b",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "654f0dcaedaef0771bf076d3",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "76ddcf4f125c958145e6ad94",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f958535ef4cc353d084522e5",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7faf209418c39d7cd069c5b8",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e923491baed7ef6896b14494",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7f3d6852b2b2590e5a469ac5",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ae8023577aa44a5b7ac824ff",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7a7c7c87599152387e170998",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "14b0575509860668467706c0",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "713b7f4c0bb3a307324db959",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b3ec12b09860d41bd3282ac0",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0128e756ac72bdd5a485fc2a",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "80700bf53141684c2efe73e9",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9ab1863716c247fa8d4db1de",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "64997e68403091fc73803dd0",
+      "op": "bridge",
+      "parent": "A:122",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bbaa5303c9ec801cfe477229",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c2d8f4eeaf7a59e6072b96df",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "700745c41303645097907259",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "27b54abd6403a2f29fbe9fdc",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "628bff879244d5e58fb69f08",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bd4d15387079844901eac9fb",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "30da67b3b9a4fb47dd0c93c8",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f22dcf0f58b6b11ba2e3686e",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "066c7f0b6e0d3351c1b79c1c",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4771ac755429922e075afba0",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4925a4881f767777b65d66fb",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b4b1f4708a2b388b2a39d604",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "94d28fa10843571a53cd163d",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "63b2e6bff8363a22739724dc",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "97a60ba11d9b366157059f77",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f2e4dec90e5237bf4a0bb442",
+      "op": "hetero",
+      "parent": "A:385",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "21e894df2232d118581ea642",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "17791fb0dfd3071996ae6c78",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "939120efbb0c4709e8e620f1",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "14d5637a04e32f1bffb9cbdd",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5e62d56e9a7130c510e8af7f",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9e4d10d06a412dbb0cd80f69",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f51fb2d00226fd21f2d14f96",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5c150b20e35692007fe431d4",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8b623ea1bac2170a17ce7c97",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f785d5654a61f45455b4f479",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f5e5a5406f57d73af056cbaa",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f1d6f87ab1b253f47924534a",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "055dbebc900fd15b1876b7ed",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c2656f0f437d4575f1bb516e",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "32ad55683ff02d96ae18f2a2",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ac69c653460402cc22a57e06",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "37444783d696b3e88b6c4bd1",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "789d2730acf2c7298d521bbf",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8977ef8f6a0834609f3b7016",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b5f051f9679d1ff83b2d765e",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8ef0e4414a92580ab754d041",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f7cf9d045cbcecc33bf019f3",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "01a7dd86699ad363c881ed92",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c53fb03b3e93b64c79287b59",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f53d539b8d6a52ca9c1fa2a",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ba3c888ca748b41895817ef5",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0fe9dd5ff29f0e5a2bc7a9bb",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "94d37a2ffd95cd484b1f2e05",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b46286c47ce7b7a498da3c6c",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "120a3dd1aeb65111871610c6",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e624f130d4a9bfff73544dea",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b63233b74405f25e390c8605",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "53f70f2a1b16d1a5be9e02e3",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f6de87654feb5d08a21ba748",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c2c3ae52b4ae162cdae51c57",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "699005e9b1bd9cd3b7159b72",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "042e7232b0d8041c9982d93f",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8e4695f5ab647e5c85c52479",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "18e32441b6a486c6cf9868ad",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0b99dc650f66ddd6ced1d6ad",
+      "op": "add",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7135cf8b22a0aab7534a3659",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2a45e5df620b847950b5a119",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a568fd780d3017a517c105ae",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dfe31b000afdae9a3adaf1f2",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ced545d1f71e81e27b95ccf0",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "12283cf8689d607d5787446b",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1161f48d56022985821e676f",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8b730ec9e8c319714e0e95eb",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dd80244c0fa0de277d621fb2",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2451d12081da0b5bb5319d62",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4f12077c3775539778bb8efc",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3b356482ef06d7d7f24e9787",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "adc3b87d165319df66f658ac",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6b5297170ccb613630975161",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ddf3945949d519124d571168",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "66d1ad12ac4a44bfe79bfecd",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8fb88df535f68d1bb0d55c64",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "df518ea9c1af33500921f016",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0d5bf3163cd8e3bca57d3cf1",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "45458f36ecd1cf06a1c2b5b0",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a23395e7627cd5896b012208",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d5429e3d08c7ea5289134806",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0af27f9f360504330f802e42",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b96d6d22d7cb1ac89cfb10fd",
+      "op": "hetero",
+      "parent": "A:446",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "03fafb74482bc4a4590232f4",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "87eb10f13f99722a074a1575",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "717a7e7f9a7bc5b885d9862d",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4d694594af90c5a9a649ba03",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4ba8830b44e03adb67f7fc69",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "464a5c1698cd8d1e45a73472",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9cdc9330833a9f63c8c08589",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3197c93a4a4731f1dee956a2",
+      "op": "move",
+      "parent": "A:101",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b2ba8f58b6dd9c4a78b0be40",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "48a2fbdb6429ccf4899b87cc",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9999fea7c9305c4a5066bf0a",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ed2a239d41d520c1a8e334c6",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5b300bf9b4e4e40bd834d452",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bc768f1ec5fc48f62992b2f7",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0d5f704badff66901a916540",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "738b942d073c2a72a39fa01d",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "98cd29e4b74e9b5b84dfe299",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "63b786b54292a5e6bef500d9",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0827700d7db61b9fa627c444",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e71d09818a0500d59719479d",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "579db0cd3ef1a1840c8cf08f",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f0a3c932284361fda0746605",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ff6e5edc79db77cd494a4b0c",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "66c165d938186cf6b351ea2a",
+      "op": "sidechain",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dcdceaf9387c3220c4b3ff79",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "422122bff0b1d4f9f77444b5",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "52885388969e5a5940ad352c",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b98ebd1e8a5ad8fba3769c08",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ecba509c8a10dab8259cddf3",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "894a3347538947d29e4b664c",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6a9080af2d2a26c2dee1fccc",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dff9cee466d1be05b2452a8b",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "207eb880fa744ddde26d0137",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d940b8e8a62cdd326c0074e4",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "df9a2d88076d9c46a2d6edd7",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f531d9055922e056a765803e",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6d622fbbef873434cdd8e34f",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c0b0681a59ac4081094ec643",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "05248463aba70193a7ea5f86",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "847e65f3f07042de8485268f",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "313da9522dc6e148719bf792",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3f813728b94968c97356d22a",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "716a3a791df7154ebe262500",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9c2df06e62193595cf73eb4a",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3e963321d30ed0f220cdff00",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da562b83a5998b231fad3c0d",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "85bc84f0f5432357be354fac",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bd574c2ddf7981f593f20cf4",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "faca878d68fec472ef7c9181",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9297a4aefd99b36e23ca97ed",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6e59f10566a46251431dfc8f",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1377f3f36885dfc24ad1aa23",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e704be7889a769f98e9db48d",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "522ac93731c2e60ae31f064d",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4f9917db9211530598fc6630",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "89c9d08d9a5528c3111a872e",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "78c1e4192e0dd300ede60206",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e774bccfc101397e55d98368",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cf99ebd077075e4c628bb7fb",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a8a2023c1b375f5aebc367a7",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4b089c4cb8f2e58a47c4bb3a",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6711aa028909de3c49c5053b",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "01cfbc79dc5a990c709cc8c4",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4900207d987029039ab7a49b",
+      "op": "hetero",
+      "parent": "A:495",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "23d1d73ff52a9da9db52a6ff",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4d4d84102aa8a51385e2bb8d",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "473531d442f0345951d27997",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "00f7844b0a5bc848af5cae0b",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2c627e71f6b70a7566eba429",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "450406b779000e2db61a4b54",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8a8ccee126abf465c5fdd0e8",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d134ce285d5a2138b74ae7f0",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8a8f2c53fe6e49bc5d07c7f3",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3e9858ba5e020f15c88f6465",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5c349389a8208a16188511a3",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6eeae7724e8c4a9bd4575414",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a727ffcef1242466667cf0ef",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5b1871fe6d5dafc7eddaac03",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "79ce9217ab7c1bcd8e4c485d",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "230fc11867800e2b3c45da23",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0ccb18a429f4d1881c6c6a6d",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da3e0164eb392bcba9ce1c7b",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e1bfb0d1918dad159aeb3932",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1995da629a9b97556aed99ed",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6f87aac65b6c3c43427e8e9d",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "54bec369f13d3fa5d73df074",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ea60bfbfa4d6417f9ca67abf",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "60ff2ba240d5c73295d00cee",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b3288485e6533fdecf15d6ad",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2a63f882ef6bf299a6e18af1",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "25bec5d4e2538c3b4f9609c8",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e540b9c59ec78a48cc9242fd",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0aa8b7b7016d134f5e5fe250",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "43b9fb9597f5889984f4fc58",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "90e9aab42c8cd8d9b6b445bc",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ec98dbbd4c9746395c094e86",
+      "op": "swap",
+      "parent": "A:226",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "20dc91c9d4d66ceb2222bd02",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "19f4cbb4063479898c7114a2",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2fdb23654dc9bdbe15396f16",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7dd85e92b96a2be904b83d4f",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "17d9d816f38a86877f7a0107",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bbcabf3e385d44bf1d2d744f",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8b42218386b0ce3cd25f15e9",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f02cfe5f7c53b60973aa9350",
+      "op": "add",
+      "parent": "A:103",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fc6f4dc7c6071d53eb98ebf9",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2391be200b9df24cdf8d4786",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "806a5f258479069e21e25957",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "41212ac4699c6d2af0e3084c",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5d7a2a97482d4ec045f36f11",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c161d525cc275c315f096e1b",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ea3ce5f474d6f10a3ea5c42c",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "539b95fbd64f8beb38b7bb4b",
+      "op": "bridge",
+      "parent": "A:123",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4b7e4eef5f6c80a5af547589",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b32f7e19bb69359358972d8b",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8405ead9fab386f6b338d6f5",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "53e338b8d5653c63f25b658d",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "53b0722550a3806e6ea85681",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0cfb3df4a0ea566ec2db04db",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8019369217037ae24b526b41",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "174bea0c7ee8dce7fdd8f0f6",
+      "op": "delete",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "39a874ef41b2d9dacab18be8",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bf9fe187dfb8695777114caa",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ed546e90019671b65c12530e",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "22ea7fb560e68d55729f0ece",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0aa9943900462b02000e3797",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "22f7571fa5ee049d6b3a1443",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e85ef907e0873c6c2eafbc06",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6ee25d2eb5bf048e87b86290",
+      "op": "hetero",
+      "parent": "A:537",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28ecdb350984f64a06e33af7",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "af71d5119c6e934a3cf40cc4",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c6124c27c9c59e24ebe76186",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f51bb7cef80869335e6abeee",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2de7cf2cfa586104d3533552",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8c66d4bd8a903c6deea06cb2",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1da79e75bf1d9efa679efffb",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "230fd2a0e64922f983d89463",
+      "op": "move",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "99464e061773b78b1fa869aa",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "524f0b560cfb095acbc36f5b",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0d0f583b4451d8761fc4416d",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0804bfb23c721ee1aa2ada1f",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dbab0ffacd25e6bb21f3575a",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4e00827822801dec0990dfc9",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "10b52822a60f4a879aff5cc3",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "48b1fdd52ceb32915fbcba8c",
+      "op": "replace",
+      "parent": "A:112",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "acb9adf71a3aea9f89e00bc8",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6453744cc08f7351b6f94492",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d89d2adc5fc661be5ef06235",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "123bddd3527c21e394bff0e4",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6b90e86df8118bc15f0fb7c1",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0ad06cecdefd172985047cb9",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5c25d9f39ffa252c4edb0457",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cea08622d0349692e8422aaa",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c3901db2050f2825fad1982d",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6534c2afa351f3771feed87a",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "99a9c8c9b7b38596a90c60db",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7061c3ee9df05ff6ed77778a",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "445b4398dda64fdc4716ce80",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8070bf40a32a53f721c5a87d",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cb73da6f0b98201e46fad7d1",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "820307e6bbf948bdcf0c153f",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "20faaf7dc4e34d7225882bbe",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4930d5c51c338e4058e64a5d",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8507b497340f25003cb647a3",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4e7e5cdceebc02ec56a9ea75",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "832e20b67d2ebcd9f2196d61",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9483375622268446f105b7aa",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b22aca7f9f8f980ca4e1c5b0",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1846919dc53932ee66365115",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "109f441eaaa4583e1b8ff367",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "44ee30ece1eb04eda384a7fb",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4596445dec9c53eb085d5a13",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "eab5e6fad99c5440a5cda4c5",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0666d437b6c3d0da4a99646f",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "55da711c48f55a44364628d5",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4cac9f116b1c9aed2484dd38",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "34e835997d1ff7dbc20a7a22",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5b6fcf41716e366bdff7d340",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7b728b91a64dad0e563c4b39",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f32ddad0a7a5ecb371cfac0b",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0fb1cb42de0a5d150faec67b",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "de0775f0c689270e60960241",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6f8002535d700728686ea693",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5f845cf8c4100040835961b5",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "83922c259d322d39ce4ebd6c",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "872b968f888abeefab98a913",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bd427a8a6257ff372f5731b6",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f6802cae46637e8cae6f37a4",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d3f5529c35834400ba654447",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "93d58bddcf97a78565511941",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d7b5ca21542f6e44f0549772",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "25dd0ccb37cdb88dd0e2ea56",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5bcf7632ce84fac3b041b160",
+      "op": "hetero",
+      "parent": "A:576",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c11421143999e0c0a11d6dac",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cf3703bd50526883dc4be5c7",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ce5d86d18dbcc2dd5aac932a",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a6dcc72408f2775101da1599",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3614903da08ff8874d9d094c",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "14a2bcb73563dfcaba0dfa08",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4a082a87b474b509eac069bc",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "344c77f97ce1d65426695467",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fc18ab9a28793e84c6c3fc6c",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "62b8ba4eae7bd3176447f278",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "47acb4e95802680c45caca59",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f85372aedae70886d4783cbb",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "216893c7a154ecbcfe7f1f2d",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "439843eada385571f60ae82f",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "83be4e72ed3730d4f9e7ee20",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1cf2ce3e8abce45b76f735a3",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6e9de898979cc91504b48545",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9a960837de41d9858e6e41a9",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d8cf3fdf6934fcf6220f2f94",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "db2182166394b99b105442d3",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2ff19415cd3b18cc67d71858",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c6d36a2d4f5c55e88365e9a3",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5d718e52af0801240ec9b0fa",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "61eebb9cd8a27b2177415130",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9e433f37ee844ce6af79d389",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "49fd05e482030c4b232040ae",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9299f7694cdc19f8814eb30c",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c1b25fb7e5435c643fe54e8e",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6650a7b7a10a9b00ba1e0e8b",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f08b5503e493ee64aa202ed0",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "51c3d835a1afd1a99d739183",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d353f1682f3e908d9fd87e1d",
+      "op": "swap",
+      "parent": "A:227",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3d117778cedc669fc3c474ab",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5f2b844ef7b66f2145563583",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ccc148e8aa2d5429c9b6e5b7",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3a87ba3d819e1c75eebc0b7a",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "07a3cd491adeeab7e8d91f6d",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7395830b99678b75d17f8891",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "13fbf47cd7c40199cd2c0369",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "03d9e28aa56c5f79577cd805",
+      "op": "add",
+      "parent": "A:104",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "69ceedb61ff087896dd66881",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "99ab0c2d283cb9036baffa45",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ea995d02b700dcccc1a69a46",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b8d580a03d4d4767053f17d3",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4df52302ecb0ab1a66397f91",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b398d6d55d7b2262358fa44f",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5e1f339043df2142352c9222",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "24f815dd110a992e9cc027be",
+      "op": "bridge",
+      "parent": "A:124",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cf5e6bddf01a65df14a9544c",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3f1a8176aeb9f1e35ac16781",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "40befdf2a41f849a7a20000f",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cf283a79a21103d557463012",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "02d1d61330b6544b9f2c1465",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bd0fd4d5bd15d50cd00224d0",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9d0218db18ff1072bb427f85",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5f497d966ec24bb09f722a7a",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b5fc0f4826b7399395199611",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "54ab6df47e565861bad6776e",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6a643f0061b22d3c8723210c",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "77e5a5cf34a7f17126c266f7",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "33355561069297c931ecf8dd",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e9cfe4f6431d65219df2a38",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a9d95a7352ebb0918f527a01",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6fa4c395e31fecae4bccc7b9",
+      "op": "hetero",
+      "parent": "A:586",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d081d17dc10402ee9b1a8804",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da57f383c131486c6159d677",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "65e5956475fe4b002e77b934",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e46e4be72fd5d1a4440e8dec",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bba818f073d9695e42e2a298",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c3ef3473bf8d47ab55db57a4",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "685d61de66fda94ffb686e59",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7d9f15891994b28ec04f5ca8",
+      "op": "move",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8c232ebc31d2bcceb6814d70",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3395024234344a5d5e4ba4ec",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7b8a2be0ce2a605f85742228",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d5de9aad69e49700896c2156",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c73c28a99ad7b40df92bbf09",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a438dc9b86d4e5ff32b65790",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "89bdeac8223f24dd2b83ed5b",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "540def7900ae4ab58d0e9a34",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5251531994f0adda5cd4f433",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "902a15c99f44ddd7dbb53081",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dcac9189433621734fdd27ce",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "68e5986c3971af04012b0e19",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "210e8912c20557ee08020105",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9e734925e942053db47db188",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "02cfa778ef01c388725f5d76",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d697afb41d73793dfbbe79c8",
+      "op": "sidechain",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "928027018ac37f6d935c06ed",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "226a9d6472831b16bcda599f",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4873b01cb04ce304012376da",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "48151d218c57c57fe607261c",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9c5fc6cf7141895c40ad06ff",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "475b16b8afc3eddb8b12ccb3",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e817faa093e3d8644544141",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4b8abd58a4e923e7793896ac",
+      "op": "swap",
+      "parent": "A:23",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "de2e4eb4c7951ae679e264c5",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "28e176081ec2b00ddcbe8c3f",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5dcf55d0be84228e475abb74",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "57fcc0b72f5462cdbf2607b4",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8a2b889165d7d5b896adf670",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4851c57663c085cd09056c9c",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "aa13015308f9d21267d60836",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "faef48806f848dbf1be0bb2e",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9250879ed9c010e2afdef130",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "51a0074693b043a65a31403b",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "833c1a80166ad2fb763b1f86",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0842c598ad526d91dfedcb79",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1bbd7c762a2c892d079ec49c",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e64d064a52322f000c3afc80",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b91fcaab8656bca153f4e567",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "85aed701c04bfe0ed5cc9cca",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2266ee172105fc264ad2ffb8",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a4fae3b77549a51f558932f1",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4ac37c620343d976ef76ad8a",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2903003c6e0e6e4dd86483c3",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "27a1598a97a0c86e6124a957",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "08559b5559d484203705a1ac",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bc60a384c242624ffa277c23",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2b7b8cbb5ffcf1afdbb3c319",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4984ae3accda7145501d20ea",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "13ae3311f347aaca45eca0ca",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "403ecb4f3008cb77a0a4e484",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ddb9b0241d8a8c0473f4f28f",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "05ceb8fcddb8d8616e053485",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7a7e8dd3d74be17a66d4ba8c",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f1ed2f7edfa86800b4d15fba",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2350ad40ea1c4dfd21d77638",
+      "op": "hetero",
+      "parent": "A:631",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6cf10fef21a09b9fd2a75694",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9e8dd4c7ff51d888ae8830c1",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0b56483c7929a328c6cbd101",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d53b2fc46ff1750e09c871b5",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e60f6febbf3a468aa27bed06",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "45d81d269282f1a16e90c224",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d66cfb12e3ff7290d73f924c",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0875f9143bd7666b38ba8f4a",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "22125e8c90f71a67ae802e9c",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c5930a3fe7b95f4dd63c942e",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "76531cbc869c80b6638c6e1d",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4e986015226f0c711bb774e0",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c7e6d938b8def6de3fb1a688",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6eff68f8e4206b9b466a19a5",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e76a5b2a57e2000de9d95145",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7c92c1ffc656bcf5074571cc",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "916f9d246936439d4f457c4d",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f900cf95e7903f44732f2c5",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "635fae68170679122bddc140",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "94d20be692002442d937e3b5",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1d5c72f8e254b9aaca6ffc9a",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6920ad67eddd0b4c8011726b",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f484fa38872c9ddbbca4db79",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4bb86ed48ecb6b9a09250d70",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d4dd44f6566905ea3be0c62d",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d1f747cc0a82e0785bc0bf3d",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0e04aed4651210d7441a24e3",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8ec4b13f61e40454e6455afc",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "04d0c2870a9d34f8339a0e74",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "eab581a71826113e1c440900",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c5a88fea46e9febd5e13e227",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f2f4cd7b6cac29c511603904",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6747d0816fbbefb733b3e168",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ffe7d17910387f7afd827b44",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "77b56004379cfe23b1014814",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e316b86f191ae650b77e22b8",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b89c6bb1887bbc0e905dab33",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a4ae81f112f0aed15318b6d8",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "01280f7fef3007c866fc1fbf",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bc102cd57ad4b6052bb9d91b",
+      "op": "add",
+      "parent": "A:105",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8c54b7cbd657580e35791508",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8d406301ba38ec03dfe9a2a4",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "276f03a2064a5b4c8dc4b112",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e3ef27ac65e2d5806224216e",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "269bbfc523764190a12d76bc",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "09c3266b3ac410a427cc5406",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "db855cc43df7122500ad4a8a",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7e757cee5cf5f05bd492ad0b",
+      "op": "bridge",
+      "parent": "A:125",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f9dbe80983e8d7fc47c1c58b",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "21fd5aaf46f831a9fd6409fe",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a055bd9d6820c49c8f1c7045",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a2e59c4fcbc699ab5fa611e6",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4db4cecfa9099680a58ad29c",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4b6b184636a61ec905f85da1",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "70092fcb1fcab563865e24f4",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "609c023ac48e8877b25aee9d",
+      "op": "delete",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "66e16dc35611f6b6762da71c",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "71de2b03f009b13d96328ef3",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d95b341c726576a252fb97d3",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ea8dde5546104089c81875d7",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e65bc7cfe697ea1c9dc61141",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d22a62098447c1bdfe474bbc",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "14fe1c749b236c6c2b5a7261",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5b2b7d0f8c428cd66aa22963",
+      "op": "hetero",
+      "parent": "A:634",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "619b24070b21f43bbf501f33",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4a4a0d5031c702085d9a87e5",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "81827804fc3aa41eb72bca12",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dce2d57bb872981230768dd8",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3d49e1da11da2d08b9bc023f",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "14e640d799f2572e354b7e2d",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5efceac156cd5460c77629c5",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9ad8a28c8b7ec3939dbf214d",
+      "op": "move",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ed5f7256835cd94e6aeb2ba6",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "19b0fb9a04e95ed56d2d573b",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "77ac35944820a78ca6bd5a38",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6f42f78025a99b53029a82ba",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "44bc022a89d501db815611d7",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "588b430f5a060a056bb9d5f3",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "44a84d54bfbf50301e6218f9",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "75e0ca9b640752b03f932d09",
+      "op": "replace",
+      "parent": "A:113",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "10efb8770d953e0a641f53c6",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f469d3cdc91859fcd21dbea",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1be689ffc9b89018e9a407c6",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "91fc7fd2b742ab9744f34619",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e924bc4b7b6a1558f479227f",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ddbfdff2b174f4bdca3615e0",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "08cafc38b1cfe065aa6a7186",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "69fbf576961437b1143d1940",
+      "op": "sidechain",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "2848e578d3cfe11251db8cc8",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "20f4c6133436bcb1d72b7cd9",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dcae61fd4208ebc93b15a2aa",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ecf3047debcffe169cc2729b",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f21b404f76dd324eec0f3687",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "55ae2b4cfabb4a22c3734341",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "da003f5907bf4614982eeea5",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7d637f1fbfe278a03bfcd6a4",
+      "op": "swap",
+      "parent": "A:24",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "544e186930529fb765f08669",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e59d431c8b28f83212509e45",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6c3a0b37aca8f5fecb2f3b76",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5f47031d66da652de9427ea2",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e29d4c1320b8967add9dd628",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "998c0f8de657edd21ac4c7ce",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "971d8598af98c2d1d5695691",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "76ccae3b6c718847d3dd270b",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7f6fd810a304c67fef4442d8",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "46f8679494f9ebc31d5eca8f",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3353d7d1483e48615edd8816",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dd57bd2d46a1f7dea3b46766",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "613f5a00712b454d5db4cb13",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "6a43c0535adbc22e3af20dc6",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0d005963bf4447b1909a87db",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e33fe021440f89b012529e67",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "fc1d6ff11b7761dce41875a3",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "37be8450c71cbf0a53beb317",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5e853905b42015d0231d8bc4",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "410dd65efcc525b9ae7002d4",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "280d0354eb51d731faaad501",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c199ac52ea7995857df419ea",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "bfb3f2f728858c9850faadb5",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a88fbd60ea4858f256a557c9",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3ee85bcaf07fdaedbae0c444",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7160bd0345c6890e09738909",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a714df0f75ff89db51adcd81",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "322d168405c6652f06f4dd0c",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "87f704927a35ab853743c2dd",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "98376e20df1bf6d1439e54f6",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "67585246d72b2750cc4ee894",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3659e02cf95828b2b0be3fb0",
+      "op": "hetero",
+      "parent": "A:643",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0036a33733feec3d303c33ce",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7fa90e2fa275af94edb30250",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "99e1957eb95667ad812e5808",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5e9da1e4a7c60312cc508dbf",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7b835bfe5e9857668ceb4b34",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8f334b3b60d08b98164d98b3",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5208fe4a72c76583be0f36d6",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "175efe0bf256ea8a7b38735c",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e92a855f952dac0c07504a32",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d4d9226ea588b851544d4370",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "af6389a4671a07e85083afd1",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e059d3d3dc3b210dec061ae0",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9f23d66a2ce7570511ebc346",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "24cfe4599ad945fc37da8417",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "900aa6cc5586bc7296d6566c",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "e5363f898a97a9a45d25da03",
+      "op": "replace",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "21f7845cf29d8ee3033a2d09",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7a795512a8ac4b709d2a138b",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "80c3314d4efff5a8a6cb76b0",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "482912a866fe4e0e3d2b4252",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a8442ea796adf810e1045afc",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "27db5ded5886347c06ab03c2",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "5579cb8f189f97bf6e30044e",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3307a783235ac374c073932a",
+      "op": "sidechain",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c69036e2811d14c4d02d42b3",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1d86123d8eb06638e39c1a67",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "074a51b75a9376aaac2ec7d7",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "3bdc9808bab4e34e1cc79ac7",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "f4126dbe1b4246d77c072323",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ffd85dbfa868e45dd1681aac",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d6a59900135248a037960073",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d998ff88fbd423d7c95d2d0c",
+      "op": "swap",
+      "parent": "A:296",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "215b03caa9a27c94edd6a717",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "01c679e114c899f0e7e2979f",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7c1b168a6368699e86be2b5d",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d390a8c684a76b888c628309",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "7d91130a10bb83baf0873502",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ff5e85c1f653dc9fd5ba0e9a",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "25dd315ccc37926746a70ba6",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8866216442964cc971fcf969",
+      "op": "add",
+      "parent": "A:106",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a5cac886db7f96f0d0565b61",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "69ed452fbcb4b43a03e8efaf",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "b38c7c854efefc5b4693726b",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "4f15c2473b75215b1bb67cf8",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "65ea17de785933f9ec5eb737",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c2306f2baa272f180d8b2a43",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1214768a77da46eb33d342bb",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "afb16f131a424313fc45467f",
+      "op": "bridge",
+      "parent": "A:126",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "932469cbcec9abeea224182b",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c69d45041fffa345067e737c",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c8f2e35f2f24959ec0b52a19",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "315992671107b546efde6462",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9d04cf7badcb5afb20b268e4",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "33141467e2ca5c316acb2193",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "361c9acc7a8d2921b2fd5854",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1e4123dc1a217d91089276f4",
+      "op": "delete",
+      "parent": "A:114",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "dbd67de0801c5997f2bb4eb5",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ea83b2898a86bf03780566df",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "111f6704c8466f4e90672d9a",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "17e98724826c13d04613051a",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "c4e5302da6e8898d1df18184",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9157c4b679565de30e5e0b83",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "0f8b745a6cdee2b8662888d2",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "cd982b16d5b2ef8ac2af3342",
+      "op": "hetero",
+      "parent": "A:673",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a5f83201431ab4577a53a153",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "ff61a52e4b1ac85f10268029",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1bf298cd89d8cccaf3f54636",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "1a55092e31068e466dbc5a0b",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "9ccdd5d701bc5331a3b50f5f",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "a40998c4d074a9628032bcb0",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "d11797e526e443d337617142",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    },
+    {
+      "candidate_id": "8680577e5d0765b0a765ef59",
+      "op": "move",
+      "parent": "A:107",
+      "partners": 8,
+      "training_eligible": false
+    }
+  ]
+}

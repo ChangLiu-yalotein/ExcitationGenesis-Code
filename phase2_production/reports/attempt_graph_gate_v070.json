@@ -1,0 +1,28 @@
+{
+  "schema": "eg-attempt-graph-gate-v070",
+  "training_eligible": false,
+  "gaussian_submitted": false,
+  "decision": "BLOCKED",
+  "complete": false,
+  "gjf_directories_excluding_backup": 1127,
+  "gjf_directories_with_provenance": 20,
+  "provenance_only_hashes_discarded": 20,
+  "reason": "Only 20 calculation directories have provenance.json. A hash list from those 20 is not an all-attempt Genesis graph index, so select_production.py was not run and no PM6 array was submitted.",
+  "sample_without_provenance": [
+    "quantum_v02/dft/EGV02_015",
+    "quantum_v02/dft/EGV02_009",
+    "quantum_v02/dft/EGV02_004",
+    "quantum_v02/dft/EGV02_007",
+    "quantum_v02/dft/EGV02_020",
+    "quantum_v02/dft/EGV02_005",
+    "quantum_v02/dft/EGV02_016",
+    "quantum_v02/dft/EGV02_003",
+    "quantum_v02/dft/EGV02_011",
+    "quantum_v02/dft/EGV02_013",
+    "quantum_v02/dft/EGV02_018",
+    "quantum_v02/dft/EGV02_017",
+    "quantum_v02/dft/EGV02_012",
+    "quantum_v02/dft/EGV02_006",
+    "quantum_v02/dft/EGV02_002"
+  ]
+}
